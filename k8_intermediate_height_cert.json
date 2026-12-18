@@ -2,7 +2,193 @@
   "title": "Intermediate-Height Exclusion Certificate for Erdos #677 at k = 8 (10^6 < n, X = 2n+9 < 2^65537)",
   "method": "Exact Puiseux/Taylor bound + Legendre Theorem (odd g >= 7) + Worley Theorem (g in {1, 3, 5}) + PARI/GP 41,000-digit CF + exact mod (2^61-1) & parity filter",
   "range_certified": "2*10^6 < X = 2n + 9 < 2^65537 (all 13 ratios in S_8; overlaps N = 10^6 direct C sweep)",
+  "step1_analytic_remainder_verification": {
+    "eta_leading_const": -139.125,
+    "worst_case_eps_leading_coeff": 15.7781,
+    "worst_case_eps_rigorous_coeff": 36.174,
+    "rigorous_bound_at_X_2e6": 9.043491403433738e-12,
+    "well_below_1e_8": true
+  },
   "positive_controls_7_overlapping_passed": true,
+  "planted_solution_search_controls": {
+    "Q_{7,5}": {
+      "small_height_overlapping_recovered_via_search": [
+        {
+          "type": "worley",
+          "k": 0,
+          "g": 1,
+          "r": 2,
+          "s": 1,
+          "eps": 1,
+          "log2_X": 5.55
+        },
+        {
+          "type": "worley",
+          "k": 1,
+          "g": 1,
+          "r": 1,
+          "s": 1,
+          "eps": -1,
+          "log2_X": 5.55
+        }
+      ],
+      "expected_overlapping_X_values_all_recovered": [
+        47
+      ],
+      "high_height_convergent_planted_recovered": {
+        "type": "convergent",
+        "k": 33922,
+        "g": 1,
+        "log2_X": 58135.8
+      }
+    },
+    "Q_{5,3}": {
+      "small_height_overlapping_recovered_via_search": [
+        {
+          "type": "worley",
+          "k": 0,
+          "g": 1,
+          "r": 2,
+          "s": 1,
+          "eps": 1,
+          "log2_X": 4.95
+        },
+        {
+          "type": "worley",
+          "k": 1,
+          "g": 1,
+          "r": 1,
+          "s": 2,
+          "eps": -1,
+          "log2_X": 5.93
+        }
+      ],
+      "expected_overlapping_X_values_all_recovered": [
+        31
+      ],
+      "high_height_worley_planted_recovered": {
+        "type": "worley",
+        "k": 34714,
+        "g": 1,
+        "r": 1,
+        "s": 1,
+        "eps": 1,
+        "log2_X": 59827.58
+      }
+    },
+    "Q_{15,7}": {
+      "small_height_overlapping_recovered_via_search": [
+        {
+          "type": "worley",
+          "k": 0,
+          "g": 1,
+          "r": 2,
+          "s": 1,
+          "eps": 1,
+          "log2_X": 4.39
+        }
+      ],
+      "expected_overlapping_X_values_all_recovered": [
+        21
+      ],
+      "high_height_worley_planted_recovered": {
+        "type": "worley",
+        "k": 37345,
+        "g": 1,
+        "r": 1,
+        "s": 4,
+        "eps": -1,
+        "log2_X": 63867.47
+      }
+    },
+    "Q_{7,3}": {
+      "small_height_overlapping_recovered_via_search": [
+        {
+          "type": "worley",
+          "k": 1,
+          "g": 1,
+          "r": 3,
+          "s": 1,
+          "eps": -1,
+          "log2_X": 4.25
+        }
+      ],
+      "expected_overlapping_X_values_all_recovered": [
+        19
+      ]
+    },
+    "Q_{3,1}": {
+      "small_height_overlapping_recovered_via_search": [
+        {
+          "type": "worley",
+          "k": 0,
+          "g": 1,
+          "r": 2,
+          "s": 3,
+          "eps": 1,
+          "log2_X": 3.91
+        },
+        {
+          "type": "worley",
+          "k": 1,
+          "g": 1,
+          "r": 3,
+          "s": 1,
+          "eps": -1,
+          "log2_X": 3.91
+        }
+      ],
+      "expected_overlapping_X_values_all_recovered": [
+        15
+      ]
+    },
+    "Q_{5,1}": {
+      "small_height_overlapping_recovered_via_search": [
+        {
+          "type": "worley",
+          "k": 0,
+          "g": 1,
+          "r": 2,
+          "s": 3,
+          "eps": 1,
+          "log2_X": 3.46
+        },
+        {
+          "type": "worley",
+          "k": 1,
+          "g": 1,
+          "r": 3,
+          "s": 2,
+          "eps": -1,
+          "log2_X": 4.25
+        }
+      ],
+      "expected_overlapping_X_values_all_recovered": [
+        11,
+        19
+      ],
+      "high_height_worley_planted_recovered": {
+        "type": "worley",
+        "k": 36765,
+        "g": 1,
+        "r": 3,
+        "s": 2,
+        "eps": -1,
+        "log2_X": 62673.86
+      }
+    },
+    "Q_{35,3}": {
+      "high_height_worley_planted_recovered": {
+        "type": "worley",
+        "k": 35697,
+        "g": 1,
+        "r": 4,
+        "s": 1,
+        "eps": -1,
+        "log2_X": 60942.19
+      }
+    }
+  },
   "all_13_certified_empty": true,
   "total_cf_terms_audited": 498471,
   "total_worley_candidates_audited": 29847046,

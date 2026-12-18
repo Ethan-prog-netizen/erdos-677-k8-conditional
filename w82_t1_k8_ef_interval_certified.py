@@ -45,6 +45,7 @@ from __future__ import annotations
 
 import json
 import math
+import os
 import shutil
 import struct
 import subprocess
@@ -63,7 +64,7 @@ iv.dps = IV_DPS
 mp.mp.dps = IV_DPS
 
 OUT_DIR = Path(__file__).resolve().parent
-SCRATCH = Path("/tmp/w82_t1_interval_cert")
+SCRATCH = Path(f"/tmp/w82_t1_interval_cert_{os.getpid()}")
 
 # Verified C point-counter from Wave 81 for Q_{A,B}: A*f(x) = B*f(y)
 C_COUNTER_SRC = r"""
@@ -202,6 +203,7 @@ int main(int argc, char **argv) {
         cp3[idx] = (int32_t)(q + 1 - (n_aff + n_inf_fp(r, lp)));
     }
     FILE *fp = fopen(outpath, "wb");
+    if (!fp) { perror("fopen"); return 1; }
     fwrite(&PMAX, 4, 1, fp); fwrite(&n_primes, 4, 1, fp);
     fwrite(&n_p2, 4, 1, fp); fwrite(&n_p3, 4, 1, fp);
     fwrite(primes, 4, n_primes, fp);
@@ -264,6 +266,7 @@ int main(int argc, char **argv) {
         }
     }
     FILE *fp = fopen(outpath, "wb");
+    if (!fp) { perror("fopen"); return 1; }
     fwrite(&n_primes, 4, 1, fp);
     fwrite(primes, 4, n_primes, fp);
     fwrite(ap, 4, n_primes, fp);
@@ -1326,12 +1329,12 @@ def main():
         c_q = SCRATCH / "cnt_quartic.c"
         exe_q = SCRATCH / "cnt_quartic"
         c_q.write_text(C_COUNTER_SRC)
-        subprocess.run(["gcc", "-O3", "-march=native", str(c_q), "-o", str(exe_q), "-lm"], check=True)
+        subprocess.run(["gcc", "-O3", str(c_q), "-o", str(exe_q), "-lm"], check=True)
 
         c_ec = SCRATCH / "cnt_ec.c"
         exe_ec = SCRATCH / "cnt_ec"
         c_ec.write_text(C_EC_COUNTER_SRC)
-        subprocess.run(["gcc", "-O3", "-march=native", str(c_ec), "-o", str(exe_ec), "-lm"], check=True)
+        subprocess.run(["gcc", "-O3", str(c_ec), "-o", str(exe_ec), "-lm"], check=True)
 
         print("[1/4] Running g=1 elliptic curve calibration (11a1, 37a1, 389a1)...")
         ec_cal = run_elliptic_calibration(exe_ec)

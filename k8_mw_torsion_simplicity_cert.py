@@ -13,7 +13,7 @@ across ALL 13 k=8 genus-3 quartics Q_{A,B}: A*f(x) = B*f(y):
      irreducible and satisfies the Howe-Zhu / no-cyclotomic-ratio simplicity criterion).
   3. Exact generator on-curve check (grid + extra non-grid generators).
   4. Direct algebraic verification that EVERY bitangent pair (m_1, h_1), (m_2, h_2)
-     in w82_t2_k8_pillars1to4_certificates.json is a genuine bitangent of Q_{A,B} mod p
+     in k8_mw_witness_inputs.json is a genuine bitangent of Q_{A,B} mod p
      (i.e. A*f(x) - B*f(m*x+h) == c*(x^2 + u*x + v)^2 mod p), exact recomputation of
      every binary character matrix entry, exact GF(2) RREF proving rank = r - 1 with
      kernel = <H> (H = G_1 + G_2 + G_3 = [K_C - 4*P_0]).
@@ -36,7 +36,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
 BASE_DIR = Path(__file__).resolve().parent
-IN_JSON = BASE_DIR / "w82_t2_k8_pillars1to4_certificates.json"
+IN_JSON = BASE_DIR / "k8_mw_witness_inputs.json"
 OUT_JSON = BASE_DIR / "k8_mw_torsion_simplicity_cert.json"
 
 P0 = (-5, -5, 1)

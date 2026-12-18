@@ -14,12 +14,11 @@ explicitly resolving Astra 6.3 Section 7 (Priority 4 at p=2), including:
      two F_4-conjugate thickness-1 nodes -> (a_2,t_2,u_2)=(2,1,0), f_2=1,
      L_2(T) = (1+T+2T^2)^2(1+T).
   3. Classes A/B == 3, 7 (mod 8) [6 wild curves]: canonical G_{Q_2}-descent on the
-     unique minimal stable model (Deligne-Mumford), brand-new exact L_2(Q_{15,1},T)=1
-     and f_2(V(E_1))=4 via Q_2(15^{1/4}), Tier-1 ZERO-V_4-splitting airtight G_{Q_2}
-     bounds via Brumer-Kramer lambda_2(2)=20 (plus Serre inductivity verification),
-     Tier-2 Galois-stable cusp-split bounds, AND fresh C+Bober K=10 X=100k explicit
-     formula replay proving ALL 6 wild curves STILL close strictly below r_known + 1
-     even at the looser Tier-1 zero-V_4-splitting bounds!
+     unique minimal stable model (Deligne-Mumford), exact biquadratic C_2 x C_2 inertia
+     action proving f_2(V(E_1)) = 4 and V(E_1)^{I_2} = 0 for all 6 wild curves,
+     Tier-1 zero-V_4-splitting bounds via Brumer-Kramer (1994) Theorem 5.5
+     (2g' + p*d + (p-1)*lambda_p(d) = 4 + 8 + 8 = 20 with lambda_2(4) = 8, giving f_2 <= 24),
+     and worst-case wild L_2(V_4, T) Weil-polynomial closure across all 6 wild curves.
 """
 
 import json

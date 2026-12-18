@@ -40,7 +40,8 @@ and 5 (reducible-fiber node thickness error + invariance proof):
 
   4. Complete Extra Odd Bad Primes Audit (p >= 5, p nmid AB):
      Exact resultant R(A,B) = Res_v(h(v), B^3*h(A*v/B)) confirming zero missed odd primes,
-     exact f_p = 1 for all 25 ordinary-node pairs, and f_p = 2 for all 5 reducible pairs.
+     exact f_p = 1 for all 26 valuation-one primes p > 7 and all 3 single-node p = 5 pairs
+     (29 ordinary-node pairs total), and f_p = 2 for all 5 reducible pairs (34 extra pairs total).
 
 Outputs:
   w82_t3_k8_odd_local_conductors_cert.json
