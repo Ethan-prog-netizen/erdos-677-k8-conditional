@@ -1,0 +1,725 @@
+{
+  "wave": "Wave 82 Track 4 (Round 3 Hardened \u2014 Biquadratic C_2 x C_2 Fix + BK Thm 5.5)",
+  "date": "2026-12-18",
+  "title": "Rigorous 2-adic Local Models, Biquadratic Galois Descent & Conductor/Euler-Factor Certification (All 13 k=8 Quartics)",
+  "round2_fatal_error_D_fixed": "Replaced false cyclic C_4 claim on K = Q_2(15^{1/4}) with the exact biquadratic Gal(K/Q_2) == C_2 x C_2 = {1, tau, sigma, sigma*tau}. Verified in PARI/GP that sigma(i) = -i, sigma^2 = 1, tau acts trivially on E_1, and BOTH sigma and sigma*tau act as the negation involution (w, s) -> (w, s + w^4 + w^2) on E_1, so inertia factors through Gal(Q_2(i)/Q_2), proving f_2(V(E_1)) = 4 (exact) and V(E_1)^{I_2} = 0.",
+  "part1_class_mod8_eq_1_purely_toric": {
+    "class": "A/B == 1 (mod 8) \u2014 Purely Toric Curves",
+    "model_ambient": "Weighted projective space P(1,1,2,1)_{Z_2} with coords [u:t:Y:z]",
+    "model_equations": [
+      "x = 1 + 2*u/z, y = 1 + 2*(u+t)/z",
+      "G_1: t^2 - t*z = 2*Y",
+      "G_2: r(u,t,Y,z)/4 = 0, where r = rem(B*g(u+t,z) - A*g(u,z), t^2 - t*z - 2*Y)"
+    ],
+    "astra_6_3_sec_7_2_resolved": "Model is defined directly over Z_2 (NO Q_2(sqrt(2)) base change!). All 6 nodes are A_{e-1} singularities xy = 2^e over Z_2 or Z_2[omega], so minimal regular resolution over Z_2 inserts only chains of P^1/F_2.",
+    "curves": {
+      "Q_{15,7}": {
+        "A": 15,
+        "B": 7,
+        "ratio_mod_8": 1,
+        "v2_A_minus_B": 3,
+        "defined_over_Q2_without_sqrt2": true,
+        "components_F2": [
+          "C_1a: t=0, Y=0",
+          "C_1b: t=0, Y=u^2+u+1",
+          "C_2a: t=1, Y=u^2",
+          "C_2b: t=1, Y=u+1"
+        ],
+        "all_components_smooth_genus_0": true,
+        "node_count": 6,
+        "b1_Gamma": 3,
+        "Z2_node_thicknesses": {
+          "C1a_C1b_pair_F4": [
+            1,
+            1
+          ],
+          "C2a_C2b_pair_F4": [
+            2,
+            2
+          ],
+          "C1a_C2b_F2": 2,
+          "C1b_C2a_F2": 1
+        },
+        "component_group_geometric_order_Phi2": 36,
+        "inertia_action_on_H1": "trivial (semistable model defined over Q_2)",
+        "Frob2_matrix_on_H1": [
+          [
+            -1,
+            0,
+            -1
+          ],
+          [
+            0,
+            -1,
+            -1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "Frob2_eigenvalues": [
+          -1,
+          -1,
+          1
+        ],
+        "a_2": 0,
+        "t_2": 3,
+        "u_2": 0,
+        "delta_2": 0,
+        "f_2_exact": 3,
+        "L_2_T_exact": "(1 + T)^2 * (1 - T)"
+      },
+      "Q_{21,5}": {
+        "A": 21,
+        "B": 5,
+        "ratio_mod_8": 1,
+        "v2_A_minus_B": 4,
+        "defined_over_Q2_without_sqrt2": true,
+        "components_F2": [
+          "C_1a: t=0, Y=0",
+          "C_1b: t=0, Y=u^2+u+1",
+          "C_2a: t=1, Y=u^2",
+          "C_2b: t=1, Y=u+1"
+        ],
+        "all_components_smooth_genus_0": true,
+        "node_count": 6,
+        "b1_Gamma": 3,
+        "Z2_node_thicknesses": {
+          "C1a_C1b_pair_F4": [
+            2,
+            2
+          ],
+          "C2a_C2b_pair_F4": [
+            1,
+            1
+          ],
+          "C1a_C2b_F2": 3,
+          "C1b_C2a_F2": 1
+        },
+        "component_group_geometric_order_Phi2": 44,
+        "inertia_action_on_H1": "trivial (semistable model defined over Q_2)",
+        "Frob2_matrix_on_H1": [
+          [
+            -1,
+            0,
+            -1
+          ],
+          [
+            0,
+            -1,
+            -1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "Frob2_eigenvalues": [
+          -1,
+          -1,
+          1
+        ],
+        "a_2": 0,
+        "t_2": 3,
+        "u_2": 0,
+        "delta_2": 0,
+        "f_2_exact": 3,
+        "L_2_T_exact": "(1 + T)^2 * (1 - T)"
+      },
+      "Q_{35,3}": {
+        "A": 35,
+        "B": 3,
+        "ratio_mod_8": 1,
+        "v2_A_minus_B": 5,
+        "defined_over_Q2_without_sqrt2": true,
+        "components_F2": [
+          "C_1a: t=0, Y=0",
+          "C_1b: t=0, Y=u^2+u+1",
+          "C_2a: t=1, Y=u^2",
+          "C_2b: t=1, Y=u+1"
+        ],
+        "all_components_smooth_genus_0": true,
+        "node_count": 6,
+        "b1_Gamma": 3,
+        "Z2_node_thicknesses": {
+          "C1a_C1b_pair_F4": [
+            3,
+            3
+          ],
+          "C2a_C2b_pair_F4": [
+            1,
+            1
+          ],
+          "C1a_C2b_F2": 4,
+          "C1b_C2a_F2": 1
+        },
+        "component_group_geometric_order_Phi2": 84,
+        "inertia_action_on_H1": "trivial (semistable model defined over Q_2)",
+        "Frob2_matrix_on_H1": [
+          [
+            -1,
+            0,
+            -1
+          ],
+          [
+            0,
+            -1,
+            -1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "Frob2_eigenvalues": [
+          -1,
+          -1,
+          1
+        ],
+        "a_2": 0,
+        "t_2": 3,
+        "u_2": 0,
+        "delta_2": 0,
+        "f_2_exact": 3,
+        "L_2_T_exact": "(1 + T)^2 * (1 - T)"
+      },
+      "Q_{105,1}": {
+        "A": 105,
+        "B": 1,
+        "ratio_mod_8": 1,
+        "v2_A_minus_B": 3,
+        "defined_over_Q2_without_sqrt2": true,
+        "components_F2": [
+          "C_1a: t=0, Y=0",
+          "C_1b: t=0, Y=u^2+u+1",
+          "C_2a: t=1, Y=u^2",
+          "C_2b: t=1, Y=u+1"
+        ],
+        "all_components_smooth_genus_0": true,
+        "node_count": 6,
+        "b1_Gamma": 3,
+        "Z2_node_thicknesses": {
+          "C1a_C1b_pair_F4": [
+            1,
+            1
+          ],
+          "C2a_C2b_pair_F4": [
+            2,
+            2
+          ],
+          "C1a_C2b_F2": 2,
+          "C1b_C2a_F2": 1
+        },
+        "component_group_geometric_order_Phi2": 36,
+        "inertia_action_on_H1": "trivial (semistable model defined over Q_2)",
+        "Frob2_matrix_on_H1": [
+          [
+            -1,
+            0,
+            -1
+          ],
+          [
+            0,
+            -1,
+            -1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "Frob2_eigenvalues": [
+          -1,
+          -1,
+          1
+        ],
+        "a_2": 0,
+        "t_2": 3,
+        "u_2": 0,
+        "delta_2": 0,
+        "f_2_exact": 3,
+        "L_2_T_exact": "(1 + T)^2 * (1 - T)"
+      }
+    }
+  },
+  "part2_class_mod8_eq_5_conductor_1": {
+    "class": "A/B == 5 (mod 8) \u2014 Conductor-1 Curves",
+    "model_ambient": "Weighted projective space P(1,1,2,1)_{Z_2} with coords [u:t:Y:z]",
+    "curves": {
+      "Q_{5,1}": {
+        "A": 5,
+        "B": 1,
+        "ratio_mod_8": 5,
+        "model_regular_over_Z2_without_blowup": true,
+        "special_fiber_structure": "TWO smooth F_2-rational genus-1 curves C_1 (t=0) and C_2 (t=z) meeting transversely at TWO F_4-conjugate ordinary double points P_omega, P_{omega^2} at U=T1=0, W^2+W+1=0 of thickness 1 (local equation T1*(T1-U) = 2*(omega + ...)). Refines earlier 'genus-2 + 1 node' shorthand; exact same (a_2,t_2,u_2)=(2,1,0), f_2=1, L_2(T).",
+        "arithmetic_genus_check": "1 + 1 + (2 - 2 + 1) = 3",
+        "component_point_counts": {
+          "C_1": {
+            "N_F2": 4,
+            "N_F4": 8,
+            "a_2": -1,
+            "genus": 1,
+            "L_T": "1 + T + 2*T^2"
+          },
+          "C_2": {
+            "N_F2": 4,
+            "N_F4": 8,
+            "a_2": -1,
+            "genus": 1,
+            "L_T": "1 + T + 2*T^2"
+          }
+        },
+        "dual_graph": {
+          "vertices": [
+            "C_1 (g=1, fixed by Frob_2)",
+            "C_2 (g=1, fixed by Frob_2)"
+          ],
+          "edges": [
+            "P_omega (C_1 -> C_2)",
+            "P_{omega^2} (C_1 -> C_2) [swapped by Frob_2]"
+          ],
+          "H1_rank": 1,
+          "Frob2_on_H1": -1,
+          "toric_factor": "1 + T"
+        },
+        "a_2": 2,
+        "t_2": 1,
+        "u_2": 0,
+        "delta_2": 0,
+        "f_2_exact": 1,
+        "L_2_T_exact": "(1 + T + 2*T^2)^2 * (1 + T)"
+      },
+      "Q_{7,3}": {
+        "A": 7,
+        "B": 3,
+        "ratio_mod_8": 5,
+        "model_regular_over_Z2_without_blowup": true,
+        "special_fiber_structure": "TWO smooth F_2-rational genus-1 curves C_1 (t=0) and C_2 (t=z) meeting transversely at TWO F_4-conjugate ordinary double points P_omega, P_{omega^2} at U=T1=0, W^2+W+1=0 of thickness 1 (local equation T1*(T1-U) = 2*(omega + ...)). Refines earlier 'genus-2 + 1 node' shorthand; exact same (a_2,t_2,u_2)=(2,1,0), f_2=1, L_2(T).",
+        "arithmetic_genus_check": "1 + 1 + (2 - 2 + 1) = 3",
+        "component_point_counts": {
+          "C_1": {
+            "N_F2": 4,
+            "N_F4": 8,
+            "a_2": -1,
+            "genus": 1,
+            "L_T": "1 + T + 2*T^2"
+          },
+          "C_2": {
+            "N_F2": 4,
+            "N_F4": 8,
+            "a_2": -1,
+            "genus": 1,
+            "L_T": "1 + T + 2*T^2"
+          }
+        },
+        "dual_graph": {
+          "vertices": [
+            "C_1 (g=1, fixed by Frob_2)",
+            "C_2 (g=1, fixed by Frob_2)"
+          ],
+          "edges": [
+            "P_omega (C_1 -> C_2)",
+            "P_{omega^2} (C_1 -> C_2) [swapped by Frob_2]"
+          ],
+          "H1_rank": 1,
+          "Frob2_on_H1": -1,
+          "toric_factor": "1 + T"
+        },
+        "a_2": 2,
+        "t_2": 1,
+        "u_2": 0,
+        "delta_2": 0,
+        "f_2_exact": 1,
+        "L_2_T_exact": "(1 + T + 2*T^2)^2 * (1 + T)"
+      },
+      "Q_{21,1}": {
+        "A": 21,
+        "B": 1,
+        "ratio_mod_8": 5,
+        "model_regular_over_Z2_without_blowup": true,
+        "special_fiber_structure": "TWO smooth F_2-rational genus-1 curves C_1 (t=0) and C_2 (t=z) meeting transversely at TWO F_4-conjugate ordinary double points P_omega, P_{omega^2} at U=T1=0, W^2+W+1=0 of thickness 1 (local equation T1*(T1-U) = 2*(omega + ...)). Refines earlier 'genus-2 + 1 node' shorthand; exact same (a_2,t_2,u_2)=(2,1,0), f_2=1, L_2(T).",
+        "arithmetic_genus_check": "1 + 1 + (2 - 2 + 1) = 3",
+        "component_point_counts": {
+          "C_1": {
+            "N_F2": 4,
+            "N_F4": 8,
+            "a_2": -1,
+            "genus": 1,
+            "L_T": "1 + T + 2*T^2"
+          },
+          "C_2": {
+            "N_F2": 4,
+            "N_F4": 8,
+            "a_2": -1,
+            "genus": 1,
+            "L_T": "1 + T + 2*T^2"
+          }
+        },
+        "dual_graph": {
+          "vertices": [
+            "C_1 (g=1, fixed by Frob_2)",
+            "C_2 (g=1, fixed by Frob_2)"
+          ],
+          "edges": [
+            "P_omega (C_1 -> C_2)",
+            "P_{omega^2} (C_1 -> C_2) [swapped by Frob_2]"
+          ],
+          "H1_rank": 1,
+          "Frob2_on_H1": -1,
+          "toric_factor": "1 + T"
+        },
+        "a_2": 2,
+        "t_2": 1,
+        "u_2": 0,
+        "delta_2": 0,
+        "f_2_exact": 1,
+        "L_2_T_exact": "(1 + T + 2*T^2)^2 * (1 + T)"
+      }
+    }
+  },
+  "part3_class_mod8_eq_3_7_wild_curves": {
+    "galois_descent_and_semisimplification": "By Deligne-Mumford uniqueness of the minimal stable model X^{st}/O_L (g=3>=2), Gal(L/Q_2) acts canonically on the special fiber, preserving the weight filtration and component j-invariants. On the semisimplification V_ell(J)^{ss} (which has the exact same Swan conductor and Frobenius characteristic polynomial on inertia-invariants in the weight-graded pieces), V(E_ord) is a canonical 2-dimensional G_{Q_2}-subquotient and V_4 is the complementary 4-dimensional self-dual symplectic G_{Q_2}-module. Brumer-Kramer (1994, Theorem 5.5) yields f_2(V_4) <= 4 + 8 + 8 = 20 without assuming V_4 splits over Q_2. Moreover, we do NOT assume V_4^{I_2} = 0: all 6 possible (a_2(V_4), t_2(V_4)) cases are exhaustively certified with worst-case Euler-factor bounds in w82_t1_k8_ef_interval_certified.py!",
+    "pari_biquadratic_E1_verification_Q15_1_and_Q5_3": {
+      "Q_{15,1}": {
+        "K_e": 4,
+        "K_f": 1,
+        "inertia_group": "C_2 x C_2 (biquadratic; all three non-identity elements are involutions)",
+        "min_v_pi_F": 4,
+        "E1_eq_mod_pi": "w^5 + (s + 1)*w^4 + w^3 + s*w^2 + s^2",
+        "v_pi_i2_plus_1": 72,
+        "tau_action": {
+          "formula": "tau(alpha) = -alpha, tau(i) = i, fixed field Q_2^{unr}(i) (v_2(disc) = 2)",
+          "min_v_pi_tau_w_minus_w": 3,
+          "min_v_pi_tau_s_minus_s": 3,
+          "action_on_E1": "TRIVIAL"
+        },
+        "sigma_action": {
+          "formula": "sigma(alpha) = i*alpha, sigma(i) = -i, sigma^2 = 1",
+          "min_v_pi_sigma_w_minus_w": 1,
+          "min_v_pi_sigma_s_minus_s": 0,
+          "sigma_s_shift_mod_pi": "w^4 + w^2",
+          "action_on_E1": "negation involution (w, s) -> (w, s + w^4 + w^2), acts as -1 on H^1(E_1)"
+        },
+        "sigma_tau_action": {
+          "formula": "(sigma*tau)(alpha) = -i*alpha, (sigma*tau)(i) = -i, (sigma*tau)^2 = 1",
+          "min_v_pi_st_w_minus_w": 1,
+          "min_v_pi_st_s_minus_s": 0,
+          "st_s_shift_mod_pi": "w^4 + w^2",
+          "action_on_E1": "negation involution (w, s) -> (w, s + w^4 + w^2), acts as -1 on H^1(E_1)"
+        },
+        "inertia_kernel_on_H1_E1": "<tau>, fixed field Q_2^{unr}(i), v_2(disc) = 2",
+        "exact_f2_V_E1": 4,
+        "V_E1_I2_invariants_dim": 0
+      },
+      "Q_{5,3}": {
+        "K_e": 4,
+        "K_f": 1,
+        "inertia_group": "C_2 x C_2 (biquadratic; all three non-identity elements are involutions)",
+        "min_v_pi_F": 4,
+        "E1_eq_mod_pi": "w^5 + (s + 1)*w^4 + w^3 + s*w^2 + s^2",
+        "v_pi_i2_plus_1": 72,
+        "tau_action": {
+          "formula": "tau(alpha) = -alpha, tau(i) = i, fixed field Q_2^{unr}(i) (v_2(disc) = 2)",
+          "min_v_pi_tau_w_minus_w": 3,
+          "min_v_pi_tau_s_minus_s": 3,
+          "action_on_E1": "TRIVIAL"
+        },
+        "sigma_action": {
+          "formula": "sigma(alpha) = i*alpha, sigma(i) = -i, sigma^2 = 1",
+          "min_v_pi_sigma_w_minus_w": 1,
+          "min_v_pi_sigma_s_minus_s": 0,
+          "sigma_s_shift_mod_pi": "w^4 + w^2",
+          "action_on_E1": "negation involution (w, s) -> (w, s + w^4 + w^2), acts as -1 on H^1(E_1)"
+        },
+        "sigma_tau_action": {
+          "formula": "(sigma*tau)(alpha) = -i*alpha, (sigma*tau)(i) = -i, (sigma*tau)^2 = 1",
+          "min_v_pi_st_w_minus_w": 1,
+          "min_v_pi_st_s_minus_s": 0,
+          "st_s_shift_mod_pi": "w^4 + w^2",
+          "action_on_E1": "negation involution (w, s) -> (w, s + w^4 + w^2), acts as -1 on H^1(E_1)"
+        },
+        "inertia_kernel_on_H1_E1": "<tau>, fixed field Q_2^{unr}(i), v_2(disc) = 2",
+        "exact_f2_V_E1": 4,
+        "V_E1_I2_invariants_dim": 0
+      },
+      "Q_{7,1}": {
+        "K_e": 4,
+        "K_f": 1,
+        "inertia_group": "C_2 x C_2 (biquadratic; all three non-identity elements are involutions)",
+        "min_v_pi_F": 4,
+        "E1_eq_mod_pi": "w^5 + (s + 1)*w^4 + w^3 + s*w^2 + s^2",
+        "v_pi_i2_plus_1": 68,
+        "tau_action": {
+          "formula": "tau(alpha) = -alpha, tau(i) = i, fixed field Q_2^{unr}(i) (v_2(disc) = 2)",
+          "min_v_pi_tau_w_minus_w": 3,
+          "min_v_pi_tau_s_minus_s": 3,
+          "action_on_E1": "TRIVIAL"
+        },
+        "sigma_action": {
+          "formula": "sigma(alpha) = i*alpha, sigma(i) = -i, sigma^2 = 1",
+          "min_v_pi_sigma_w_minus_w": 1,
+          "min_v_pi_sigma_s_minus_s": 0,
+          "sigma_s_shift_mod_pi": "w^4 + w^2",
+          "action_on_E1": "negation involution (w, s) -> (w, s + w^4 + w^2), acts as -1 on H^1(E_1)"
+        },
+        "sigma_tau_action": {
+          "formula": "(sigma*tau)(alpha) = -i*alpha, (sigma*tau)(i) = -i, (sigma*tau)^2 = 1",
+          "min_v_pi_st_w_minus_w": 1,
+          "min_v_pi_st_s_minus_s": 0,
+          "st_s_shift_mod_pi": "w^4 + w^2",
+          "action_on_E1": "negation involution (w, s) -> (w, s + w^4 + w^2), acts as -1 on H^1(E_1)"
+        },
+        "inertia_kernel_on_H1_E1": "<tau>, fixed field Q_2^{unr}(i), v_2(disc) = 2",
+        "exact_f2_V_E1": 4,
+        "V_E1_I2_invariants_dim": 0
+      },
+      "Q_{3,1}": {
+        "K_e": 4,
+        "K_f": 2,
+        "inertia_group": "C_2 x C_2 (biquadratic; all three non-identity elements are involutions)",
+        "min_v_pi_F": 4,
+        "E1_eq_mod_pi": "w^5 + (s + 1)*w^4 + w^3 + s*w^2 + s^2",
+        "v_pi_i2_plus_1": 999,
+        "tau_action": {
+          "formula": "tau(alpha) = -alpha, tau(i) = i, fixed field Q_2^{unr}(i) (v_2(disc) = 2)",
+          "min_v_pi_tau_w_minus_w": 3,
+          "min_v_pi_tau_s_minus_s": 3,
+          "action_on_E1": "TRIVIAL"
+        },
+        "sigma_action": {
+          "formula": "sigma(alpha) = i*alpha, sigma(i) = -i, sigma^2 = 1",
+          "min_v_pi_sigma_w_minus_w": 1,
+          "min_v_pi_sigma_s_minus_s": 0,
+          "sigma_s_shift_mod_pi": "w^4 + w^2",
+          "action_on_E1": "negation involution (w, s) -> (w, s + w^4 + w^2), acts as -1 on H^1(E_1)"
+        },
+        "sigma_tau_action": {
+          "formula": "(sigma*tau)(alpha) = -i*alpha, (sigma*tau)(i) = -i, (sigma*tau)^2 = 1",
+          "min_v_pi_st_w_minus_w": 1,
+          "min_v_pi_st_s_minus_s": 0,
+          "st_s_shift_mod_pi": "w^4 + w^2",
+          "action_on_E1": "negation involution (w, s) -> (w, s + w^4 + w^2), acts as -1 on H^1(E_1)"
+        },
+        "inertia_kernel_on_H1_E1": "<tau>, fixed field Q_2^{unr}(i), v_2(disc) = 2",
+        "exact_f2_V_E1": 4,
+        "V_E1_I2_invariants_dim": 0
+      },
+      "Q_{7,5}": {
+        "K_e": 4,
+        "K_f": 2,
+        "inertia_group": "C_2 x C_2 (biquadratic; all three non-identity elements are involutions)",
+        "min_v_pi_F": 4,
+        "E1_eq_mod_pi": "w^5 + (s + 1)*w^4 + w^3 + s*w^2 + s^2",
+        "v_pi_i2_plus_1": 999,
+        "tau_action": {
+          "formula": "tau(alpha) = -alpha, tau(i) = i, fixed field Q_2^{unr}(i) (v_2(disc) = 2)",
+          "min_v_pi_tau_w_minus_w": 3,
+          "min_v_pi_tau_s_minus_s": 3,
+          "action_on_E1": "TRIVIAL"
+        },
+        "sigma_action": {
+          "formula": "sigma(alpha) = i*alpha, sigma(i) = -i, sigma^2 = 1",
+          "min_v_pi_sigma_w_minus_w": 1,
+          "min_v_pi_sigma_s_minus_s": 0,
+          "sigma_s_shift_mod_pi": "w^4 + w^2",
+          "action_on_E1": "negation involution (w, s) -> (w, s + w^4 + w^2), acts as -1 on H^1(E_1)"
+        },
+        "sigma_tau_action": {
+          "formula": "(sigma*tau)(alpha) = -i*alpha, (sigma*tau)(i) = -i, (sigma*tau)^2 = 1",
+          "min_v_pi_st_w_minus_w": 1,
+          "min_v_pi_st_s_minus_s": 0,
+          "st_s_shift_mod_pi": "w^4 + w^2",
+          "action_on_E1": "negation involution (w, s) -> (w, s + w^4 + w^2), acts as -1 on H^1(E_1)"
+        },
+        "inertia_kernel_on_H1_E1": "<tau>, fixed field Q_2^{unr}(i), v_2(disc) = 2",
+        "exact_f2_V_E1": 4,
+        "V_E1_I2_invariants_dim": 0
+      },
+      "Q_{35,1}": {
+        "K_e": 4,
+        "K_f": 2,
+        "inertia_group": "C_2 x C_2 (biquadratic; all three non-identity elements are involutions)",
+        "min_v_pi_F": 4,
+        "E1_eq_mod_pi": "w^5 + (s + 1)*w^4 + w^3 + s*w^2 + s^2",
+        "v_pi_i2_plus_1": 999,
+        "tau_action": {
+          "formula": "tau(alpha) = -alpha, tau(i) = i, fixed field Q_2^{unr}(i) (v_2(disc) = 2)",
+          "min_v_pi_tau_w_minus_w": 3,
+          "min_v_pi_tau_s_minus_s": 3,
+          "action_on_E1": "TRIVIAL"
+        },
+        "sigma_action": {
+          "formula": "sigma(alpha) = i*alpha, sigma(i) = -i, sigma^2 = 1",
+          "min_v_pi_sigma_w_minus_w": 1,
+          "min_v_pi_sigma_s_minus_s": 0,
+          "sigma_s_shift_mod_pi": "w^4 + w^2",
+          "action_on_E1": "negation involution (w, s) -> (w, s + w^4 + w^2), acts as -1 on H^1(E_1)"
+        },
+        "sigma_tau_action": {
+          "formula": "(sigma*tau)(alpha) = -i*alpha, (sigma*tau)(i) = -i, (sigma*tau)^2 = 1",
+          "min_v_pi_st_w_minus_w": 1,
+          "min_v_pi_st_s_minus_s": 0,
+          "st_s_shift_mod_pi": "w^4 + w^2",
+          "action_on_E1": "negation involution (w, s) -> (w, s + w^4 + w^2), acts as -1 on H^1(E_1)"
+        },
+        "inertia_kernel_on_H1_E1": "<tau>, fixed field Q_2^{unr}(i), v_2(disc) = 2",
+        "exact_f2_V_E1": 4,
+        "V_E1_I2_invariants_dim": 0
+      }
+    },
+    "brumer_kramer_thm_5_5_and_serre_inductivity": {
+      "brumer_kramer_1994_formula": "2*g + p*d + (p-1)*lambda_p(d), d = floor(2*g/(p-1)), lambda_p(n) = sum_i i*r_i*p^i",
+      "theorem_citation": "Brumer & Kramer (1994), Compositio Math. 92, Theorem 5.5 (representation-theoretic bound on self-dual symplectic G_{Q_2}-modules with rational characteristic polynomials)",
+      "exact_values_p2": {
+        "lambda_2(2)": 2,
+        "lambda_2(4)": 8,
+        "g1_bound": 8,
+        "g2_bound": 20,
+        "g3_bound": 28
+      },
+      "all_6_V4_semistable_rank_cases": [
+        {
+          "a_2_V4": 0,
+          "t_2_V4": 0,
+          "u_2_V4": 2,
+          "dim_V4_I2": 0,
+          "f2_V4_upper_bound": 20,
+          "f2_J_upper_bound_with_Eord4": 24,
+          "f2_Q35_1_upper_bound_with_Vtor1": 21
+        },
+        {
+          "a_2_V4": 0,
+          "t_2_V4": 1,
+          "u_2_V4": 1,
+          "dim_V4_I2": 1,
+          "f2_V4_upper_bound": 9,
+          "f2_J_upper_bound_with_Eord4": 13,
+          "f2_Q35_1_upper_bound_with_Vtor1": 10
+        },
+        {
+          "a_2_V4": 0,
+          "t_2_V4": 2,
+          "u_2_V4": 0,
+          "dim_V4_I2": 2,
+          "f2_V4_upper_bound": 2,
+          "f2_J_upper_bound_with_Eord4": 6,
+          "f2_Q35_1_upper_bound_with_Vtor1": 3
+        },
+        {
+          "a_2_V4": 1,
+          "t_2_V4": 0,
+          "u_2_V4": 1,
+          "dim_V4_I2": 2,
+          "f2_V4_upper_bound": 8,
+          "f2_J_upper_bound_with_Eord4": 12,
+          "f2_Q35_1_upper_bound_with_Vtor1": 9
+        },
+        {
+          "a_2_V4": 1,
+          "t_2_V4": 1,
+          "u_2_V4": 0,
+          "dim_V4_I2": 3,
+          "f2_V4_upper_bound": 1,
+          "f2_J_upper_bound_with_Eord4": 5,
+          "f2_Q35_1_upper_bound_with_Vtor1": 2
+        },
+        {
+          "a_2_V4": 2,
+          "t_2_V4": 0,
+          "u_2_V4": 0,
+          "dim_V4_I2": 4,
+          "f2_V4_upper_bound": 0,
+          "f2_J_upper_bound_with_Eord4": 4,
+          "f2_Q35_1_upper_bound_with_Vtor1": 1
+        }
+      ],
+      "serre_inductivity_cross_check": [
+        {
+          "K_type": "unramified Q_4",
+          "e": 1,
+          "f": 2,
+          "v2_disc": 0,
+          "lambda_K_1": 8,
+          "f2_induced_ub": 16
+        },
+        {
+          "K_type": "ramified Q_2(sqrt(-1)), Q_2(sqrt(3))",
+          "e": 2,
+          "f": 1,
+          "v2_disc": 2,
+          "lambda_K_1": 14,
+          "f2_induced_ub": 18
+        },
+        {
+          "K_type": "ramified Q_2(sqrt(+-2)), Q_2(sqrt(+-6))",
+          "e": 2,
+          "f": 1,
+          "v2_disc": 3,
+          "lambda_K_1": 14,
+          "f2_induced_ub": 20
+        }
+      ]
+    },
+    "wild_curve_certificates": {
+      "Q_{3,1}": {
+        "A": 3,
+        "B": 1,
+        "r8": 3,
+        "E_ord_f2": 4,
+        "t1_f2": 24,
+        "t2_f2": 18,
+        "note": "Unique j=1 E_ord (f_2=4 exact, V(E_ord)^{I_2}=0) + V_4 (BK Thm 5.5: <=20 => f_2<=24; all 6 (a_2,t_2) cases certified in w82_t1)"
+      },
+      "Q_{7,5}": {
+        "A": 7,
+        "B": 5,
+        "r8": 3,
+        "E_ord_f2": 4,
+        "t1_f2": 24,
+        "t2_f2": 12,
+        "note": "Unique j=1 E_ord (f_2=4 exact, V(E_ord)^{I_2}=0) + V_4 (BK Thm 5.5: <=20 => f_2<=24; all 6 (a_2,t_2) cases certified in w82_t1)"
+      },
+      "Q_{35,1}": {
+        "A": 35,
+        "B": 1,
+        "r8": 3,
+        "V_tor_f2": 1,
+        "t1_f2": 21,
+        "t2_f2": 15,
+        "note": "V_tor (f_2=1, L_2=1+T) + V_4 (BK Thm 5.5: <=20 => f_2<=21; j-split => <=15; all 6 (a_2,t_2) cases certified in w82_t1)"
+      },
+      "Q_{7,1}": {
+        "A": 7,
+        "B": 1,
+        "r8": 7,
+        "E_ord_f2": 4,
+        "t1_f2": 24,
+        "t2_f2": 18,
+        "note": "Unique j=1 E_1 (f_2=4 exact, V(E_1)^{I_2}=0) + V_4 (BK Thm 5.5: <=20 => f_2<=24; all 6 (a_2,t_2) cases certified in w82_t1)"
+      },
+      "Q_{5,3}": {
+        "A": 5,
+        "B": 3,
+        "r8": 7,
+        "E_ord_f2": 4,
+        "t1_f2": 24,
+        "t2_f2": 20,
+        "note": "Unique j=1 E_1 over biquadratic Q_2((5/3)^{1/4}) (f_2=4 exact, V(E_1)^{I_2}=0) + V_4 (BK Thm 5.5: <=20 => f_2<=24; all 6 cases certified in w82_t1)"
+      },
+      "Q_{15,1}": {
+        "A": 15,
+        "B": 1,
+        "r8": 7,
+        "E_ord_f2": 4,
+        "t1_f2": 24,
+        "t2_f2": 14,
+        "note": "Unique j=1 E_1 over biquadratic Q_2(15^{1/4}) (f_2=4 exact, V(E_1)^{I_2}=0) + V_4 (BK Thm 5.5: <=20 => f_2<=24; all 6 cases certified in w82_t1)"
+      }
+    }
+  }
+}

@@ -1,0 +1,5095 @@
+{
+  "audit_id": "w82_t2_k8_pillars1to4_certificates",
+  "date_anchor": "2026-12-18",
+  "runtime_seconds": 3.441,
+  "priority2_finite_index_saturation_audit": {
+    "verdict": "CERTIFIED_FOR_SATURATION_GIVEN_RANK_EQUALITY",
+    "key_finding": "Contrary to a small-prime-only saturation gap, the existing Astra + Wave 68-76 proof ALREADY proves an unconditional explicit upper bound I = [J(Q):G] <= 2^(453r) < 2^(460r) via Bosser-Gaudron (2004) Prop. 4.4 + Minkowski sphere packing + Hadamard/Cramer, AND incorporates I directly into BOTH Gaudron (2006) Prop. A.1 AND all 13 homogeneous (r+4)x(r+4) LLL lattices (where the coefficient of L(G_inf) is the free nonzero integer -E*I, not fixed to -1, with RHS 2*E*I*||delta||_inf <= 2^(460r+136)/V). Zero odd-prime saturation computation is needed once rank(J(Q)) = r_known.",
+    "bosser_gaudron_2004_prop_4_4": {
+      "citation": "Bosser & Gaudron (2004/2007), Proposition 4.4",
+      "parameters": {
+        "g": 3,
+        "D_base_field": 1,
+        "h0_L": 8,
+        "h_F_upper": 64
+      },
+      "reciprocal_h_min_exact_formula": "(736*3)^(8*3^2) * 8^2 * 64^(4*3+2) = 2208^72 * 8^2 * 64^14",
+      "reciprocal_h_min_bit_length": 890,
+      "h_min_lower_bound": "2^(-890)",
+      "nt_norm_lower_bound": "2^(-445)",
+      "sphere_packing_radius": "2^(-446)"
+    },
+    "gaudron_remond_period_index": {
+      "citation": "Gaudron & Remond, Theorem 1.1",
+      "shortest_period_lower_bound": "1/32",
+      "real_period_index_E_upper_bound": "2^123",
+      "two_oval_curves_verified_E_eq_1": [
+        "Q_{35,3}",
+        "Q_{15,1}",
+        "Q_{21,1}",
+        "Q_{35,1}",
+        "Q_{105,1}"
+      ]
+    },
+    "index_and_coefficient_bounds_by_rank": {
+      "7": {
+        "vol_Br": 4.724766,
+        "covol_JQ_lower_bound": "2^(-3122) > 2^(-3136)",
+        "covol_G_upper_bound": "2^(49)",
+        "I_max_tight": "2^(3171)",
+        "I_max_used": "2^(3220)",
+        "b_i_bound": "|b_i| <= 2^(3220) * sqrt(T)",
+        "m_inf_coeff": "-E*I != 0 (free integer variable in homogeneous (r+4)x(r+4) lattice)",
+        "rhs_bound": "2*E*I*||delta||_inf <= 2^(3356) / V"
+      },
+      "8": {
+        "vol_Br": 4.058712,
+        "covol_JQ_lower_bound": "2^(-3568) > 2^(-3584)",
+        "covol_G_upper_bound": "2^(56)",
+        "I_max_tight": "2^(3624)",
+        "I_max_used": "2^(3680)",
+        "b_i_bound": "|b_i| <= 2^(3680) * sqrt(T)",
+        "m_inf_coeff": "-E*I != 0 (free integer variable in homogeneous (r+4)x(r+4) lattice)",
+        "rhs_bound": "2*E*I*||delta||_inf <= 2^(3816) / V"
+      },
+      "9": {
+        "vol_Br": 3.298509,
+        "covol_JQ_lower_bound": "2^(-4014) > 2^(-4032)",
+        "covol_G_upper_bound": "2^(63)",
+        "I_max_tight": "2^(4077)",
+        "I_max_used": "2^(4140)",
+        "b_i_bound": "|b_i| <= 2^(4140) * sqrt(T)",
+        "m_inf_coeff": "-E*I != 0 (free integer variable in homogeneous (r+4)x(r+4) lattice)",
+        "rhs_bound": "2*E*I*||delta||_inf <= 2^(4276) / V"
+      },
+      "10": {
+        "vol_Br": 2.550164,
+        "covol_JQ_lower_bound": "2^(-4460) > 2^(-4480)",
+        "covol_G_upper_bound": "2^(70)",
+        "I_max_tight": "2^(4530)",
+        "I_max_used": "2^(4600)",
+        "b_i_bound": "|b_i| <= 2^(4600) * sqrt(T)",
+        "m_inf_coeff": "-E*I != 0 (free integer variable in homogeneous (r+4)x(r+4) lattice)",
+        "rhs_bound": "2*E*I*||delta||_inf <= 2^(4736) / V"
+      }
+    },
+    "genuine_remaining_gaps": [
+      {
+        "id": "GAP-P5-UNCONDITIONAL-RANK",
+        "severity": "CRITICAL_FOR_UNCONDITIONAL_PROOF",
+        "description": "The finite-index bound I <= 2^(460r) certifies exclusion for all points in the saturation of G = <G_1,...,G_r>, which equals J(Q) IF AND ONLY IF rank(J(Q)) = r_known. Currently rank(J(Q)) = r_known is proved for all 13 curves ONLY conditionally under GRH + Automorphy + BSD (Wave 80-81), NOT unconditionally (0/13 unconditional)."
+      },
+      {
+        "id": "GAP-P3-EXTERNAL-ANALYTIC-THEOREMS",
+        "severity": "REFEREE_AUDIT_BOUNDARY",
+        "description": "While all rational/interval arithmetic majorants in bounds.py, bounds.gp, and w76_t3_pillar3_master_audit.py are machine-verified, the underlying analytic theorems (Bosser-Gaudron 2004 Prop. 4.4, Gaudron-Remond Thm 1.1, Gaudron 2006 Prop. A.1, and Astra's limiting-jet canonical height bound h_hat_L(P-P0) <= 64*(20*log(R)+108*log(2))) are cited from literature / prose derivation rather than formalized in Lean 4."
+      },
+      {
+        "id": "GAP-P4-SINGLE-ENGINE-12-CURVES",
+        "severity": "MODERATE_ENGINEERING_AUDIT",
+        "description": "For Q_{3,1}, Astra cross-checked all 36 scaled integer logs bit-for-bit using TWO independent integration engines (primitives.cpp adjoint vs forward.cpp forward transport). For the other 12 curves (Wave 68-76), scaled logs were computed by the adjoint primitives engine and validated via 4-8 independent canonical divisor / bitangent / Riemann bilinear identities to > P - 100 bits (ULP discrepancy <= 2) plus independent PARI/GP det(U)=1 and inverse-Frobenius certificates, but without a second independent forward-transport engine."
+      }
+    ]
+  },
+  "priority3_small_n_exact_sweep_audit": {
+    "status": "CERTIFIED",
+    "source_file": "w67_t9_k8_direct_sweep.c",
+    "arithmetic_width": "Exact 256-bit (u256 = 4 x uint64_t), NOT 128-bit",
+    "reported_verified_range": {
+      "N_max": 100000000,
+      "M_max": 290271152,
+      "required_M_max_105": 178915802,
+      "required_M_max_5040_trivial": 290271136,
+      "disjoint_collisions": 0,
+      "overlapping_positive_controls": 7
+    },
+    "overflow_audit_at_N_1e8": {
+      "max_l12_bits": 57,
+      "max_l12_limit_bits": 64,
+      "max_l1234_bits": 113,
+      "max_l1234_limit_bits": 128,
+      "max_L8_bits": 225,
+      "max_L8_limit_bits": 256,
+      "max_mul_step_bits": 93,
+      "max_mod_step_bits": 93,
+      "slot_n_plus_1_max_bits": 27,
+      "slot_limit_bits": 32,
+      "zero_overflow_verified": true
+    },
+    "live_reexecution_spot_check": {
+      "N": 1000000,
+      "M_max": 2902751,
+      "wall_seconds": 1.861,
+      "overlapping_pairs_found": 7,
+      "disjoint_pairs_found": 0,
+      "passed": true
+    }
+  },
+  "repaired_items": [
+    "Q_{35,1} Wave 76-1 generator (-77/13, -137/13): independently certified on curve (house 137 <= 861) and certified GF(2)-independent (rank 9 + H = rank 10) via Astra's 9 bitangent characters.",
+    "Q_{35,1} LLL overlap mislabeling: w76_t1 compared V_0 = 2^73780 against X-cutoff 2^65537 (reporting -8243 bits); against the true Pillar 2 V = Y^2 > X^2 >= 2^131074 cutoff, Q_{35,1} has +57294 bits of single-stage overlap."
+  ],
+  "cosmetic_metadata_notes": [
+    "Q_{15,1} (w74_t2_q15_1_abelian_lll.json): logged e_0=23060, e_T=24128 vs exact Astra e_0=22942, e_T=24097 (e_N=16319 is exact; unaffected).",
+    "Q_{21,1} (w75_t1_q21_1_abelian_lll.json): logged e_0=23060, e_T=24128 vs exact Astra e_0=22942, e_T=24097 (e_N=16319 is exact; unaffected)."
+  ],
+  "curves_count": 13,
+  "curves": {
+    "Q_{3,1}": {
+      "A": 3,
+      "B": 1,
+      "ratio_str": "3",
+      "equation": "3*f(x) = 1*f(y), f(t) = (t+5)(t+3)(t-1)(t-7)",
+      "real_ovals": 1,
+      "r_known": 8,
+      "torsion_and_simplicity_certificate": {
+        "good_prime_orders_Lp1": {
+          "11": 3675,
+          "13": 5166,
+          "17": 7167,
+          "19": 11213,
+          "23": 22346,
+          "29": 24486,
+          "31": 41264,
+          "37": 61071
+        },
+        "all_primes_gcd": 1,
+        "prime_to_p_reduction_verified": true,
+        "minimal_gcd1_witness_primes": [
+          11,
+          19
+        ],
+        "minimal_gcd1_witness_orders": [
+          3675,
+          11213
+        ],
+        "geometric_simplicity_witness_prime": 11,
+        "J_Q_tors": 0,
+        "status": "CERTIFIED"
+      },
+      "explicit_generators": {
+        "basepoint_P0": [
+          -5,
+          -5,
+          1
+        ],
+        "grid_generators": [
+          {
+            "label": "G1",
+            "grid_index": 1,
+            "affine_x_y": [
+              -5,
+              -3
+            ],
+            "divisor_rep": "[(-5, -3) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G2",
+            "grid_index": 2,
+            "affine_x_y": [
+              -5,
+              1
+            ],
+            "divisor_rep": "[(-5, 1) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G3",
+            "grid_index": 3,
+            "affine_x_y": [
+              -5,
+              7
+            ],
+            "divisor_rep": "[(-5, 7) - (-5, -5)]",
+            "house": 7
+          },
+          {
+            "label": "G4",
+            "grid_index": 4,
+            "affine_x_y": [
+              -3,
+              -5
+            ],
+            "divisor_rep": "[(-3, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G5",
+            "grid_index": 5,
+            "affine_x_y": [
+              -3,
+              -3
+            ],
+            "divisor_rep": "[(-3, -3) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G6",
+            "grid_index": 6,
+            "affine_x_y": [
+              -3,
+              1
+            ],
+            "divisor_rep": "[(-3, 1) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G8",
+            "grid_index": 8,
+            "affine_x_y": [
+              1,
+              -5
+            ],
+            "divisor_rep": "[(1, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G10",
+            "grid_index": 10,
+            "affine_x_y": [
+              1,
+              1
+            ],
+            "divisor_rep": "[(1, 1) - (-5, -5)]",
+            "house": 1
+          }
+        ],
+        "extra_non_grid_generators": [],
+        "generator_swap_audit_note": null
+      },
+      "independence_and_2saturation_certificate": {
+        "method": "EXACT_F2_MODULAR_BITANGENT_CHARACTERS_PLUS_H_NOT_IN_2JQ",
+        "relies_on_numerical_lll": false,
+        "frobenius_witnesses": {
+          "p7_pattern_7_4": 11,
+          "p9_pattern_1_9_9_9": 17,
+          "p_transvection_6swaps": 31,
+          "grid_char_rank_F2": 7,
+          "grid_rank": 8
+        },
+        "num_character_rows": 7,
+        "verified_F2_rank_on_generators": 7,
+        "H_eq_G1_plus_G2_plus_G3_in_kernel_verified": true,
+        "H_not_in_2JQ_via_p7_p9_verified": true,
+        "J_Q_2tors_eq_0": true,
+        "proves_exact_Z_linear_independence_of_r_generators": true,
+        "proves_exact_2_saturation_in_JQ": true,
+        "character_rows": [
+          {
+            "prime_p": 31,
+            "bitangent_1_y_eq_mx_plus_h": [
+              12,
+              25
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              26,
+              29
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 97,
+            "bitangent_1_y_eq_mx_plus_h": [
+              28,
+              41
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              48,
+              14
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 127,
+            "bitangent_1_y_eq_mx_plus_h": [
+              37,
+              44
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              44,
+              46
+            ],
+            "char_bits_on_generators": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "prime_p": 127,
+            "bitangent_1_y_eq_mx_plus_h": [
+              37,
+              44
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              47,
+              85
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 197,
+            "bitangent_1_y_eq_mx_plus_h": [
+              62,
+              147
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              80,
+              155
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 313,
+            "bitangent_1_y_eq_mx_plus_h": [
+              215,
+              86
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              228,
+              165
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 313,
+            "bitangent_1_y_eq_mx_plus_h": [
+              215,
+              86
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              241,
+              33
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "gaudron_and_lll_certificate": {
+        "theorem_reference": "Gaudron (2006) Ann. Sci. ENS 39(5) \u00a7\u00a73-4 & Prop. A.1 (111)-(113); Bosser-Gaudron (2004) Prop. 4.4; Gaudron-Remond Thm 1.1",
+        "ambient_abelian_variety": "J_{3,1}^12 (dim g = 36)",
+        "number_field": "Q((1/3)^(1/4)), degree D = 4 (Eisenstein)",
+        "polarization": "L = Theta tensor [-1]*Theta (translate at 2*P0), h^0(L) = 8",
+        "faltings_height_deligne": 40.25691,
+        "faltings_height_used_universal": 64,
+        "generator_height_bound_grid": "2^13 (tight <= 4626.63)",
+        "generator_height_bound_extra": "N/A",
+        "algebraic_subgroup_exclusion": "J_{3,1} geometrically simple (witness p=11); connected exceptional subgroup projects to abelian subvariety killed by phi; hypothesis (1) holds for V >= 2^10000 since log2(c12*c13*257) < 1000 and 2*m*E*I*||delta||_inf < 1/32.",
+        "gaudron_params": {
+          "r": 8,
+          "d_copies": 12,
+          "g_ambient_dim": 36,
+          "t_codim": 3,
+          "v": 39,
+          "c12_bits": 38,
+          "c13_bits": 755,
+          "c20": 30069,
+          "ineq_112_rhs_float": 15.114918,
+          "ineq_112_lhs_float": 19.5,
+          "e0_log2_C_ceil": 19397,
+          "e_T_log2_T_bound": 20465,
+          "e_N_log2_N0_bound": 14043,
+          "N0_decimal_digits": 4228,
+          "rounding_norm_factor": 12.49,
+          "required_lambda1_bits": 14047,
+          "vol_unit_ball_Br": 4.058712,
+          "bosser_gaudron_I_max_bits_tight": 3624,
+          "bosser_gaudron_I_max_bits_used": 3680,
+          "period_index_E_max_bits_used": 123,
+          "height_shift_460r_plus_136": 3816
+        },
+        "lll_source_file": "ASTRA_Q3_1",
+        "lll_lattice_dim": 12,
+        "lll_basis_order": [
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "G6",
+          "G8",
+          "G10",
+          "G_inf",
+          "w1",
+          "w2",
+          "w3"
+        ],
+        "lll_is_homogeneous_with_free_minus_EI": true,
+        "lll_scale_bits_S": 57500,
+        "lll_det_U": 1,
+        "lll_inv_frob_floor_bits": 14372,
+        "lll_min_gs_floor_bits": 14374,
+        "lll_headroom_over_required_lambda1_bits": 325,
+        "implied_V0_log2": 47273,
+        "pillar2_true_V_cutoff_log2": 131074,
+        "overlap_margin_vs_true_P2_bits": 83801,
+        "stage2_bootstrap": null,
+        "integration_verification_tier": "DUAL_ENGINE_EXACT_MATCH (primitives.cpp adjoint == forward.cpp forward transport on all 36 scaled integers at 57,500 bits)"
+      }
+    },
+    "Q_{5,1}": {
+      "A": 5,
+      "B": 1,
+      "ratio_str": "5",
+      "equation": "5*f(x) = 1*f(y), f(t) = (t+5)(t+3)(t-1)(t-7)",
+      "real_ovals": 1,
+      "r_known": 7,
+      "torsion_and_simplicity_certificate": {
+        "good_prime_orders_Lp1": {
+          "11": 3620,
+          "13": 3723,
+          "17": 7857,
+          "19": 12709,
+          "23": 20376,
+          "29": 26337,
+          "31": 35901,
+          "37": 59750
+        },
+        "all_primes_gcd": 1,
+        "prime_to_p_reduction_verified": true,
+        "minimal_gcd1_witness_primes": [
+          11,
+          13
+        ],
+        "minimal_gcd1_witness_orders": [
+          3620,
+          3723
+        ],
+        "geometric_simplicity_witness_prime": 11,
+        "J_Q_tors": 0,
+        "status": "CERTIFIED"
+      },
+      "explicit_generators": {
+        "basepoint_P0": [
+          -5,
+          -5,
+          1
+        ],
+        "grid_generators": [
+          {
+            "label": "G1",
+            "grid_index": 1,
+            "affine_x_y": [
+              -5,
+              -3
+            ],
+            "divisor_rep": "[(-5, -3) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G2",
+            "grid_index": 2,
+            "affine_x_y": [
+              -5,
+              1
+            ],
+            "divisor_rep": "[(-5, 1) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G3",
+            "grid_index": 3,
+            "affine_x_y": [
+              -5,
+              7
+            ],
+            "divisor_rep": "[(-5, 7) - (-5, -5)]",
+            "house": 7
+          },
+          {
+            "label": "G4",
+            "grid_index": 4,
+            "affine_x_y": [
+              -3,
+              -5
+            ],
+            "divisor_rep": "[(-3, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G5",
+            "grid_index": 5,
+            "affine_x_y": [
+              -3,
+              -3
+            ],
+            "divisor_rep": "[(-3, -3) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G6",
+            "grid_index": 6,
+            "affine_x_y": [
+              -3,
+              1
+            ],
+            "divisor_rep": "[(-3, 1) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G8",
+            "grid_index": 8,
+            "affine_x_y": [
+              1,
+              -5
+            ],
+            "divisor_rep": "[(1, -5) - (-5, -5)]",
+            "house": 5
+          }
+        ],
+        "extra_non_grid_generators": [],
+        "generator_swap_audit_note": null
+      },
+      "independence_and_2saturation_certificate": {
+        "method": "EXACT_F2_MODULAR_BITANGENT_CHARACTERS_PLUS_H_NOT_IN_2JQ",
+        "relies_on_numerical_lll": false,
+        "frobenius_witnesses": {
+          "p7_pattern_7_4": 19,
+          "p9_pattern_1_9_9_9": 61,
+          "p_transvection_6swaps": 11,
+          "grid_char_rank_F2": 6,
+          "grid_rank": 7
+        },
+        "num_character_rows": 6,
+        "verified_F2_rank_on_generators": 6,
+        "H_eq_G1_plus_G2_plus_G3_in_kernel_verified": true,
+        "H_not_in_2JQ_via_p7_p9_verified": true,
+        "J_Q_2tors_eq_0": true,
+        "proves_exact_Z_linear_independence_of_r_generators": true,
+        "proves_exact_2_saturation_in_JQ": true,
+        "character_rows": [
+          {
+            "prime_p": 251,
+            "bitangent_1_y_eq_mx_plus_h": [
+              166,
+              109
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              209,
+              6
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 313,
+            "bitangent_1_y_eq_mx_plus_h": [
+              43,
+              243
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              77,
+              64
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 331,
+            "bitangent_1_y_eq_mx_plus_h": [
+              140,
+              260
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              211,
+              256
+            ],
+            "char_bits_on_generators": [
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 367,
+            "bitangent_1_y_eq_mx_plus_h": [
+              151,
+              100
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              211,
+              314
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 449,
+            "bitangent_1_y_eq_mx_plus_h": [
+              36,
+              215
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              160,
+              17
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "prime_p": 449,
+            "bitangent_1_y_eq_mx_plus_h": [
+              36,
+              215
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              179,
+              109
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "gaudron_and_lll_certificate": {
+        "theorem_reference": "Gaudron (2006) Ann. Sci. ENS 39(5) \u00a7\u00a73-4 & Prop. A.1 (111)-(113); Bosser-Gaudron (2004) Prop. 4.4; Gaudron-Remond Thm 1.1",
+        "ambient_abelian_variety": "J_{5,1}^11 (dim g = 33)",
+        "number_field": "Q((1/5)^(1/4)), degree D = 4 (Eisenstein)",
+        "polarization": "L = Theta tensor [-1]*Theta (translate at 2*P0), h^0(L) = 8",
+        "faltings_height_deligne": 41.789386,
+        "faltings_height_used_universal": 64,
+        "generator_height_bound_grid": "2^13 (tight <= 4704.48)",
+        "generator_height_bound_extra": "N/A",
+        "algebraic_subgroup_exclusion": "J_{5,1} geometrically simple (witness p=11); connected exceptional subgroup projects to abelian subvariety killed by phi; hypothesis (1) holds for V >= 2^10000 since log2(c12*c13*257) < 1000 and 2*m*E*I*||delta||_inf < 1/32.",
+        "gaudron_params": {
+          "r": 7,
+          "d_copies": 11,
+          "g_ambient_dim": 33,
+          "t_codim": 3,
+          "v": 36,
+          "c12_bits": 37,
+          "c13_bits": 683,
+          "c20": 25164,
+          "ineq_112_rhs_float": 13.952303,
+          "ineq_112_lhs_float": 18.0,
+          "e0_log2_C_ceil": 16171,
+          "e_T_log2_T_bound": 17152,
+          "e_N_log2_N0_bound": 11926,
+          "N0_decimal_digits": 3591,
+          "rounding_norm_factor": 11.6082,
+          "required_lambda1_bits": 11930,
+          "vol_unit_ball_Br": 4.724766,
+          "bosser_gaudron_I_max_bits_tight": 3171,
+          "bosser_gaudron_I_max_bits_used": 3220,
+          "period_index_E_max_bits_used": 123,
+          "height_shift_460r_plus_136": 3356
+        },
+        "lll_source_file": "w68_t2_q5_1_44k_closure.json",
+        "lll_lattice_dim": 11,
+        "lll_basis_order": [
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "G6",
+          "G8",
+          "G_inf",
+          "w1",
+          "w2",
+          "w3"
+        ],
+        "lll_is_homogeneous_with_free_minus_EI": true,
+        "lll_scale_bits_S": 44000,
+        "lll_det_U": 1,
+        "lll_inv_frob_floor_bits": 11996,
+        "lll_min_gs_floor_bits": 11999,
+        "lll_headroom_over_required_lambda1_bits": 66,
+        "implied_V0_log2": 35430,
+        "pillar2_true_V_cutoff_log2": 131074,
+        "overlap_margin_vs_true_P2_bits": 95644,
+        "stage2_bootstrap": null,
+        "integration_verification_tier": "SINGLE_ENGINE_ADJOINT_WITH_CANONICAL_IDENTITIES (working_bits=44544, all canonical/bitangent identities verified to > P - 100 bits, det(U)=1, independent PARI/GP inv-Frobenius)"
+      }
+    },
+    "Q_{5,3}": {
+      "A": 5,
+      "B": 3,
+      "ratio_str": "5/3",
+      "equation": "5*f(x) = 3*f(y), f(t) = (t+5)(t+3)(t-1)(t-7)",
+      "real_ovals": 1,
+      "r_known": 9,
+      "torsion_and_simplicity_certificate": {
+        "good_prime_orders_Lp1": {
+          "11": 3620,
+          "13": 4642,
+          "17": 9746,
+          "19": 10641,
+          "23": 19377,
+          "29": 32799,
+          "31": 39017,
+          "37": 75369
+        },
+        "all_primes_gcd": 1,
+        "prime_to_p_reduction_verified": true,
+        "minimal_gcd1_witness_primes": [
+          11,
+          19
+        ],
+        "minimal_gcd1_witness_orders": [
+          3620,
+          10641
+        ],
+        "geometric_simplicity_witness_prime": 11,
+        "J_Q_tors": 0,
+        "status": "CERTIFIED"
+      },
+      "explicit_generators": {
+        "basepoint_P0": [
+          -5,
+          -5,
+          1
+        ],
+        "grid_generators": [
+          {
+            "label": "G1",
+            "grid_index": 1,
+            "affine_x_y": [
+              -5,
+              -3
+            ],
+            "divisor_rep": "[(-5, -3) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G2",
+            "grid_index": 2,
+            "affine_x_y": [
+              -5,
+              1
+            ],
+            "divisor_rep": "[(-5, 1) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G3",
+            "grid_index": 3,
+            "affine_x_y": [
+              -5,
+              7
+            ],
+            "divisor_rep": "[(-5, 7) - (-5, -5)]",
+            "house": 7
+          },
+          {
+            "label": "G4",
+            "grid_index": 4,
+            "affine_x_y": [
+              -3,
+              -5
+            ],
+            "divisor_rep": "[(-3, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G5",
+            "grid_index": 5,
+            "affine_x_y": [
+              -3,
+              -3
+            ],
+            "divisor_rep": "[(-3, -3) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G6",
+            "grid_index": 6,
+            "affine_x_y": [
+              -3,
+              1
+            ],
+            "divisor_rep": "[(-3, 1) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G8",
+            "grid_index": 8,
+            "affine_x_y": [
+              1,
+              -5
+            ],
+            "divisor_rep": "[(1, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G10",
+            "grid_index": 10,
+            "affine_x_y": [
+              1,
+              1
+            ],
+            "divisor_rep": "[(1, 1) - (-5, -5)]",
+            "house": 1
+          }
+        ],
+        "extra_non_grid_generators": [
+          {
+            "label": "G_ext1",
+            "projective_X_Y_Z": [
+              3,
+              5,
+              1
+            ],
+            "affine_x_y": [
+              "3",
+              "5"
+            ],
+            "divisor_rep": "[(3, 5) - (-5, -5)]",
+            "house": 5,
+            "on_curve_verified": true
+          }
+        ],
+        "generator_swap_audit_note": null
+      },
+      "independence_and_2saturation_certificate": {
+        "method": "EXACT_F2_MODULAR_BITANGENT_CHARACTERS_PLUS_H_NOT_IN_2JQ",
+        "relies_on_numerical_lll": false,
+        "frobenius_witnesses": {
+          "p7_pattern_7_4": 29,
+          "p9_pattern_1_9_9_9": 19,
+          "p_transvection_6swaps": 11,
+          "grid_char_rank_F2": 7,
+          "grid_rank": 8
+        },
+        "num_character_rows": 8,
+        "verified_F2_rank_on_generators": 8,
+        "H_eq_G1_plus_G2_plus_G3_in_kernel_verified": true,
+        "H_not_in_2JQ_via_p7_p9_verified": true,
+        "J_Q_2tors_eq_0": true,
+        "proves_exact_Z_linear_independence_of_r_generators": true,
+        "proves_exact_2_saturation_in_JQ": true,
+        "character_rows": [
+          {
+            "prime_p": 139,
+            "bitangent_1_y_eq_mx_plus_h": [
+              88,
+              118
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              101,
+              129
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 199,
+            "bitangent_1_y_eq_mx_plus_h": [
+              89,
+              177
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              179,
+              171
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 257,
+            "bitangent_1_y_eq_mx_plus_h": [
+              54,
+              144
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              121,
+              114
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 257,
+            "bitangent_1_y_eq_mx_plus_h": [
+              54,
+              144
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              148,
+              228
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 373,
+            "bitangent_1_y_eq_mx_plus_h": [
+              23,
+              329
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              356,
+              108
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 389,
+            "bitangent_1_y_eq_mx_plus_h": [
+              32,
+              195
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              83,
+              335
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 389,
+            "bitangent_1_y_eq_mx_plus_h": [
+              32,
+              195
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              364,
+              244
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 397,
+            "bitangent_1_y_eq_mx_plus_h": [
+              18,
+              162
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              118,
+              148
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "gaudron_and_lll_certificate": {
+        "theorem_reference": "Gaudron (2006) Ann. Sci. ENS 39(5) \u00a7\u00a73-4 & Prop. A.1 (111)-(113); Bosser-Gaudron (2004) Prop. 4.4; Gaudron-Remond Thm 1.1",
+        "ambient_abelian_variety": "J_{5,3}^13 (dim g = 39)",
+        "number_field": "Q((3/5)^(1/4)), degree D = 4 (Eisenstein)",
+        "polarization": "L = Theta tensor [-1]*Theta (translate at 2*P0), h^0(L) = 8",
+        "faltings_height_deligne": 45.085223,
+        "faltings_height_used_universal": 64,
+        "generator_height_bound_grid": "2^13 (tight <= 4759.72)",
+        "generator_height_bound_extra": "2^14 (max house <= 861)",
+        "algebraic_subgroup_exclusion": "J_{5,3} geometrically simple (witness p=11); connected exceptional subgroup projects to abelian subvariety killed by phi; hypothesis (1) holds for V >= 2^10000 since log2(c12*c13*257) < 1000 and 2*m*E*I*||delta||_inf < 1/32.",
+        "gaudron_params": {
+          "r": 9,
+          "d_copies": 13,
+          "g_ambient_dim": 39,
+          "t_codim": 3,
+          "v": 42,
+          "c12_bits": 39,
+          "c13_bits": 829,
+          "c20": 35490,
+          "ineq_112_rhs_float": 16.277546,
+          "ineq_112_lhs_float": 21.0,
+          "e0_log2_C_ceil": 22942,
+          "e_T_log2_T_bound": 24097,
+          "e_N_log2_N0_bound": 16319,
+          "N0_decimal_digits": 4913,
+          "rounding_norm_factor": 13.3697,
+          "required_lambda1_bits": 16323,
+          "vol_unit_ball_Br": 3.298509,
+          "bosser_gaudron_I_max_bits_tight": 4077,
+          "bosser_gaudron_I_max_bits_used": 4140,
+          "period_index_E_max_bits_used": 123,
+          "height_shift_460r_plus_136": 4276
+        },
+        "lll_source_file": "w74_t1_q5_3_abelian_lll.json",
+        "lll_lattice_dim": 13,
+        "lll_basis_order": [
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "G6",
+          "G8",
+          "G10",
+          "P9",
+          "G_inf",
+          "w1",
+          "w2",
+          "w3"
+        ],
+        "lll_is_homogeneous_with_free_minus_EI": true,
+        "lll_scale_bits_S": 71000,
+        "lll_det_U": 1,
+        "lll_inv_frob_floor_bits": 16382,
+        "lll_min_gs_floor_bits": 16384,
+        "lll_headroom_over_required_lambda1_bits": 59,
+        "implied_V0_log2": 58957,
+        "pillar2_true_V_cutoff_log2": 131074,
+        "overlap_margin_vs_true_P2_bits": 72117,
+        "stage2_bootstrap": null,
+        "integration_verification_tier": "SINGLE_ENGINE_ADJOINT_WITH_CANONICAL_IDENTITIES (working_bits=71680, all canonical/bitangent identities verified to > P - 100 bits, det(U)=1, independent PARI/GP inv-Frobenius)"
+      }
+    },
+    "Q_{7,1}": {
+      "A": 7,
+      "B": 1,
+      "ratio_str": "7",
+      "equation": "7*f(x) = 1*f(y), f(t) = (t+5)(t+3)(t-1)(t-7)",
+      "real_ovals": 1,
+      "r_known": 9,
+      "torsion_and_simplicity_certificate": {
+        "good_prime_orders_Lp1": {
+          "11": 3246,
+          "13": 4747,
+          "17": 7857,
+          "19": 13614,
+          "23": 14572,
+          "29": 41845,
+          "31": 43159,
+          "37": 56304
+        },
+        "all_primes_gcd": 1,
+        "prime_to_p_reduction_verified": true,
+        "minimal_gcd1_witness_primes": [
+          11,
+          13
+        ],
+        "minimal_gcd1_witness_orders": [
+          3246,
+          4747
+        ],
+        "geometric_simplicity_witness_prime": 11,
+        "J_Q_tors": 0,
+        "status": "CERTIFIED"
+      },
+      "explicit_generators": {
+        "basepoint_P0": [
+          -5,
+          -5,
+          1
+        ],
+        "grid_generators": [
+          {
+            "label": "G1",
+            "grid_index": 1,
+            "affine_x_y": [
+              -5,
+              -3
+            ],
+            "divisor_rep": "[(-5, -3) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G2",
+            "grid_index": 2,
+            "affine_x_y": [
+              -5,
+              1
+            ],
+            "divisor_rep": "[(-5, 1) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G3",
+            "grid_index": 3,
+            "affine_x_y": [
+              -5,
+              7
+            ],
+            "divisor_rep": "[(-5, 7) - (-5, -5)]",
+            "house": 7
+          },
+          {
+            "label": "G4",
+            "grid_index": 4,
+            "affine_x_y": [
+              -3,
+              -5
+            ],
+            "divisor_rep": "[(-3, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G5",
+            "grid_index": 5,
+            "affine_x_y": [
+              -3,
+              -3
+            ],
+            "divisor_rep": "[(-3, -3) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G6",
+            "grid_index": 6,
+            "affine_x_y": [
+              -3,
+              1
+            ],
+            "divisor_rep": "[(-3, 1) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G8",
+            "grid_index": 8,
+            "affine_x_y": [
+              1,
+              -5
+            ],
+            "divisor_rep": "[(1, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G10",
+            "grid_index": 10,
+            "affine_x_y": [
+              1,
+              1
+            ],
+            "divisor_rep": "[(1, 1) - (-5, -5)]",
+            "house": 1
+          }
+        ],
+        "extra_non_grid_generators": [
+          {
+            "label": "G_ext1",
+            "projective_X_Y_Z": [
+              -1,
+              -7,
+              1
+            ],
+            "affine_x_y": [
+              "-1",
+              "-7"
+            ],
+            "divisor_rep": "[(-1, -7) - (-5, -5)]",
+            "house": 7,
+            "on_curve_verified": true
+          }
+        ],
+        "generator_swap_audit_note": null
+      },
+      "independence_and_2saturation_certificate": {
+        "method": "EXACT_F2_MODULAR_BITANGENT_CHARACTERS_PLUS_H_NOT_IN_2JQ",
+        "relies_on_numerical_lll": false,
+        "frobenius_witnesses": {
+          "p7_pattern_7_4": 31,
+          "p9_pattern_1_9_9_9": 13,
+          "p_transvection_6swaps": 59,
+          "grid_char_rank_F2": 7,
+          "grid_rank": 8
+        },
+        "num_character_rows": 8,
+        "verified_F2_rank_on_generators": 8,
+        "H_eq_G1_plus_G2_plus_G3_in_kernel_verified": true,
+        "H_not_in_2JQ_via_p7_p9_verified": true,
+        "J_Q_2tors_eq_0": true,
+        "proves_exact_Z_linear_independence_of_r_generators": true,
+        "proves_exact_2_saturation_in_JQ": true,
+        "character_rows": [
+          {
+            "prime_p": 43,
+            "bitangent_1_y_eq_mx_plus_h": [
+              2,
+              27
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              27,
+              30
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 43,
+            "bitangent_1_y_eq_mx_plus_h": [
+              2,
+              27
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              40,
+              32
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 71,
+            "bitangent_1_y_eq_mx_plus_h": [
+              21,
+              13
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              68,
+              60
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 73,
+            "bitangent_1_y_eq_mx_plus_h": [
+              31,
+              5
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              37,
+              15
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 73,
+            "bitangent_1_y_eq_mx_plus_h": [
+              31,
+              5
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              41,
+              17
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 107,
+            "bitangent_1_y_eq_mx_plus_h": [
+              57,
+              10
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              79,
+              45
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 163,
+            "bitangent_1_y_eq_mx_plus_h": [
+              35,
+              92
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              84,
+              57
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "prime_p": 167,
+            "bitangent_1_y_eq_mx_plus_h": [
+              45,
+              51
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              147,
+              99
+            ],
+            "char_bits_on_generators": [
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "gaudron_and_lll_certificate": {
+        "theorem_reference": "Gaudron (2006) Ann. Sci. ENS 39(5) \u00a7\u00a73-4 & Prop. A.1 (111)-(113); Bosser-Gaudron (2004) Prop. 4.4; Gaudron-Remond Thm 1.1",
+        "ambient_abelian_variety": "J_{7,1}^13 (dim g = 39)",
+        "number_field": "Q((1/7)^(1/4)), degree D = 4 (Eisenstein)",
+        "polarization": "L = Theta tensor [-1]*Theta (translate at 2*P0), h^0(L) = 8",
+        "faltings_height_deligne": 42.798803,
+        "faltings_height_used_universal": 64,
+        "generator_height_bound_grid": "2^13 (tight <= 4759.72)",
+        "generator_height_bound_extra": "2^14 (max house <= 861)",
+        "algebraic_subgroup_exclusion": "J_{7,1} geometrically simple (witness p=11); connected exceptional subgroup projects to abelian subvariety killed by phi; hypothesis (1) holds for V >= 2^10000 since log2(c12*c13*257) < 1000 and 2*m*E*I*||delta||_inf < 1/32.",
+        "gaudron_params": {
+          "r": 9,
+          "d_copies": 13,
+          "g_ambient_dim": 39,
+          "t_codim": 3,
+          "v": 42,
+          "c12_bits": 39,
+          "c13_bits": 829,
+          "c20": 35490,
+          "ineq_112_rhs_float": 16.277546,
+          "ineq_112_lhs_float": 21.0,
+          "e0_log2_C_ceil": 22942,
+          "e_T_log2_T_bound": 24097,
+          "e_N_log2_N0_bound": 16319,
+          "N0_decimal_digits": 4913,
+          "rounding_norm_factor": 13.3697,
+          "required_lambda1_bits": 16323,
+          "vol_unit_ball_Br": 3.298509,
+          "bosser_gaudron_I_max_bits_tight": 4077,
+          "bosser_gaudron_I_max_bits_used": 4140,
+          "period_index_E_max_bits_used": 123,
+          "height_shift_460r_plus_136": 4276
+        },
+        "lll_source_file": "w71_t3_q7_1_abelian_lll.json",
+        "lll_lattice_dim": 13,
+        "lll_basis_order": [
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "G6",
+          "G8",
+          "G10",
+          "G_ext",
+          "G_inf",
+          "w1",
+          "w2",
+          "w3"
+        ],
+        "lll_is_homogeneous_with_free_minus_EI": true,
+        "lll_scale_bits_S": 71000,
+        "lll_det_U": 1,
+        "lll_inv_frob_floor_bits": 16381,
+        "lll_min_gs_floor_bits": 16383,
+        "lll_headroom_over_required_lambda1_bits": 58,
+        "implied_V0_log2": 58957,
+        "pillar2_true_V_cutoff_log2": 131074,
+        "overlap_margin_vs_true_P2_bits": 72117,
+        "stage2_bootstrap": null,
+        "integration_verification_tier": "SINGLE_ENGINE_ADJOINT_WITH_CANONICAL_IDENTITIES (working_bits=71680, all canonical/bitangent identities verified to > P - 100 bits, det(U)=1, independent PARI/GP inv-Frobenius)"
+      }
+    },
+    "Q_{7,3}": {
+      "A": 7,
+      "B": 3,
+      "ratio_str": "7/3",
+      "equation": "7*f(x) = 3*f(y), f(t) = (t+5)(t+3)(t-1)(t-7)",
+      "real_ovals": 1,
+      "r_known": 8,
+      "torsion_and_simplicity_certificate": {
+        "good_prime_orders_Lp1": {
+          "11": 2712,
+          "13": 4642,
+          "17": 7246,
+          "19": 10362,
+          "23": 14572,
+          "29": 38463,
+          "31": 38137,
+          "37": 78155
+        },
+        "all_primes_gcd": 1,
+        "prime_to_p_reduction_verified": true,
+        "minimal_gcd1_witness_primes": [
+          11,
+          31
+        ],
+        "minimal_gcd1_witness_orders": [
+          2712,
+          38137
+        ],
+        "geometric_simplicity_witness_prime": 11,
+        "J_Q_tors": 0,
+        "status": "CERTIFIED"
+      },
+      "explicit_generators": {
+        "basepoint_P0": [
+          -5,
+          -5,
+          1
+        ],
+        "grid_generators": [
+          {
+            "label": "G1",
+            "grid_index": 1,
+            "affine_x_y": [
+              -5,
+              -3
+            ],
+            "divisor_rep": "[(-5, -3) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G2",
+            "grid_index": 2,
+            "affine_x_y": [
+              -5,
+              1
+            ],
+            "divisor_rep": "[(-5, 1) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G3",
+            "grid_index": 3,
+            "affine_x_y": [
+              -5,
+              7
+            ],
+            "divisor_rep": "[(-5, 7) - (-5, -5)]",
+            "house": 7
+          },
+          {
+            "label": "G4",
+            "grid_index": 4,
+            "affine_x_y": [
+              -3,
+              -5
+            ],
+            "divisor_rep": "[(-3, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G5",
+            "grid_index": 5,
+            "affine_x_y": [
+              -3,
+              -3
+            ],
+            "divisor_rep": "[(-3, -3) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G6",
+            "grid_index": 6,
+            "affine_x_y": [
+              -3,
+              1
+            ],
+            "divisor_rep": "[(-3, 1) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G8",
+            "grid_index": 8,
+            "affine_x_y": [
+              1,
+              -5
+            ],
+            "divisor_rep": "[(1, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G10",
+            "grid_index": 10,
+            "affine_x_y": [
+              1,
+              1
+            ],
+            "divisor_rep": "[(1, 1) - (-5, -5)]",
+            "house": 1
+          }
+        ],
+        "extra_non_grid_generators": [],
+        "generator_swap_audit_note": null
+      },
+      "independence_and_2saturation_certificate": {
+        "method": "EXACT_F2_MODULAR_BITANGENT_CHARACTERS_PLUS_H_NOT_IN_2JQ",
+        "relies_on_numerical_lll": false,
+        "frobenius_witnesses": {
+          "p7_pattern_7_4": 41,
+          "p9_pattern_1_9_9_9": 47,
+          "p_transvection_6swaps": 13,
+          "grid_char_rank_F2": 7,
+          "grid_rank": 8
+        },
+        "num_character_rows": 7,
+        "verified_F2_rank_on_generators": 7,
+        "H_eq_G1_plus_G2_plus_G3_in_kernel_verified": true,
+        "H_not_in_2JQ_via_p7_p9_verified": true,
+        "J_Q_2tors_eq_0": true,
+        "proves_exact_Z_linear_independence_of_r_generators": true,
+        "proves_exact_2_saturation_in_JQ": true,
+        "character_rows": [
+          {
+            "prime_p": 157,
+            "bitangent_1_y_eq_mx_plus_h": [
+              23,
+              127
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              27,
+              2
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 281,
+            "bitangent_1_y_eq_mx_plus_h": [
+              200,
+              55
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              270,
+              59
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 347,
+            "bitangent_1_y_eq_mx_plus_h": [
+              13,
+              301
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              335,
+              20
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "prime_p": 397,
+            "bitangent_1_y_eq_mx_plus_h": [
+              14,
+              366
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              339,
+              217
+            ],
+            "char_bits_on_generators": [
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 421,
+            "bitangent_1_y_eq_mx_plus_h": [
+              332,
+              237
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              387,
+              309
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 457,
+            "bitangent_1_y_eq_mx_plus_h": [
+              11,
+              399
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              14,
+              145
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 499,
+            "bitangent_1_y_eq_mx_plus_h": [
+              124,
+              269
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              233,
+              223
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "gaudron_and_lll_certificate": {
+        "theorem_reference": "Gaudron (2006) Ann. Sci. ENS 39(5) \u00a7\u00a73-4 & Prop. A.1 (111)-(113); Bosser-Gaudron (2004) Prop. 4.4; Gaudron-Remond Thm 1.1",
+        "ambient_abelian_variety": "J_{7,3}^12 (dim g = 36)",
+        "number_field": "Q((3/7)^(1/4)), degree D = 4 (Eisenstein)",
+        "polarization": "L = Theta tensor [-1]*Theta (translate at 2*P0), h^0(L) = 8",
+        "faltings_height_deligne": 46.09464,
+        "faltings_height_used_universal": 64,
+        "generator_height_bound_grid": "2^13 (tight <= 4802.56)",
+        "generator_height_bound_extra": "N/A",
+        "algebraic_subgroup_exclusion": "J_{7,3} geometrically simple (witness p=11); connected exceptional subgroup projects to abelian subvariety killed by phi; hypothesis (1) holds for V >= 2^10000 since log2(c12*c13*257) < 1000 and 2*m*E*I*||delta||_inf < 1/32.",
+        "gaudron_params": {
+          "r": 8,
+          "d_copies": 12,
+          "g_ambient_dim": 36,
+          "t_codim": 3,
+          "v": 39,
+          "c12_bits": 38,
+          "c13_bits": 755,
+          "c20": 30069,
+          "ineq_112_rhs_float": 15.114918,
+          "ineq_112_lhs_float": 19.5,
+          "e0_log2_C_ceil": 19397,
+          "e_T_log2_T_bound": 20465,
+          "e_N_log2_N0_bound": 14043,
+          "N0_decimal_digits": 4228,
+          "rounding_norm_factor": 12.49,
+          "required_lambda1_bits": 14047,
+          "vol_unit_ball_Br": 4.058712,
+          "bosser_gaudron_I_max_bits_tight": 3624,
+          "bosser_gaudron_I_max_bits_used": 3680,
+          "period_index_E_max_bits_used": 123,
+          "height_shift_460r_plus_136": 3816
+        },
+        "lll_source_file": "w72_t1_q7_3_abelian_lll.json",
+        "lll_lattice_dim": 12,
+        "lll_basis_order": [
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "G6",
+          "G8",
+          "G10",
+          "G_inf",
+          "w1",
+          "w2",
+          "w3"
+        ],
+        "lll_is_homogeneous_with_free_minus_EI": true,
+        "lll_scale_bits_S": 58000,
+        "lll_det_U": 1,
+        "lll_inv_frob_floor_bits": 14497,
+        "lll_min_gs_floor_bits": 14499,
+        "lll_headroom_over_required_lambda1_bits": 450,
+        "implied_V0_log2": 47773,
+        "pillar2_true_V_cutoff_log2": 131074,
+        "overlap_margin_vs_true_P2_bits": 83301,
+        "stage2_bootstrap": null,
+        "integration_verification_tier": "SINGLE_ENGINE_ADJOINT_WITH_CANONICAL_IDENTITIES (working_bits=58624, all canonical/bitangent identities verified to > P - 100 bits, det(U)=1, independent PARI/GP inv-Frobenius)"
+      }
+    },
+    "Q_{7,5}": {
+      "A": 7,
+      "B": 5,
+      "ratio_str": "7/5",
+      "equation": "7*f(x) = 5*f(y), f(t) = (t+5)(t+3)(t-1)(t-7)",
+      "real_ovals": 1,
+      "r_known": 8,
+      "torsion_and_simplicity_certificate": {
+        "good_prime_orders_Lp1": {
+          "11": 3246,
+          "13": 4385,
+          "17": 7246,
+          "19": 12324,
+          "23": 13925,
+          "29": 26607,
+          "31": 42817,
+          "37": 67920
+        },
+        "all_primes_gcd": 1,
+        "prime_to_p_reduction_verified": true,
+        "minimal_gcd1_witness_primes": [
+          11,
+          13
+        ],
+        "minimal_gcd1_witness_orders": [
+          3246,
+          4385
+        ],
+        "geometric_simplicity_witness_prime": 11,
+        "J_Q_tors": 0,
+        "status": "CERTIFIED"
+      },
+      "explicit_generators": {
+        "basepoint_P0": [
+          -5,
+          -5,
+          1
+        ],
+        "grid_generators": [
+          {
+            "label": "G1",
+            "grid_index": 1,
+            "affine_x_y": [
+              -5,
+              -3
+            ],
+            "divisor_rep": "[(-5, -3) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G2",
+            "grid_index": 2,
+            "affine_x_y": [
+              -5,
+              1
+            ],
+            "divisor_rep": "[(-5, 1) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G3",
+            "grid_index": 3,
+            "affine_x_y": [
+              -5,
+              7
+            ],
+            "divisor_rep": "[(-5, 7) - (-5, -5)]",
+            "house": 7
+          },
+          {
+            "label": "G4",
+            "grid_index": 4,
+            "affine_x_y": [
+              -3,
+              -5
+            ],
+            "divisor_rep": "[(-3, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G5",
+            "grid_index": 5,
+            "affine_x_y": [
+              -3,
+              -3
+            ],
+            "divisor_rep": "[(-3, -3) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G6",
+            "grid_index": 6,
+            "affine_x_y": [
+              -3,
+              1
+            ],
+            "divisor_rep": "[(-3, 1) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G8",
+            "grid_index": 8,
+            "affine_x_y": [
+              1,
+              -5
+            ],
+            "divisor_rep": "[(1, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G10",
+            "grid_index": 10,
+            "affine_x_y": [
+              1,
+              1
+            ],
+            "divisor_rep": "[(1, 1) - (-5, -5)]",
+            "house": 1
+          }
+        ],
+        "extra_non_grid_generators": [],
+        "generator_swap_audit_note": null
+      },
+      "independence_and_2saturation_certificate": {
+        "method": "EXACT_F2_MODULAR_BITANGENT_CHARACTERS_PLUS_H_NOT_IN_2JQ",
+        "relies_on_numerical_lll": false,
+        "frobenius_witnesses": {
+          "p7_pattern_7_4": 23,
+          "p9_pattern_1_9_9_9": 29,
+          "p_transvection_6swaps": 43,
+          "grid_char_rank_F2": 7,
+          "grid_rank": 8
+        },
+        "num_character_rows": 7,
+        "verified_F2_rank_on_generators": 7,
+        "H_eq_G1_plus_G2_plus_G3_in_kernel_verified": true,
+        "H_not_in_2JQ_via_p7_p9_verified": true,
+        "J_Q_2tors_eq_0": true,
+        "proves_exact_Z_linear_independence_of_r_generators": true,
+        "proves_exact_2_saturation_in_JQ": true,
+        "character_rows": [
+          {
+            "prime_p": 59,
+            "bitangent_1_y_eq_mx_plus_h": [
+              17,
+              30
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              46,
+              57
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 79,
+            "bitangent_1_y_eq_mx_plus_h": [
+              19,
+              40
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              58,
+              61
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 83,
+            "bitangent_1_y_eq_mx_plus_h": [
+              39,
+              11
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              82,
+              67
+            ],
+            "char_bits_on_generators": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "prime_p": 137,
+            "bitangent_1_y_eq_mx_plus_h": [
+              13,
+              112
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              35,
+              62
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 151,
+            "bitangent_1_y_eq_mx_plus_h": [
+              50,
+              83
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              101,
+              134
+            ],
+            "char_bits_on_generators": [
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 173,
+            "bitangent_1_y_eq_mx_plus_h": [
+              77,
+              170
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              160,
+              49
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 379,
+            "bitangent_1_y_eq_mx_plus_h": [
+              76,
+              100
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              368,
+              224
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "gaudron_and_lll_certificate": {
+        "theorem_reference": "Gaudron (2006) Ann. Sci. ENS 39(5) \u00a7\u00a73-4 & Prop. A.1 (111)-(113); Bosser-Gaudron (2004) Prop. 4.4; Gaudron-Remond Thm 1.1",
+        "ambient_abelian_variety": "J_{7,5}^12 (dim g = 36)",
+        "number_field": "Q((5/7)^(1/4)), degree D = 4 (Eisenstein)",
+        "polarization": "L = Theta tensor [-1]*Theta (translate at 2*P0), h^0(L) = 8",
+        "faltings_height_deligne": 47.627117,
+        "faltings_height_used_universal": 64,
+        "generator_height_bound_grid": "2^13 (tight <= 4837.57)",
+        "generator_height_bound_extra": "N/A",
+        "algebraic_subgroup_exclusion": "J_{7,5} geometrically simple (witness p=11); connected exceptional subgroup projects to abelian subvariety killed by phi; hypothesis (1) holds for V >= 2^10000 since log2(c12*c13*257) < 1000 and 2*m*E*I*||delta||_inf < 1/32.",
+        "gaudron_params": {
+          "r": 8,
+          "d_copies": 12,
+          "g_ambient_dim": 36,
+          "t_codim": 3,
+          "v": 39,
+          "c12_bits": 38,
+          "c13_bits": 755,
+          "c20": 30069,
+          "ineq_112_rhs_float": 15.114918,
+          "ineq_112_lhs_float": 19.5,
+          "e0_log2_C_ceil": 19397,
+          "e_T_log2_T_bound": 20465,
+          "e_N_log2_N0_bound": 14043,
+          "N0_decimal_digits": 4228,
+          "rounding_norm_factor": 12.49,
+          "required_lambda1_bits": 14047,
+          "vol_unit_ball_Br": 4.058712,
+          "bosser_gaudron_I_max_bits_tight": 3624,
+          "bosser_gaudron_I_max_bits_used": 3680,
+          "period_index_E_max_bits_used": 123,
+          "height_shift_460r_plus_136": 3816
+        },
+        "lll_source_file": "w72_t2_q7_5_abelian_lll.json",
+        "lll_lattice_dim": 12,
+        "lll_basis_order": [
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "G6",
+          "G8",
+          "G10",
+          "G_inf",
+          "w1",
+          "w2",
+          "w3"
+        ],
+        "lll_is_homogeneous_with_free_minus_EI": true,
+        "lll_scale_bits_S": 57000,
+        "lll_det_U": 1,
+        "lll_inv_frob_floor_bits": 14247,
+        "lll_min_gs_floor_bits": 14249,
+        "lll_headroom_over_required_lambda1_bits": 200,
+        "implied_V0_log2": 46773,
+        "pillar2_true_V_cutoff_log2": 131074,
+        "overlap_margin_vs_true_P2_bits": 84301,
+        "stage2_bootstrap": null,
+        "integration_verification_tier": "SINGLE_ENGINE_ADJOINT_WITH_CANONICAL_IDENTITIES (working_bits=57600, all canonical/bitangent identities verified to > P - 100 bits, det(U)=1, independent PARI/GP inv-Frobenius)"
+      }
+    },
+    "Q_{15,1}": {
+      "A": 15,
+      "B": 1,
+      "ratio_str": "15",
+      "equation": "15*f(x) = 1*f(y), f(t) = (t+5)(t+3)(t-1)(t-7)",
+      "real_ovals": 2,
+      "r_known": 9,
+      "torsion_and_simplicity_certificate": {
+        "good_prime_orders_Lp1": {
+          "11": 3675,
+          "13": 4747,
+          "17": 7246,
+          "19": 10362,
+          "23": 17894,
+          "29": 29450,
+          "31": 31240,
+          "37": 59750
+        },
+        "all_primes_gcd": 1,
+        "prime_to_p_reduction_verified": true,
+        "minimal_gcd1_witness_primes": [
+          11,
+          13
+        ],
+        "minimal_gcd1_witness_orders": [
+          3675,
+          4747
+        ],
+        "geometric_simplicity_witness_prime": 11,
+        "J_Q_tors": 0,
+        "status": "CERTIFIED"
+      },
+      "explicit_generators": {
+        "basepoint_P0": [
+          -5,
+          -5,
+          1
+        ],
+        "grid_generators": [
+          {
+            "label": "G1",
+            "grid_index": 1,
+            "affine_x_y": [
+              -5,
+              -3
+            ],
+            "divisor_rep": "[(-5, -3) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G2",
+            "grid_index": 2,
+            "affine_x_y": [
+              -5,
+              1
+            ],
+            "divisor_rep": "[(-5, 1) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G3",
+            "grid_index": 3,
+            "affine_x_y": [
+              -5,
+              7
+            ],
+            "divisor_rep": "[(-5, 7) - (-5, -5)]",
+            "house": 7
+          },
+          {
+            "label": "G4",
+            "grid_index": 4,
+            "affine_x_y": [
+              -3,
+              -5
+            ],
+            "divisor_rep": "[(-3, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G5",
+            "grid_index": 5,
+            "affine_x_y": [
+              -3,
+              -3
+            ],
+            "divisor_rep": "[(-3, -3) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G6",
+            "grid_index": 6,
+            "affine_x_y": [
+              -3,
+              1
+            ],
+            "divisor_rep": "[(-3, 1) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G8",
+            "grid_index": 8,
+            "affine_x_y": [
+              1,
+              -5
+            ],
+            "divisor_rep": "[(1, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G10",
+            "grid_index": 10,
+            "affine_x_y": [
+              1,
+              1
+            ],
+            "divisor_rep": "[(1, 1) - (-5, -5)]",
+            "house": 1
+          }
+        ],
+        "extra_non_grid_generators": [
+          {
+            "label": "G_ext1",
+            "projective_X_Y_Z": [
+              9,
+              15,
+              1
+            ],
+            "affine_x_y": [
+              "9",
+              "15"
+            ],
+            "divisor_rep": "[(9, 15) - (-5, -5)]",
+            "house": 15,
+            "on_curve_verified": true
+          }
+        ],
+        "generator_swap_audit_note": null
+      },
+      "independence_and_2saturation_certificate": {
+        "method": "EXACT_F2_MODULAR_BITANGENT_CHARACTERS_PLUS_H_NOT_IN_2JQ",
+        "relies_on_numerical_lll": false,
+        "frobenius_witnesses": {
+          "p7_pattern_7_4": 11,
+          "p9_pattern_1_9_9_9": 13,
+          "p_transvection_6swaps": 29,
+          "grid_char_rank_F2": 7,
+          "grid_rank": 8
+        },
+        "num_character_rows": 8,
+        "verified_F2_rank_on_generators": 8,
+        "H_eq_G1_plus_G2_plus_G3_in_kernel_verified": true,
+        "H_not_in_2JQ_via_p7_p9_verified": true,
+        "J_Q_2tors_eq_0": true,
+        "proves_exact_Z_linear_independence_of_r_generators": true,
+        "proves_exact_2_saturation_in_JQ": true,
+        "character_rows": [
+          {
+            "prime_p": 313,
+            "bitangent_1_y_eq_mx_plus_h": [
+              101,
+              129
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              301,
+              30
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 317,
+            "bitangent_1_y_eq_mx_plus_h": [
+              166,
+              54
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              168,
+              51
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "prime_p": 317,
+            "bitangent_1_y_eq_mx_plus_h": [
+              166,
+              54
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              227,
+              53
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 379,
+            "bitangent_1_y_eq_mx_plus_h": [
+              304,
+              233
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              345,
+              367
+            ],
+            "char_bits_on_generators": [
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "prime_p": 461,
+            "bitangent_1_y_eq_mx_plus_h": [
+              153,
+              129
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              456,
+              397
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "prime_p": 463,
+            "bitangent_1_y_eq_mx_plus_h": [
+              88,
+              333
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              278,
+              36
+            ],
+            "char_bits_on_generators": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 499,
+            "bitangent_1_y_eq_mx_plus_h": [
+              220,
+              361
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              273,
+              187
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 569,
+            "bitangent_1_y_eq_mx_plus_h": [
+              124,
+              462
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              206,
+              167
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "gaudron_and_lll_certificate": {
+        "theorem_reference": "Gaudron (2006) Ann. Sci. ENS 39(5) \u00a7\u00a73-4 & Prop. A.1 (111)-(113); Bosser-Gaudron (2004) Prop. 4.4; Gaudron-Remond Thm 1.1",
+        "ambient_abelian_variety": "J_{15,1}^13 (dim g = 39)",
+        "number_field": "Q((1/15)^(1/4)), degree D = 4 (Eisenstein)",
+        "polarization": "L = Theta tensor [-1]*Theta (translate at 2*P0), h^0(L) = 8",
+        "faltings_height_deligne": 45.085223,
+        "faltings_height_used_universal": 64,
+        "generator_height_bound_grid": "2^13 (tight <= 4892.80)",
+        "generator_height_bound_extra": "2^14 (max house <= 861)",
+        "algebraic_subgroup_exclusion": "J_{15,1} geometrically simple (witness p=11); connected exceptional subgroup projects to abelian subvariety killed by phi; hypothesis (1) holds for V >= 2^10000 since log2(c12*c13*257) < 1000 and 2*m*E*I*||delta||_inf < 1/32.",
+        "gaudron_params": {
+          "r": 9,
+          "d_copies": 13,
+          "g_ambient_dim": 39,
+          "t_codim": 3,
+          "v": 42,
+          "c12_bits": 39,
+          "c13_bits": 829,
+          "c20": 35490,
+          "ineq_112_rhs_float": 16.277546,
+          "ineq_112_lhs_float": 21.0,
+          "e0_log2_C_ceil": 22942,
+          "e_T_log2_T_bound": 24097,
+          "e_N_log2_N0_bound": 16319,
+          "N0_decimal_digits": 4913,
+          "rounding_norm_factor": 13.3697,
+          "required_lambda1_bits": 16323,
+          "vol_unit_ball_Br": 3.298509,
+          "bosser_gaudron_I_max_bits_tight": 4077,
+          "bosser_gaudron_I_max_bits_used": 4140,
+          "period_index_E_max_bits_used": 123,
+          "height_shift_460r_plus_136": 4276
+        },
+        "lll_source_file": "w74_t2_q15_1_abelian_lll.json",
+        "lll_lattice_dim": 13,
+        "lll_basis_order": [
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "G6",
+          "G8",
+          "G10",
+          "G_ext",
+          "G_inf",
+          "w1",
+          "w2",
+          "w3"
+        ],
+        "lll_is_homogeneous_with_free_minus_EI": true,
+        "lll_scale_bits_S": 71000,
+        "lll_det_U": 1,
+        "lll_inv_frob_floor_bits": 16381,
+        "lll_min_gs_floor_bits": 16383,
+        "lll_headroom_over_required_lambda1_bits": 58,
+        "implied_V0_log2": 58957,
+        "pillar2_true_V_cutoff_log2": 131074,
+        "overlap_margin_vs_true_P2_bits": 72117,
+        "stage2_bootstrap": null,
+        "integration_verification_tier": "SINGLE_ENGINE_ADJOINT_WITH_CANONICAL_IDENTITIES (working_bits=71680, all canonical/bitangent identities verified to > P - 100 bits, det(U)=1, independent PARI/GP inv-Frobenius)"
+      }
+    },
+    "Q_{15,7}": {
+      "A": 15,
+      "B": 7,
+      "ratio_str": "15/7",
+      "equation": "15*f(x) = 7*f(y), f(t) = (t+5)(t+3)(t-1)(t-7)",
+      "real_ovals": 1,
+      "r_known": 8,
+      "torsion_and_simplicity_certificate": {
+        "good_prime_orders_Lp1": {
+          "11": 2856,
+          "13": 4385,
+          "17": 7857,
+          "19": 11213,
+          "23": 16902,
+          "29": 30899,
+          "31": 39346,
+          "37": 52412
+        },
+        "all_primes_gcd": 1,
+        "prime_to_p_reduction_verified": true,
+        "minimal_gcd1_witness_primes": [
+          11,
+          13
+        ],
+        "minimal_gcd1_witness_orders": [
+          2856,
+          4385
+        ],
+        "geometric_simplicity_witness_prime": 13,
+        "J_Q_tors": 0,
+        "status": "CERTIFIED"
+      },
+      "explicit_generators": {
+        "basepoint_P0": [
+          -5,
+          -5,
+          1
+        ],
+        "grid_generators": [
+          {
+            "label": "G1",
+            "grid_index": 1,
+            "affine_x_y": [
+              -5,
+              -3
+            ],
+            "divisor_rep": "[(-5, -3) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G2",
+            "grid_index": 2,
+            "affine_x_y": [
+              -5,
+              1
+            ],
+            "divisor_rep": "[(-5, 1) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G3",
+            "grid_index": 3,
+            "affine_x_y": [
+              -5,
+              7
+            ],
+            "divisor_rep": "[(-5, 7) - (-5, -5)]",
+            "house": 7
+          },
+          {
+            "label": "G4",
+            "grid_index": 4,
+            "affine_x_y": [
+              -3,
+              -5
+            ],
+            "divisor_rep": "[(-3, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G5",
+            "grid_index": 5,
+            "affine_x_y": [
+              -3,
+              -3
+            ],
+            "divisor_rep": "[(-3, -3) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G6",
+            "grid_index": 6,
+            "affine_x_y": [
+              -3,
+              1
+            ],
+            "divisor_rep": "[(-3, 1) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G8",
+            "grid_index": 8,
+            "affine_x_y": [
+              1,
+              -5
+            ],
+            "divisor_rep": "[(1, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G10",
+            "grid_index": 10,
+            "affine_x_y": [
+              1,
+              1
+            ],
+            "divisor_rep": "[(1, 1) - (-5, -5)]",
+            "house": 1
+          }
+        ],
+        "extra_non_grid_generators": [],
+        "generator_swap_audit_note": null
+      },
+      "independence_and_2saturation_certificate": {
+        "method": "EXACT_F2_MODULAR_BITANGENT_CHARACTERS_PLUS_H_NOT_IN_2JQ",
+        "relies_on_numerical_lll": false,
+        "frobenius_witnesses": {
+          "p7_pattern_7_4": 53,
+          "p9_pattern_1_9_9_9": 29,
+          "p_transvection_6swaps": 37,
+          "grid_char_rank_F2": 7,
+          "grid_rank": 8
+        },
+        "num_character_rows": 7,
+        "verified_F2_rank_on_generators": 7,
+        "H_eq_G1_plus_G2_plus_G3_in_kernel_verified": true,
+        "H_not_in_2JQ_via_p7_p9_verified": true,
+        "J_Q_2tors_eq_0": true,
+        "proves_exact_Z_linear_independence_of_r_generators": true,
+        "proves_exact_2_saturation_in_JQ": true,
+        "character_rows": [
+          {
+            "prime_p": 61,
+            "bitangent_1_y_eq_mx_plus_h": [
+              14,
+              8
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              22,
+              10
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 61,
+            "bitangent_1_y_eq_mx_plus_h": [
+              14,
+              8
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              24,
+              53
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 73,
+            "bitangent_1_y_eq_mx_plus_h": [
+              49,
+              14
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              61,
+              11
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "prime_p": 241,
+            "bitangent_1_y_eq_mx_plus_h": [
+              187,
+              167
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              208,
+              150
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 349,
+            "bitangent_1_y_eq_mx_plus_h": [
+              67,
+              216
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              282,
+              7
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 359,
+            "bitangent_1_y_eq_mx_plus_h": [
+              163,
+              68
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              294,
+              30
+            ],
+            "char_bits_on_generators": [
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 401,
+            "bitangent_1_y_eq_mx_plus_h": [
+              83,
+              10
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              88,
+              352
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "gaudron_and_lll_certificate": {
+        "theorem_reference": "Gaudron (2006) Ann. Sci. ENS 39(5) \u00a7\u00a73-4 & Prop. A.1 (111)-(113); Bosser-Gaudron (2004) Prop. 4.4; Gaudron-Remond Thm 1.1",
+        "ambient_abelian_variety": "J_{15,7}^12 (dim g = 36)",
+        "number_field": "Q((7/15)^(1/4)), degree D = 4 (Eisenstein)",
+        "polarization": "L = Theta tensor [-1]*Theta (translate at 2*P0), h^0(L) = 8",
+        "faltings_height_deligne": 50.922954,
+        "faltings_height_used_universal": 64,
+        "generator_height_bound_grid": "2^13 (tight <= 4953.95)",
+        "generator_height_bound_extra": "N/A",
+        "algebraic_subgroup_exclusion": "J_{15,7} geometrically simple (witness p=13); connected exceptional subgroup projects to abelian subvariety killed by phi; hypothesis (1) holds for V >= 2^10000 since log2(c12*c13*257) < 1000 and 2*m*E*I*||delta||_inf < 1/32.",
+        "gaudron_params": {
+          "r": 8,
+          "d_copies": 12,
+          "g_ambient_dim": 36,
+          "t_codim": 3,
+          "v": 39,
+          "c12_bits": 38,
+          "c13_bits": 755,
+          "c20": 30069,
+          "ineq_112_rhs_float": 15.114918,
+          "ineq_112_lhs_float": 19.5,
+          "e0_log2_C_ceil": 19397,
+          "e_T_log2_T_bound": 20465,
+          "e_N_log2_N0_bound": 14043,
+          "N0_decimal_digits": 4228,
+          "rounding_norm_factor": 12.49,
+          "required_lambda1_bits": 14047,
+          "vol_unit_ball_Br": 4.058712,
+          "bosser_gaudron_I_max_bits_tight": 3624,
+          "bosser_gaudron_I_max_bits_used": 3680,
+          "period_index_E_max_bits_used": 123,
+          "height_shift_460r_plus_136": 3816
+        },
+        "lll_source_file": "w73_t1_q15_7_abelian_lll.json",
+        "lll_lattice_dim": 12,
+        "lll_basis_order": [
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "G6",
+          "G8",
+          "G10",
+          "G_inf",
+          "w1",
+          "w2",
+          "w3"
+        ],
+        "lll_is_homogeneous_with_free_minus_EI": true,
+        "lll_scale_bits_S": 58000,
+        "lll_det_U": 1,
+        "lll_inv_frob_floor_bits": 14497,
+        "lll_min_gs_floor_bits": 14499,
+        "lll_headroom_over_required_lambda1_bits": 450,
+        "implied_V0_log2": 47773,
+        "pillar2_true_V_cutoff_log2": 131074,
+        "overlap_margin_vs_true_P2_bits": 83301,
+        "stage2_bootstrap": null,
+        "integration_verification_tier": "SINGLE_ENGINE_ADJOINT_WITH_CANONICAL_IDENTITIES (working_bits=58624, all canonical/bitangent identities verified to > P - 100 bits, det(U)=1, independent PARI/GP inv-Frobenius)"
+      }
+    },
+    "Q_{21,1}": {
+      "A": 21,
+      "B": 1,
+      "ratio_str": "21",
+      "equation": "21*f(x) = 1*f(y), f(t) = (t+5)(t+3)(t-1)(t-7)",
+      "real_ovals": 2,
+      "r_known": 9,
+      "torsion_and_simplicity_certificate": {
+        "good_prime_orders_Lp1": {
+          "11": 2856,
+          "13": 3723,
+          "17": 9746,
+          "19": 10728,
+          "23": 19268,
+          "29": 32799,
+          "31": 41264,
+          "37": 57796
+        },
+        "all_primes_gcd": 1,
+        "prime_to_p_reduction_verified": true,
+        "minimal_gcd1_witness_primes": [
+          13,
+          17
+        ],
+        "minimal_gcd1_witness_orders": [
+          3723,
+          9746
+        ],
+        "geometric_simplicity_witness_prime": 13,
+        "J_Q_tors": 0,
+        "status": "CERTIFIED"
+      },
+      "explicit_generators": {
+        "basepoint_P0": [
+          -5,
+          -5,
+          1
+        ],
+        "grid_generators": [
+          {
+            "label": "G1",
+            "grid_index": 1,
+            "affine_x_y": [
+              -5,
+              -3
+            ],
+            "divisor_rep": "[(-5, -3) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G2",
+            "grid_index": 2,
+            "affine_x_y": [
+              -5,
+              1
+            ],
+            "divisor_rep": "[(-5, 1) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G3",
+            "grid_index": 3,
+            "affine_x_y": [
+              -5,
+              7
+            ],
+            "divisor_rep": "[(-5, 7) - (-5, -5)]",
+            "house": 7
+          },
+          {
+            "label": "G4",
+            "grid_index": 4,
+            "affine_x_y": [
+              -3,
+              -5
+            ],
+            "divisor_rep": "[(-3, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G5",
+            "grid_index": 5,
+            "affine_x_y": [
+              -3,
+              -3
+            ],
+            "divisor_rep": "[(-3, -3) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G6",
+            "grid_index": 6,
+            "affine_x_y": [
+              -3,
+              1
+            ],
+            "divisor_rep": "[(-3, 1) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G8",
+            "grid_index": 8,
+            "affine_x_y": [
+              1,
+              -5
+            ],
+            "divisor_rep": "[(1, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G10",
+            "grid_index": 10,
+            "affine_x_y": [
+              1,
+              1
+            ],
+            "divisor_rep": "[(1, 1) - (-5, -5)]",
+            "house": 1
+          }
+        ],
+        "extra_non_grid_generators": [
+          {
+            "label": "G_ext1",
+            "projective_X_Y_Z": [
+              -1,
+              9,
+              1
+            ],
+            "affine_x_y": [
+              "-1",
+              "9"
+            ],
+            "divisor_rep": "[(-1, 9) - (-5, -5)]",
+            "house": 9,
+            "on_curve_verified": true
+          }
+        ],
+        "generator_swap_audit_note": null
+      },
+      "independence_and_2saturation_certificate": {
+        "method": "EXACT_F2_MODULAR_BITANGENT_CHARACTERS_PLUS_H_NOT_IN_2JQ",
+        "relies_on_numerical_lll": false,
+        "frobenius_witnesses": {
+          "p7_pattern_7_4": 29,
+          "p9_pattern_1_9_9_9": 137,
+          "p_transvection_6swaps": 17,
+          "grid_char_rank_F2": 7,
+          "grid_rank": 8
+        },
+        "num_character_rows": 8,
+        "verified_F2_rank_on_generators": 8,
+        "H_eq_G1_plus_G2_plus_G3_in_kernel_verified": true,
+        "H_not_in_2JQ_via_p7_p9_verified": true,
+        "J_Q_2tors_eq_0": true,
+        "proves_exact_Z_linear_independence_of_r_generators": true,
+        "proves_exact_2_saturation_in_JQ": true,
+        "character_rows": [
+          {
+            "prime_p": 19,
+            "bitangent_1_y_eq_mx_plus_h": [
+              6,
+              2
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              18,
+              3
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 31,
+            "bitangent_1_y_eq_mx_plus_h": [
+              6,
+              12
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              13,
+              16
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 41,
+            "bitangent_1_y_eq_mx_plus_h": [
+              5,
+              27
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              14,
+              3
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 73,
+            "bitangent_1_y_eq_mx_plus_h": [
+              2,
+              43
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              33,
+              54
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 73,
+            "bitangent_1_y_eq_mx_plus_h": [
+              2,
+              43
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              57,
+              53
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 107,
+            "bitangent_1_y_eq_mx_plus_h": [
+              7,
+              20
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              68,
+              71
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 173,
+            "bitangent_1_y_eq_mx_plus_h": [
+              28,
+              163
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              39,
+              122
+            ],
+            "char_bits_on_generators": [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 233,
+            "bitangent_1_y_eq_mx_plus_h": [
+              125,
+              163
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              196,
+              146
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "gaudron_and_lll_certificate": {
+        "theorem_reference": "Gaudron (2006) Ann. Sci. ENS 39(5) \u00a7\u00a73-4 & Prop. A.1 (111)-(113); Bosser-Gaudron (2004) Prop. 4.4; Gaudron-Remond Thm 1.1",
+        "ambient_abelian_variety": "J_{21,1}^13 (dim g = 39)",
+        "number_field": "Q((1/21)^(1/4)), degree D = 4 (Eisenstein)",
+        "polarization": "L = Theta tensor [-1]*Theta (translate at 2*P0), h^0(L) = 8",
+        "faltings_height_deligne": 46.09464,
+        "faltings_height_used_universal": 64,
+        "generator_height_bound_grid": "2^13 (tight <= 4953.95)",
+        "generator_height_bound_extra": "2^14 (max house <= 861)",
+        "algebraic_subgroup_exclusion": "J_{21,1} geometrically simple (witness p=13); connected exceptional subgroup projects to abelian subvariety killed by phi; hypothesis (1) holds for V >= 2^10000 since log2(c12*c13*257) < 1000 and 2*m*E*I*||delta||_inf < 1/32.",
+        "gaudron_params": {
+          "r": 9,
+          "d_copies": 13,
+          "g_ambient_dim": 39,
+          "t_codim": 3,
+          "v": 42,
+          "c12_bits": 39,
+          "c13_bits": 829,
+          "c20": 35490,
+          "ineq_112_rhs_float": 16.277546,
+          "ineq_112_lhs_float": 21.0,
+          "e0_log2_C_ceil": 22942,
+          "e_T_log2_T_bound": 24097,
+          "e_N_log2_N0_bound": 16319,
+          "N0_decimal_digits": 4913,
+          "rounding_norm_factor": 13.3697,
+          "required_lambda1_bits": 16323,
+          "vol_unit_ball_Br": 3.298509,
+          "bosser_gaudron_I_max_bits_tight": 4077,
+          "bosser_gaudron_I_max_bits_used": 4140,
+          "period_index_E_max_bits_used": 123,
+          "height_shift_460r_plus_136": 4276
+        },
+        "lll_source_file": "w75_t1_q21_1_abelian_lll.json",
+        "lll_lattice_dim": 13,
+        "lll_basis_order": [
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "G6",
+          "G8",
+          "G10",
+          "G_ext",
+          "G_inf",
+          "w1",
+          "w2",
+          "w3"
+        ],
+        "lll_is_homogeneous_with_free_minus_EI": true,
+        "lll_scale_bits_S": 71000,
+        "lll_det_U": 1,
+        "lll_inv_frob_floor_bits": 16381,
+        "lll_min_gs_floor_bits": 16383,
+        "lll_headroom_over_required_lambda1_bits": 58,
+        "implied_V0_log2": 58957,
+        "pillar2_true_V_cutoff_log2": 131074,
+        "overlap_margin_vs_true_P2_bits": 72117,
+        "stage2_bootstrap": null,
+        "integration_verification_tier": "SINGLE_ENGINE_ADJOINT_WITH_CANONICAL_IDENTITIES (working_bits=71680, all canonical/bitangent identities verified to > P - 100 bits, det(U)=1, independent PARI/GP inv-Frobenius)"
+      }
+    },
+    "Q_{21,5}": {
+      "A": 21,
+      "B": 5,
+      "ratio_str": "21/5",
+      "equation": "21*f(x) = 5*f(y), f(t) = (t+5)(t+3)(t-1)(t-7)",
+      "real_ovals": 1,
+      "r_known": 9,
+      "torsion_and_simplicity_certificate": {
+        "good_prime_orders_Lp1": {
+          "11": 2712,
+          "13": 4956,
+          "17": 10557,
+          "19": 10641,
+          "23": 16156,
+          "29": 24486,
+          "31": 31240,
+          "37": 55560
+        },
+        "all_primes_gcd": 1,
+        "prime_to_p_reduction_verified": true,
+        "minimal_gcd1_witness_primes": [
+          17,
+          23
+        ],
+        "minimal_gcd1_witness_orders": [
+          10557,
+          16156
+        ],
+        "geometric_simplicity_witness_prime": 11,
+        "J_Q_tors": 0,
+        "status": "CERTIFIED"
+      },
+      "explicit_generators": {
+        "basepoint_P0": [
+          -5,
+          -5,
+          1
+        ],
+        "grid_generators": [
+          {
+            "label": "G1",
+            "grid_index": 1,
+            "affine_x_y": [
+              -5,
+              -3
+            ],
+            "divisor_rep": "[(-5, -3) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G2",
+            "grid_index": 2,
+            "affine_x_y": [
+              -5,
+              1
+            ],
+            "divisor_rep": "[(-5, 1) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G3",
+            "grid_index": 3,
+            "affine_x_y": [
+              -5,
+              7
+            ],
+            "divisor_rep": "[(-5, 7) - (-5, -5)]",
+            "house": 7
+          },
+          {
+            "label": "G4",
+            "grid_index": 4,
+            "affine_x_y": [
+              -3,
+              -5
+            ],
+            "divisor_rep": "[(-3, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G5",
+            "grid_index": 5,
+            "affine_x_y": [
+              -3,
+              -3
+            ],
+            "divisor_rep": "[(-3, -3) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G6",
+            "grid_index": 6,
+            "affine_x_y": [
+              -3,
+              1
+            ],
+            "divisor_rep": "[(-3, 1) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G8",
+            "grid_index": 8,
+            "affine_x_y": [
+              1,
+              -5
+            ],
+            "divisor_rep": "[(1, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G10",
+            "grid_index": 10,
+            "affine_x_y": [
+              1,
+              1
+            ],
+            "divisor_rep": "[(1, 1) - (-5, -5)]",
+            "house": 1
+          }
+        ],
+        "extra_non_grid_generators": [
+          {
+            "label": "G_ext1",
+            "projective_X_Y_Z": [
+              -11,
+              1,
+              4
+            ],
+            "affine_x_y": [
+              "-11/4",
+              "1/4"
+            ],
+            "divisor_rep": "[(-11/4, 1/4) - (-5, -5)]",
+            "house": 11,
+            "on_curve_verified": true
+          }
+        ],
+        "generator_swap_audit_note": null
+      },
+      "independence_and_2saturation_certificate": {
+        "method": "EXACT_F2_MODULAR_BITANGENT_CHARACTERS_PLUS_H_NOT_IN_2JQ",
+        "relies_on_numerical_lll": false,
+        "frobenius_witnesses": {
+          "p7_pattern_7_4": 17,
+          "p9_pattern_1_9_9_9": 19,
+          "p_transvection_6swaps": 53,
+          "grid_char_rank_F2": 7,
+          "grid_rank": 8
+        },
+        "num_character_rows": 8,
+        "verified_F2_rank_on_generators": 8,
+        "H_eq_G1_plus_G2_plus_G3_in_kernel_verified": true,
+        "H_not_in_2JQ_via_p7_p9_verified": true,
+        "J_Q_2tors_eq_0": true,
+        "proves_exact_Z_linear_independence_of_r_generators": true,
+        "proves_exact_2_saturation_in_JQ": true,
+        "character_rows": [
+          {
+            "prime_p": 71,
+            "bitangent_1_y_eq_mx_plus_h": [
+              44,
+              67
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              47,
+              20
+            ],
+            "char_bits_on_generators": [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 163,
+            "bitangent_1_y_eq_mx_plus_h": [
+              28,
+              61
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              109,
+              145
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "prime_p": 173,
+            "bitangent_1_y_eq_mx_plus_h": [
+              117,
+              129
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              127,
+              21
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 283,
+            "bitangent_1_y_eq_mx_plus_h": [
+              58,
+              122
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              175,
+              11
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 431,
+            "bitangent_1_y_eq_mx_plus_h": [
+              126,
+              125
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              361,
+              97
+            ],
+            "char_bits_on_generators": [
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 449,
+            "bitangent_1_y_eq_mx_plus_h": [
+              84,
+              404
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              214,
+              189
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "prime_p": 461,
+            "bitangent_1_y_eq_mx_plus_h": [
+              208,
+              332
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              266,
+              169
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 479,
+            "bitangent_1_y_eq_mx_plus_h": [
+              15,
+              264
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              120,
+              249
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "gaudron_and_lll_certificate": {
+        "theorem_reference": "Gaudron (2006) Ann. Sci. ENS 39(5) \u00a7\u00a73-4 & Prop. A.1 (111)-(113); Bosser-Gaudron (2004) Prop. 4.4; Gaudron-Remond Thm 1.1",
+        "ambient_abelian_variety": "J_{21,5}^13 (dim g = 39)",
+        "number_field": "Q((5/21)^(1/4)), degree D = 4 (Eisenstein)",
+        "polarization": "L = Theta tensor [-1]*Theta (translate at 2*P0), h^0(L) = 8",
+        "faltings_height_deligne": 50.922954,
+        "faltings_height_used_universal": 64,
+        "generator_height_bound_grid": "2^13 (tight <= 4986.02)",
+        "generator_height_bound_extra": "2^14 (max house <= 861)",
+        "algebraic_subgroup_exclusion": "J_{21,5} geometrically simple (witness p=11); connected exceptional subgroup projects to abelian subvariety killed by phi; hypothesis (1) holds for V >= 2^10000 since log2(c12*c13*257) < 1000 and 2*m*E*I*||delta||_inf < 1/32.",
+        "gaudron_params": {
+          "r": 9,
+          "d_copies": 13,
+          "g_ambient_dim": 39,
+          "t_codim": 3,
+          "v": 42,
+          "c12_bits": 39,
+          "c13_bits": 829,
+          "c20": 35490,
+          "ineq_112_rhs_float": 16.277546,
+          "ineq_112_lhs_float": 21.0,
+          "e0_log2_C_ceil": 22942,
+          "e_T_log2_T_bound": 24097,
+          "e_N_log2_N0_bound": 16319,
+          "N0_decimal_digits": 4913,
+          "rounding_norm_factor": 13.3697,
+          "required_lambda1_bits": 16323,
+          "vol_unit_ball_Br": 3.298509,
+          "bosser_gaudron_I_max_bits_tight": 4077,
+          "bosser_gaudron_I_max_bits_used": 4140,
+          "period_index_E_max_bits_used": 123,
+          "height_shift_460r_plus_136": 4276
+        },
+        "lll_source_file": "w75_t2_q21_5_abelian_lll.json",
+        "lll_lattice_dim": 13,
+        "lll_basis_order": [
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "G6",
+          "G8",
+          "G10",
+          "P9",
+          "G_inf",
+          "w1",
+          "w2",
+          "w3"
+        ],
+        "lll_is_homogeneous_with_free_minus_EI": true,
+        "lll_scale_bits_S": 71000,
+        "lll_det_U": 1,
+        "lll_inv_frob_floor_bits": 16381,
+        "lll_min_gs_floor_bits": 16383,
+        "lll_headroom_over_required_lambda1_bits": 58,
+        "implied_V0_log2": 58957,
+        "pillar2_true_V_cutoff_log2": 131074,
+        "overlap_margin_vs_true_P2_bits": 72117,
+        "stage2_bootstrap": null,
+        "integration_verification_tier": "SINGLE_ENGINE_ADJOINT_WITH_CANONICAL_IDENTITIES (working_bits=71680, all canonical/bitangent identities verified to > P - 100 bits, det(U)=1, independent PARI/GP inv-Frobenius)"
+      }
+    },
+    "Q_{35,1}": {
+      "A": 35,
+      "B": 1,
+      "ratio_str": "35",
+      "equation": "35*f(x) = 1*f(y), f(t) = (t+5)(t+3)(t-1)(t-7)",
+      "real_ovals": 2,
+      "r_known": 10,
+      "torsion_and_simplicity_certificate": {
+        "good_prime_orders_Lp1": {
+          "11": 2712,
+          "13": 5166,
+          "19": 10971,
+          "23": 16902,
+          "29": 26337,
+          "31": 49140,
+          "37": 52412
+        },
+        "all_primes_gcd": 1,
+        "prime_to_p_reduction_verified": true,
+        "minimal_gcd1_witness_primes": [
+          19,
+          37
+        ],
+        "minimal_gcd1_witness_orders": [
+          10971,
+          52412
+        ],
+        "geometric_simplicity_witness_prime": 11,
+        "J_Q_tors": 0,
+        "status": "CERTIFIED"
+      },
+      "explicit_generators": {
+        "basepoint_P0": [
+          -5,
+          -5,
+          1
+        ],
+        "grid_generators": [
+          {
+            "label": "G1",
+            "grid_index": 1,
+            "affine_x_y": [
+              -5,
+              -3
+            ],
+            "divisor_rep": "[(-5, -3) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G2",
+            "grid_index": 2,
+            "affine_x_y": [
+              -5,
+              1
+            ],
+            "divisor_rep": "[(-5, 1) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G3",
+            "grid_index": 3,
+            "affine_x_y": [
+              -5,
+              7
+            ],
+            "divisor_rep": "[(-5, 7) - (-5, -5)]",
+            "house": 7
+          },
+          {
+            "label": "G4",
+            "grid_index": 4,
+            "affine_x_y": [
+              -3,
+              -5
+            ],
+            "divisor_rep": "[(-3, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G5",
+            "grid_index": 5,
+            "affine_x_y": [
+              -3,
+              -3
+            ],
+            "divisor_rep": "[(-3, -3) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G6",
+            "grid_index": 6,
+            "affine_x_y": [
+              -3,
+              1
+            ],
+            "divisor_rep": "[(-3, 1) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G8",
+            "grid_index": 8,
+            "affine_x_y": [
+              1,
+              -5
+            ],
+            "divisor_rep": "[(1, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G10",
+            "grid_index": 10,
+            "affine_x_y": [
+              1,
+              1
+            ],
+            "divisor_rep": "[(1, 1) - (-5, -5)]",
+            "house": 1
+          }
+        ],
+        "extra_non_grid_generators": [
+          {
+            "label": "G_ext1",
+            "projective_X_Y_Z": [
+              -11,
+              25,
+              1
+            ],
+            "affine_x_y": [
+              "-11",
+              "25"
+            ],
+            "divisor_rep": "[(-11, 25) - (-5, -5)]",
+            "house": 25,
+            "on_curve_verified": true
+          },
+          {
+            "label": "G_ext2",
+            "projective_X_Y_Z": [
+              -77,
+              -137,
+              13
+            ],
+            "affine_x_y": [
+              "-77/13",
+              "-137/13"
+            ],
+            "divisor_rep": "[(-77/13, -137/13) - (-5, -5)]",
+            "house": 137,
+            "on_curve_verified": true
+          }
+        ],
+        "generator_swap_audit_note": "Astra extra.txt used (-17/13, -119/13) [house 119]; Wave 76-1 LLL used (-77/13, -137/13) [house 137 <= 861]. BOTH verified on Q_{35,1} AND BOTH independently certified to achieve full GF(2) rank 9 on Astra's 9 bitangent characters (+ H not in 2J(Q) => exact Z-linear independence & 2-saturation of rank 10)."
+      },
+      "independence_and_2saturation_certificate": {
+        "method": "EXACT_F2_MODULAR_BITANGENT_CHARACTERS_PLUS_H_NOT_IN_2JQ",
+        "relies_on_numerical_lll": false,
+        "frobenius_witnesses": {
+          "p7_pattern_7_4": 19,
+          "p9_pattern_1_9_9_9": 43,
+          "p_transvection_6swaps": 31,
+          "grid_char_rank_F2": 7,
+          "grid_rank": 8
+        },
+        "num_character_rows": 9,
+        "verified_F2_rank_on_generators": 9,
+        "H_eq_G1_plus_G2_plus_G3_in_kernel_verified": true,
+        "H_not_in_2JQ_via_p7_p9_verified": true,
+        "J_Q_2tors_eq_0": true,
+        "proves_exact_Z_linear_independence_of_r_generators": true,
+        "proves_exact_2_saturation_in_JQ": true,
+        "character_rows": [
+          {
+            "prime_p": 71,
+            "bitangent_1_y_eq_mx_plus_h": [
+              61,
+              61
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              70,
+              70
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 101,
+            "bitangent_1_y_eq_mx_plus_h": [
+              64,
+              67
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              89,
+              34
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 113,
+            "bitangent_1_y_eq_mx_plus_h": [
+              45,
+              27
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              74,
+              80
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 163,
+            "bitangent_1_y_eq_mx_plus_h": [
+              83,
+              3
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              134,
+              8
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 181,
+            "bitangent_1_y_eq_mx_plus_h": [
+              48,
+              154
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              92,
+              24
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 181,
+            "bitangent_1_y_eq_mx_plus_h": [
+              48,
+              154
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              101,
+              9
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 199,
+            "bitangent_1_y_eq_mx_plus_h": [
+              146,
+              85
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              183,
+              66
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 223,
+            "bitangent_1_y_eq_mx_plus_h": [
+              89,
+              72
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              152,
+              74
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 271,
+            "bitangent_1_y_eq_mx_plus_h": [
+              27,
+              211
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              88,
+              235
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "gaudron_and_lll_certificate": {
+        "theorem_reference": "Gaudron (2006) Ann. Sci. ENS 39(5) \u00a7\u00a73-4 & Prop. A.1 (111)-(113); Bosser-Gaudron (2004) Prop. 4.4; Gaudron-Remond Thm 1.1",
+        "ambient_abelian_variety": "J_{35,1}^14 (dim g = 42)",
+        "number_field": "Q((1/35)^(1/4)), degree D = 4 (Eisenstein)",
+        "polarization": "L = Theta tensor [-1]*Theta (translate at 2*P0), h^0(L) = 8",
+        "faltings_height_deligne": 47.627117,
+        "faltings_height_used_universal": 64,
+        "generator_height_bound_grid": "2^13 (tight <= 5048.50)",
+        "generator_height_bound_extra": "2^14 (max house <= 861)",
+        "algebraic_subgroup_exclusion": "J_{35,1} geometrically simple (witness p=11); connected exceptional subgroup projects to abelian subvariety killed by phi; hypothesis (1) holds for V >= 2^10000 since log2(c12*c13*257) < 1000 and 2*m*E*I*||delta||_inf < 1/32.",
+        "gaudron_params": {
+          "r": 10,
+          "d_copies": 14,
+          "g_ambient_dim": 42,
+          "t_codim": 3,
+          "v": 45,
+          "c12_bits": 39,
+          "c13_bits": 903,
+          "c20": 41355,
+          "ineq_112_rhs_float": 17.440183,
+          "ineq_112_lhs_float": 22.5,
+          "e0_log2_C_ceil": 26809,
+          "e_T_log2_T_bound": 28051,
+          "e_N_log2_N0_bound": 18756,
+          "N0_decimal_digits": 5647,
+          "rounding_norm_factor": 14.2478,
+          "required_lambda1_bits": 18760,
+          "vol_unit_ball_Br": 2.550164,
+          "bosser_gaudron_I_max_bits_tight": 4530,
+          "bosser_gaudron_I_max_bits_used": 4600,
+          "period_index_E_max_bits_used": 123,
+          "height_shift_460r_plus_136": 4736
+        },
+        "lll_source_file": "w76_t1_q35_1_abelian_lll.json",
+        "lll_lattice_dim": 14,
+        "lll_basis_order": [
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "G6",
+          "G8",
+          "G10",
+          "G_ext1",
+          "G_ext2",
+          "G_inf",
+          "w1",
+          "w2",
+          "w3"
+        ],
+        "lll_is_homogeneous_with_free_minus_EI": true,
+        "lll_scale_bits_S": 87800,
+        "lll_det_U": 1,
+        "lll_inv_frob_floor_bits": 18810,
+        "lll_min_gs_floor_bits": 18813,
+        "lll_headroom_over_required_lambda1_bits": 50,
+        "implied_V0_log2": 73780,
+        "pillar2_true_V_cutoff_log2": 131074,
+        "overlap_margin_vs_true_P2_bits": 57294,
+        "stage2_bootstrap": null,
+        "integration_verification_tier": "SINGLE_ENGINE_ADJOINT_WITH_CANONICAL_IDENTITIES (working_bits=88448, all canonical/bitangent identities verified to > P - 100 bits, det(U)=1, independent PARI/GP inv-Frobenius)"
+      }
+    },
+    "Q_{35,3}": {
+      "A": 35,
+      "B": 3,
+      "ratio_str": "35/3",
+      "equation": "35*f(x) = 3*f(y), f(t) = (t+5)(t+3)(t-1)(t-7)",
+      "real_ovals": 2,
+      "r_known": 8,
+      "torsion_and_simplicity_certificate": {
+        "good_prime_orders_Lp1": {
+          "11": 3246,
+          "13": 5166,
+          "17": 7167,
+          "19": 8160,
+          "23": 13925,
+          "29": 29450,
+          "31": 36477,
+          "37": 58405
+        },
+        "all_primes_gcd": 1,
+        "prime_to_p_reduction_verified": true,
+        "minimal_gcd1_witness_primes": [
+          11,
+          23
+        ],
+        "minimal_gcd1_witness_orders": [
+          3246,
+          13925
+        ],
+        "geometric_simplicity_witness_prime": 11,
+        "J_Q_tors": 0,
+        "status": "CERTIFIED"
+      },
+      "explicit_generators": {
+        "basepoint_P0": [
+          -5,
+          -5,
+          1
+        ],
+        "grid_generators": [
+          {
+            "label": "G1",
+            "grid_index": 1,
+            "affine_x_y": [
+              -5,
+              -3
+            ],
+            "divisor_rep": "[(-5, -3) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G2",
+            "grid_index": 2,
+            "affine_x_y": [
+              -5,
+              1
+            ],
+            "divisor_rep": "[(-5, 1) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G3",
+            "grid_index": 3,
+            "affine_x_y": [
+              -5,
+              7
+            ],
+            "divisor_rep": "[(-5, 7) - (-5, -5)]",
+            "house": 7
+          },
+          {
+            "label": "G4",
+            "grid_index": 4,
+            "affine_x_y": [
+              -3,
+              -5
+            ],
+            "divisor_rep": "[(-3, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G5",
+            "grid_index": 5,
+            "affine_x_y": [
+              -3,
+              -3
+            ],
+            "divisor_rep": "[(-3, -3) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G6",
+            "grid_index": 6,
+            "affine_x_y": [
+              -3,
+              1
+            ],
+            "divisor_rep": "[(-3, 1) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G8",
+            "grid_index": 8,
+            "affine_x_y": [
+              1,
+              -5
+            ],
+            "divisor_rep": "[(1, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G10",
+            "grid_index": 10,
+            "affine_x_y": [
+              1,
+              1
+            ],
+            "divisor_rep": "[(1, 1) - (-5, -5)]",
+            "house": 1
+          }
+        ],
+        "extra_non_grid_generators": [],
+        "generator_swap_audit_note": null
+      },
+      "independence_and_2saturation_certificate": {
+        "method": "EXACT_F2_MODULAR_BITANGENT_CHARACTERS_PLUS_H_NOT_IN_2JQ",
+        "relies_on_numerical_lll": false,
+        "frobenius_witnesses": {
+          "p7_pattern_7_4": 23,
+          "p9_pattern_1_9_9_9": 17,
+          "p_transvection_6swaps": 29,
+          "grid_char_rank_F2": 7,
+          "grid_rank": 8
+        },
+        "num_character_rows": 7,
+        "verified_F2_rank_on_generators": 7,
+        "H_eq_G1_plus_G2_plus_G3_in_kernel_verified": true,
+        "H_not_in_2JQ_via_p7_p9_verified": true,
+        "J_Q_2tors_eq_0": true,
+        "proves_exact_Z_linear_independence_of_r_generators": true,
+        "proves_exact_2_saturation_in_JQ": true,
+        "character_rows": [
+          {
+            "prime_p": 113,
+            "bitangent_1_y_eq_mx_plus_h": [
+              44,
+              100
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              60,
+              66
+            ],
+            "char_bits_on_generators": [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 113,
+            "bitangent_1_y_eq_mx_plus_h": [
+              44,
+              100
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              63,
+              97
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 113,
+            "bitangent_1_y_eq_mx_plus_h": [
+              44,
+              100
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              71,
+              99
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "prime_p": 163,
+            "bitangent_1_y_eq_mx_plus_h": [
+              9,
+              127
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              15,
+              119
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "prime_p": 163,
+            "bitangent_1_y_eq_mx_plus_h": [
+              9,
+              127
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              71,
+              23
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 163,
+            "bitangent_1_y_eq_mx_plus_h": [
+              9,
+              127
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              97,
+              18
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 163,
+            "bitangent_1_y_eq_mx_plus_h": [
+              9,
+              127
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              119,
+              150
+            ],
+            "char_bits_on_generators": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "gaudron_and_lll_certificate": {
+        "theorem_reference": "Gaudron (2006) Ann. Sci. ENS 39(5) \u00a7\u00a73-4 & Prop. A.1 (111)-(113); Bosser-Gaudron (2004) Prop. 4.4; Gaudron-Remond Thm 1.1",
+        "ambient_abelian_variety": "J_{35,3}^12 (dim g = 36)",
+        "number_field": "Q((3/35)^(1/4)), degree D = 4 (Eisenstein)",
+        "polarization": "L = Theta tensor [-1]*Theta (translate at 2*P0), h^0(L) = 8",
+        "faltings_height_deligne": 50.922954,
+        "faltings_height_used_universal": 64,
+        "generator_height_bound_grid": "2^13 (tight <= 5058.88)",
+        "generator_height_bound_extra": "N/A",
+        "algebraic_subgroup_exclusion": "J_{35,3} geometrically simple (witness p=11); connected exceptional subgroup projects to abelian subvariety killed by phi; hypothesis (1) holds for V >= 2^10000 since log2(c12*c13*257) < 1000 and 2*m*E*I*||delta||_inf < 1/32.",
+        "gaudron_params": {
+          "r": 8,
+          "d_copies": 12,
+          "g_ambient_dim": 36,
+          "t_codim": 3,
+          "v": 39,
+          "c12_bits": 38,
+          "c13_bits": 755,
+          "c20": 30069,
+          "ineq_112_rhs_float": 15.114918,
+          "ineq_112_lhs_float": 19.5,
+          "e0_log2_C_ceil": 19397,
+          "e_T_log2_T_bound": 20465,
+          "e_N_log2_N0_bound": 14043,
+          "N0_decimal_digits": 4228,
+          "rounding_norm_factor": 12.49,
+          "required_lambda1_bits": 14047,
+          "vol_unit_ball_Br": 4.058712,
+          "bosser_gaudron_I_max_bits_tight": 3624,
+          "bosser_gaudron_I_max_bits_used": 3680,
+          "period_index_E_max_bits_used": 123,
+          "height_shift_460r_plus_136": 3816
+        },
+        "lll_source_file": "w73_t2_q35_3_abelian_lll.json",
+        "lll_lattice_dim": 12,
+        "lll_basis_order": [
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "G6",
+          "G8",
+          "G10",
+          "G_inf",
+          "w1",
+          "w2",
+          "w3"
+        ],
+        "lll_is_homogeneous_with_free_minus_EI": true,
+        "lll_scale_bits_S": 58000,
+        "lll_det_U": 1,
+        "lll_inv_frob_floor_bits": 14497,
+        "lll_min_gs_floor_bits": 14499,
+        "lll_headroom_over_required_lambda1_bits": 450,
+        "implied_V0_log2": 47773,
+        "pillar2_true_V_cutoff_log2": 131074,
+        "overlap_margin_vs_true_P2_bits": 83301,
+        "stage2_bootstrap": null,
+        "integration_verification_tier": "SINGLE_ENGINE_ADJOINT_WITH_CANONICAL_IDENTITIES (working_bits=58624, all canonical/bitangent identities verified to > P - 100 bits, det(U)=1, independent PARI/GP inv-Frobenius)"
+      }
+    },
+    "Q_{105,1}": {
+      "A": 105,
+      "B": 1,
+      "ratio_str": "105",
+      "equation": "105*f(x) = 1*f(y), f(t) = (t+5)(t+3)(t-1)(t-7)",
+      "real_ovals": 2,
+      "r_known": 10,
+      "torsion_and_simplicity_certificate": {
+        "good_prime_orders_Lp1": {
+          "11": 2712,
+          "17": 7167,
+          "19": 10728,
+          "23": 22422,
+          "29": 32799,
+          "31": 39017,
+          "37": 67920
+        },
+        "all_primes_gcd": 1,
+        "prime_to_p_reduction_verified": true,
+        "minimal_gcd1_witness_primes": [
+          11,
+          31
+        ],
+        "minimal_gcd1_witness_orders": [
+          2712,
+          39017
+        ],
+        "geometric_simplicity_witness_prime": 11,
+        "J_Q_tors": 0,
+        "status": "CERTIFIED"
+      },
+      "explicit_generators": {
+        "basepoint_P0": [
+          -5,
+          -5,
+          1
+        ],
+        "grid_generators": [
+          {
+            "label": "G1",
+            "grid_index": 1,
+            "affine_x_y": [
+              -5,
+              -3
+            ],
+            "divisor_rep": "[(-5, -3) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G2",
+            "grid_index": 2,
+            "affine_x_y": [
+              -5,
+              1
+            ],
+            "divisor_rep": "[(-5, 1) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G3",
+            "grid_index": 3,
+            "affine_x_y": [
+              -5,
+              7
+            ],
+            "divisor_rep": "[(-5, 7) - (-5, -5)]",
+            "house": 7
+          },
+          {
+            "label": "G4",
+            "grid_index": 4,
+            "affine_x_y": [
+              -3,
+              -5
+            ],
+            "divisor_rep": "[(-3, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G5",
+            "grid_index": 5,
+            "affine_x_y": [
+              -3,
+              -3
+            ],
+            "divisor_rep": "[(-3, -3) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G6",
+            "grid_index": 6,
+            "affine_x_y": [
+              -3,
+              1
+            ],
+            "divisor_rep": "[(-3, 1) - (-5, -5)]",
+            "house": 3
+          },
+          {
+            "label": "G8",
+            "grid_index": 8,
+            "affine_x_y": [
+              1,
+              -5
+            ],
+            "divisor_rep": "[(1, -5) - (-5, -5)]",
+            "house": 5
+          },
+          {
+            "label": "G10",
+            "grid_index": 10,
+            "affine_x_y": [
+              1,
+              1
+            ],
+            "divisor_rep": "[(1, 1) - (-5, -5)]",
+            "house": 1
+          }
+        ],
+        "extra_non_grid_generators": [
+          {
+            "label": "G_ext1",
+            "projective_X_Y_Z": [
+              -8,
+              22,
+              1
+            ],
+            "affine_x_y": [
+              "-8",
+              "22"
+            ],
+            "divisor_rep": "[(-8, 22) - (-5, -5)]",
+            "house": 22,
+            "on_curve_verified": true
+          },
+          {
+            "label": "G_ext2",
+            "projective_X_Y_Z": [
+              -569,
+              861,
+              113
+            ],
+            "affine_x_y": [
+              "-569/113",
+              "861/113"
+            ],
+            "divisor_rep": "[(-569/113, 861/113) - (-5, -5)]",
+            "house": 861,
+            "on_curve_verified": true
+          }
+        ],
+        "generator_swap_audit_note": null
+      },
+      "independence_and_2saturation_certificate": {
+        "method": "EXACT_F2_MODULAR_BITANGENT_CHARACTERS_PLUS_H_NOT_IN_2JQ",
+        "relies_on_numerical_lll": false,
+        "frobenius_witnesses": {
+          "p7_pattern_7_4": 29,
+          "p9_pattern_1_9_9_9": 17,
+          "p_transvection_6swaps": 67,
+          "grid_char_rank_F2": 7,
+          "grid_rank": 8
+        },
+        "num_character_rows": 9,
+        "verified_F2_rank_on_generators": 9,
+        "H_eq_G1_plus_G2_plus_G3_in_kernel_verified": true,
+        "H_not_in_2JQ_via_p7_p9_verified": true,
+        "J_Q_2tors_eq_0": true,
+        "proves_exact_Z_linear_independence_of_r_generators": true,
+        "proves_exact_2_saturation_in_JQ": true,
+        "character_rows": [
+          {
+            "prime_p": 19,
+            "bitangent_1_y_eq_mx_plus_h": [
+              16,
+              6
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              18,
+              3
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 83,
+            "bitangent_1_y_eq_mx_plus_h": [
+              12,
+              22
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              62,
+              55
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 101,
+            "bitangent_1_y_eq_mx_plus_h": [
+              20,
+              51
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              82,
+              10
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "prime_p": 107,
+            "bitangent_1_y_eq_mx_plus_h": [
+              10,
+              79
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              24,
+              56
+            ],
+            "char_bits_on_generators": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 149,
+            "bitangent_1_y_eq_mx_plus_h": [
+              41,
+              67
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              51,
+              122
+            ],
+            "char_bits_on_generators": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 149,
+            "bitangent_1_y_eq_mx_plus_h": [
+              41,
+              67
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              118,
+              13
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "prime_p": 163,
+            "bitangent_1_y_eq_mx_plus_h": [
+              45,
+              134
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              74,
+              134
+            ],
+            "char_bits_on_generators": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "prime_p": 163,
+            "bitangent_1_y_eq_mx_plus_h": [
+              45,
+              134
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              80,
+              123
+            ],
+            "char_bits_on_generators": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "prime_p": 229,
+            "bitangent_1_y_eq_mx_plus_h": [
+              64,
+              169
+            ],
+            "bitangent_2_y_eq_mx_plus_h": [
+              71,
+              192
+            ],
+            "char_bits_on_generators": [
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "gaudron_and_lll_certificate": {
+        "theorem_reference": "Gaudron (2006) Ann. Sci. ENS 39(5) \u00a7\u00a73-4 & Prop. A.1 (111)-(113); Bosser-Gaudron (2004) Prop. 4.4; Gaudron-Remond Thm 1.1",
+        "ambient_abelian_variety": "J_{105,1}^14 (dim g = 42)",
+        "number_field": "Q((1/105)^(1/4)), degree D = 4 (Eisenstein)",
+        "polarization": "L = Theta tensor [-1]*Theta (translate at 2*P0), h^0(L) = 8",
+        "faltings_height_deligne": 50.922954,
+        "faltings_height_used_universal": 64,
+        "generator_height_bound_grid": "2^13 (tight <= 5255.85)",
+        "generator_height_bound_extra": "2^14 (max house <= 861)",
+        "algebraic_subgroup_exclusion": "J_{105,1} geometrically simple (witness p=11); connected exceptional subgroup projects to abelian subvariety killed by phi; hypothesis (1) holds for V >= 2^10000 since log2(c12*c13*257) < 1000 and 2*m*E*I*||delta||_inf < 1/32.",
+        "gaudron_params": {
+          "r": 10,
+          "d_copies": 14,
+          "g_ambient_dim": 42,
+          "t_codim": 3,
+          "v": 45,
+          "c12_bits": 39,
+          "c13_bits": 903,
+          "c20": 41355,
+          "ineq_112_rhs_float": 17.440183,
+          "ineq_112_lhs_float": 22.5,
+          "e0_log2_C_ceil": 26809,
+          "e_T_log2_T_bound": 28051,
+          "e_N_log2_N0_bound": 18756,
+          "N0_decimal_digits": 5647,
+          "rounding_norm_factor": 14.2478,
+          "required_lambda1_bits": 18760,
+          "vol_unit_ball_Br": 2.550164,
+          "bosser_gaudron_I_max_bits_tight": 4530,
+          "bosser_gaudron_I_max_bits_used": 4600,
+          "period_index_E_max_bits_used": 123,
+          "height_shift_460r_plus_136": 4736
+        },
+        "lll_source_file": "w76_t2_q105_1_abelian_lll.json",
+        "lll_lattice_dim": 14,
+        "lll_basis_order": [
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "G6",
+          "G8",
+          "G10",
+          "G_ext1",
+          "G_ext2",
+          "G_inf",
+          "w1",
+          "w2",
+          "w3"
+        ],
+        "lll_is_homogeneous_with_free_minus_EI": true,
+        "lll_scale_bits_S": 88000,
+        "lll_det_U": 1,
+        "lll_inv_frob_floor_bits": 18853,
+        "lll_min_gs_floor_bits": 18855,
+        "lll_headroom_over_required_lambda1_bits": 93,
+        "implied_V0_log2": 73980,
+        "pillar2_true_V_cutoff_log2": 131074,
+        "overlap_margin_vs_true_P2_bits": 57094,
+        "stage2_bootstrap": {
+          "scale_bits": 24000,
+          "implied_V0_stage2_log2": 23998,
+          "inv_frob_floor_bits": 5139
+        },
+        "integration_verification_tier": "SINGLE_ENGINE_ADJOINT_WITH_CANONICAL_IDENTITIES (working_bits=88576, all canonical/bitangent identities verified to > P - 100 bits, det(U)=1, independent PARI/GP inv-Frobenius)"
+      }
+    }
+  }
+}

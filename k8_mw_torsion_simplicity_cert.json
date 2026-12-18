@@ -1,0 +1,5403 @@
+{
+  "title": "Standalone From-Scratch Certificate: Torsion, Full Degree-6 L_p(T), Howe-Zhu Simplicity, Bitangents, GF(2) RREF, and Frobenius Cycle Types (All 13 k=8 Curves)",
+  "date": "2026-12-18",
+  "all_13_certified": true,
+  "curves": {
+    "Q_{3,1}": {
+      "A": 3,
+      "B": 1,
+      "r_known": 8,
+      "generators_projective": [
+        [
+          -5,
+          -3,
+          1
+        ],
+        [
+          -5,
+          1,
+          1
+        ],
+        [
+          -5,
+          7,
+          1
+        ],
+        [
+          -3,
+          -5,
+          1
+        ],
+        [
+          -3,
+          -3,
+          1
+        ],
+        [
+          -3,
+          1,
+          1
+        ],
+        [
+          1,
+          -5,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "torsion_witness_primes_ge3": [
+        11,
+        19
+      ],
+      "torsion_orders_gcd": 1,
+      "katz_injectivity_note": "All witness primes satisfy p >= 3 = 1 + 2 > e + 1 = 2, so J(Q)_tors injects into J(F_p) including p-primary torsion (Katz 1981, Appendix).",
+      "simplicity_witness_prime": 11,
+      "full_euler_polynomials_verified": {
+        "11": {
+          "p": 11,
+          "N_Fp": 23,
+          "N_Fp2": 127,
+          "N_Fp3": 1319,
+          "L_p_T_coeffs": [
+            1,
+            11,
+            63,
+            245,
+            693,
+            1331,
+            1331
+          ],
+          "Lp1_order_J_Fp": 3675,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        },
+        "19": {
+          "p": 19,
+          "N_Fp": 29,
+          "N_Fp2": 373,
+          "N_Fp3": 6872,
+          "L_p_T_coeffs": [
+            1,
+            9,
+            46,
+            175,
+            874,
+            3249,
+            6859
+          ],
+          "Lp1_order_J_Fp": 11213,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        }
+      },
+      "bitangent_character_matrix_rows": [
+        {
+          "p": 31,
+          "bitangent_1": [
+            12,
+            25
+          ],
+          "bitangent_2": [
+            26,
+            29
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 97,
+          "bitangent_1": [
+            28,
+            41
+          ],
+          "bitangent_2": [
+            48,
+            14
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 127,
+          "bitangent_1": [
+            37,
+            44
+          ],
+          "bitangent_2": [
+            44,
+            46
+          ],
+          "bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "p": 127,
+          "bitangent_1": [
+            37,
+            44
+          ],
+          "bitangent_2": [
+            47,
+            85
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 197,
+          "bitangent_1": [
+            62,
+            147
+          ],
+          "bitangent_2": [
+            80,
+            155
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 313,
+          "bitangent_1": [
+            215,
+            86
+          ],
+          "bitangent_2": [
+            228,
+            165
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 313,
+          "bitangent_1": [
+            215,
+            86
+          ],
+          "bitangent_2": [
+            241,
+            33
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "GF2_rank": 7,
+      "GF2_rref": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "GF2_kernel_basis": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "frobenius_bitangent_cycle_types": {
+        "p7": 11,
+        "p7_cycle_type": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "p9": 17,
+        "p9_cycle_type": [
+          1,
+          9,
+          9,
+          9
+        ],
+        "p_transvection": 31,
+        "p_transvection_cycle_type": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          6
+        ],
+        "p_transvection_odd_power": 3,
+        "p_transvection_power_cycle_type": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "H_not_in_2JQ_proof": "Frob_{p7} has cycle type (7,7,7,7) on the 28 odd thetas (0 fixed odd thetas); Frob_{p9} has order 9 and cycle type (1,9,9,9) on the 28 odd thetas (hence 0 fixed even thetas, as 36 = 4*9 and an order-9 element in Sp_6(F_2) has no fixed points on the 36 even thetas). Hence Q_{A,B} has NO Q-rational theta characteristic, so H = [K_C - 4*P_0] is not in 2*J(Q).",
+      "status": "CERTIFIED_100PCT_FROM_SCRATCH"
+    },
+    "Q_{5,1}": {
+      "A": 5,
+      "B": 1,
+      "r_known": 7,
+      "generators_projective": [
+        [
+          -5,
+          -3,
+          1
+        ],
+        [
+          -5,
+          1,
+          1
+        ],
+        [
+          -5,
+          7,
+          1
+        ],
+        [
+          -3,
+          -5,
+          1
+        ],
+        [
+          -3,
+          -3,
+          1
+        ],
+        [
+          -3,
+          1,
+          1
+        ],
+        [
+          1,
+          -5,
+          1
+        ]
+      ],
+      "torsion_witness_primes_ge3": [
+        11,
+        13
+      ],
+      "torsion_orders_gcd": 1,
+      "katz_injectivity_note": "All witness primes satisfy p >= 3 = 1 + 2 > e + 1 = 2, so J(Q)_tors injects into J(F_p) including p-primary torsion (Katz 1981, Appendix).",
+      "simplicity_witness_prime": 11,
+      "full_euler_polynomials_verified": {
+        "11": {
+          "p": 11,
+          "N_Fp": 23,
+          "N_Fp2": 121,
+          "N_Fp3": 1361,
+          "L_p_T_coeffs": [
+            1,
+            11,
+            60,
+            226,
+            660,
+            1331,
+            1331
+          ],
+          "Lp1_order_J_Fp": 3620,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        },
+        "13": {
+          "p": 13,
+          "N_Fp": 21,
+          "N_Fp2": 161,
+          "N_Fp3": 2286,
+          "L_p_T_coeffs": [
+            1,
+            7,
+            20,
+            55,
+            260,
+            1183,
+            2197
+          ],
+          "Lp1_order_J_Fp": 3723,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        }
+      },
+      "bitangent_character_matrix_rows": [
+        {
+          "p": 251,
+          "bitangent_1": [
+            166,
+            109
+          ],
+          "bitangent_2": [
+            209,
+            6
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 313,
+          "bitangent_1": [
+            43,
+            243
+          ],
+          "bitangent_2": [
+            77,
+            64
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 331,
+          "bitangent_1": [
+            140,
+            260
+          ],
+          "bitangent_2": [
+            211,
+            256
+          ],
+          "bits": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 367,
+          "bitangent_1": [
+            151,
+            100
+          ],
+          "bitangent_2": [
+            211,
+            314
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 449,
+          "bitangent_1": [
+            36,
+            215
+          ],
+          "bitangent_2": [
+            160,
+            17
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "p": 449,
+          "bitangent_1": [
+            36,
+            215
+          ],
+          "bitangent_2": [
+            179,
+            109
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "GF2_rank": 6,
+      "GF2_rref": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "GF2_kernel_basis": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "frobenius_bitangent_cycle_types": {
+        "p7": 19,
+        "p7_cycle_type": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "p9": 61,
+        "p9_cycle_type": [
+          1,
+          9,
+          9,
+          9
+        ],
+        "p_transvection": 11,
+        "p_transvection_cycle_type": [
+          1,
+          2,
+          5,
+          5,
+          5,
+          10
+        ],
+        "p_transvection_odd_power": 5,
+        "p_transvection_power_cycle_type": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "H_not_in_2JQ_proof": "Frob_{p7} has cycle type (7,7,7,7) on the 28 odd thetas (0 fixed odd thetas); Frob_{p9} has order 9 and cycle type (1,9,9,9) on the 28 odd thetas (hence 0 fixed even thetas, as 36 = 4*9 and an order-9 element in Sp_6(F_2) has no fixed points on the 36 even thetas). Hence Q_{A,B} has NO Q-rational theta characteristic, so H = [K_C - 4*P_0] is not in 2*J(Q).",
+      "status": "CERTIFIED_100PCT_FROM_SCRATCH"
+    },
+    "Q_{5,3}": {
+      "A": 5,
+      "B": 3,
+      "r_known": 9,
+      "generators_projective": [
+        [
+          -5,
+          -3,
+          1
+        ],
+        [
+          -5,
+          1,
+          1
+        ],
+        [
+          -5,
+          7,
+          1
+        ],
+        [
+          -3,
+          -5,
+          1
+        ],
+        [
+          -3,
+          -3,
+          1
+        ],
+        [
+          -3,
+          1,
+          1
+        ],
+        [
+          1,
+          -5,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          5,
+          1
+        ]
+      ],
+      "torsion_witness_primes_ge3": [
+        11,
+        19
+      ],
+      "torsion_orders_gcd": 1,
+      "katz_injectivity_note": "All witness primes satisfy p >= 3 = 1 + 2 > e + 1 = 2, so J(Q)_tors injects into J(F_p) including p-primary torsion (Katz 1981, Appendix).",
+      "simplicity_witness_prime": 11,
+      "full_euler_polynomials_verified": {
+        "11": {
+          "p": 11,
+          "N_Fp": 23,
+          "N_Fp2": 121,
+          "N_Fp3": 1361,
+          "L_p_T_coeffs": [
+            1,
+            11,
+            60,
+            226,
+            660,
+            1331,
+            1331
+          ],
+          "Lp1_order_J_Fp": 3620,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        },
+        "19": {
+          "p": 19,
+          "N_Fp": 28,
+          "N_Fp2": 370,
+          "N_Fp3": 7003,
+          "L_p_T_coeffs": [
+            1,
+            8,
+            36,
+            165,
+            684,
+            2888,
+            6859
+          ],
+          "Lp1_order_J_Fp": 10641,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        }
+      },
+      "bitangent_character_matrix_rows": [
+        {
+          "p": 139,
+          "bitangent_1": [
+            88,
+            118
+          ],
+          "bitangent_2": [
+            101,
+            129
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 199,
+          "bitangent_1": [
+            89,
+            177
+          ],
+          "bitangent_2": [
+            179,
+            171
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 257,
+          "bitangent_1": [
+            54,
+            144
+          ],
+          "bitangent_2": [
+            121,
+            114
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 257,
+          "bitangent_1": [
+            54,
+            144
+          ],
+          "bitangent_2": [
+            148,
+            228
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 373,
+          "bitangent_1": [
+            23,
+            329
+          ],
+          "bitangent_2": [
+            356,
+            108
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 389,
+          "bitangent_1": [
+            32,
+            195
+          ],
+          "bitangent_2": [
+            83,
+            335
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 389,
+          "bitangent_1": [
+            32,
+            195
+          ],
+          "bitangent_2": [
+            364,
+            244
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 397,
+          "bitangent_1": [
+            18,
+            162
+          ],
+          "bitangent_2": [
+            118,
+            148
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "GF2_rank": 8,
+      "GF2_rref": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "GF2_kernel_basis": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "frobenius_bitangent_cycle_types": {
+        "p7": 29,
+        "p7_cycle_type": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "p9": 19,
+        "p9_cycle_type": [
+          1,
+          9,
+          9,
+          9
+        ],
+        "p_transvection": 11,
+        "p_transvection_cycle_type": [
+          1,
+          2,
+          5,
+          5,
+          5,
+          10
+        ],
+        "p_transvection_odd_power": 5,
+        "p_transvection_power_cycle_type": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "H_not_in_2JQ_proof": "Frob_{p7} has cycle type (7,7,7,7) on the 28 odd thetas (0 fixed odd thetas); Frob_{p9} has order 9 and cycle type (1,9,9,9) on the 28 odd thetas (hence 0 fixed even thetas, as 36 = 4*9 and an order-9 element in Sp_6(F_2) has no fixed points on the 36 even thetas). Hence Q_{A,B} has NO Q-rational theta characteristic, so H = [K_C - 4*P_0] is not in 2*J(Q).",
+      "status": "CERTIFIED_100PCT_FROM_SCRATCH"
+    },
+    "Q_{7,1}": {
+      "A": 7,
+      "B": 1,
+      "r_known": 9,
+      "generators_projective": [
+        [
+          -5,
+          -3,
+          1
+        ],
+        [
+          -5,
+          1,
+          1
+        ],
+        [
+          -5,
+          7,
+          1
+        ],
+        [
+          -3,
+          -5,
+          1
+        ],
+        [
+          -3,
+          -3,
+          1
+        ],
+        [
+          -3,
+          1,
+          1
+        ],
+        [
+          1,
+          -5,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -7,
+          1
+        ]
+      ],
+      "torsion_witness_primes_ge3": [
+        11,
+        13
+      ],
+      "torsion_orders_gcd": 1,
+      "katz_injectivity_note": "All witness primes satisfy p >= 3 = 1 + 2 > e + 1 = 2, so J(Q)_tors injects into J(F_p) including p-primary torsion (Katz 1981, Appendix).",
+      "simplicity_witness_prime": 11,
+      "full_euler_polynomials_verified": {
+        "11": {
+          "p": 11,
+          "N_Fp": 21,
+          "N_Fp2": 143,
+          "N_Fp3": 1296,
+          "L_p_T_coeffs": [
+            1,
+            9,
+            51,
+            204,
+            561,
+            1089,
+            1331
+          ],
+          "Lp1_order_J_Fp": 3246,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        },
+        "13": {
+          "p": 13,
+          "N_Fp": 24,
+          "N_Fp2": 166,
+          "N_Fp3": 2289,
+          "L_p_T_coeffs": [
+            1,
+            10,
+            48,
+            177,
+            624,
+            1690,
+            2197
+          ],
+          "Lp1_order_J_Fp": 4747,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        }
+      },
+      "bitangent_character_matrix_rows": [
+        {
+          "p": 43,
+          "bitangent_1": [
+            2,
+            27
+          ],
+          "bitangent_2": [
+            27,
+            30
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 43,
+          "bitangent_1": [
+            2,
+            27
+          ],
+          "bitangent_2": [
+            40,
+            32
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 71,
+          "bitangent_1": [
+            21,
+            13
+          ],
+          "bitangent_2": [
+            68,
+            60
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 73,
+          "bitangent_1": [
+            31,
+            5
+          ],
+          "bitangent_2": [
+            37,
+            15
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 73,
+          "bitangent_1": [
+            31,
+            5
+          ],
+          "bitangent_2": [
+            41,
+            17
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 107,
+          "bitangent_1": [
+            57,
+            10
+          ],
+          "bitangent_2": [
+            79,
+            45
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 163,
+          "bitangent_1": [
+            35,
+            92
+          ],
+          "bitangent_2": [
+            84,
+            57
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "p": 167,
+          "bitangent_1": [
+            45,
+            51
+          ],
+          "bitangent_2": [
+            147,
+            99
+          ],
+          "bits": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        }
+      ],
+      "GF2_rank": 8,
+      "GF2_rref": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "GF2_kernel_basis": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "frobenius_bitangent_cycle_types": {
+        "p7": 31,
+        "p7_cycle_type": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "p9": 13,
+        "p9_cycle_type": [
+          1,
+          9,
+          9,
+          9
+        ],
+        "p_transvection": 59,
+        "p_transvection_cycle_type": [
+          1,
+          2,
+          5,
+          5,
+          5,
+          10
+        ],
+        "p_transvection_odd_power": 5,
+        "p_transvection_power_cycle_type": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "H_not_in_2JQ_proof": "Frob_{p7} has cycle type (7,7,7,7) on the 28 odd thetas (0 fixed odd thetas); Frob_{p9} has order 9 and cycle type (1,9,9,9) on the 28 odd thetas (hence 0 fixed even thetas, as 36 = 4*9 and an order-9 element in Sp_6(F_2) has no fixed points on the 36 even thetas). Hence Q_{A,B} has NO Q-rational theta characteristic, so H = [K_C - 4*P_0] is not in 2*J(Q).",
+      "status": "CERTIFIED_100PCT_FROM_SCRATCH"
+    },
+    "Q_{7,3}": {
+      "A": 7,
+      "B": 3,
+      "r_known": 8,
+      "generators_projective": [
+        [
+          -5,
+          -3,
+          1
+        ],
+        [
+          -5,
+          1,
+          1
+        ],
+        [
+          -5,
+          7,
+          1
+        ],
+        [
+          -3,
+          -5,
+          1
+        ],
+        [
+          -3,
+          -3,
+          1
+        ],
+        [
+          -3,
+          1,
+          1
+        ],
+        [
+          1,
+          -5,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "torsion_witness_primes_ge3": [
+        11,
+        31
+      ],
+      "torsion_orders_gcd": 1,
+      "katz_injectivity_note": "All witness primes satisfy p >= 3 = 1 + 2 > e + 1 = 2, so J(Q)_tors injects into J(F_p) including p-primary torsion (Katz 1981, Appendix).",
+      "simplicity_witness_prime": 11,
+      "full_euler_polynomials_verified": {
+        "11": {
+          "p": 11,
+          "N_Fp": 19,
+          "N_Fp2": 141,
+          "N_Fp3": 1315,
+          "L_p_T_coeffs": [
+            1,
+            7,
+            34,
+            118,
+            374,
+            847,
+            1331
+          ],
+          "Lp1_order_J_Fp": 2712,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        },
+        "31": {
+          "p": 31,
+          "N_Fp": 39,
+          "N_Fp2": 993,
+          "N_Fp3": 30288,
+          "L_p_T_coeffs": [
+            1,
+            7,
+            40,
+            331,
+            1240,
+            6727,
+            29791
+          ],
+          "Lp1_order_J_Fp": 38137,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        }
+      },
+      "bitangent_character_matrix_rows": [
+        {
+          "p": 157,
+          "bitangent_1": [
+            23,
+            127
+          ],
+          "bitangent_2": [
+            27,
+            2
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 281,
+          "bitangent_1": [
+            200,
+            55
+          ],
+          "bitangent_2": [
+            270,
+            59
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 347,
+          "bitangent_1": [
+            13,
+            301
+          ],
+          "bitangent_2": [
+            335,
+            20
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "p": 397,
+          "bitangent_1": [
+            14,
+            366
+          ],
+          "bitangent_2": [
+            339,
+            217
+          ],
+          "bits": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 421,
+          "bitangent_1": [
+            332,
+            237
+          ],
+          "bitangent_2": [
+            387,
+            309
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 457,
+          "bitangent_1": [
+            11,
+            399
+          ],
+          "bitangent_2": [
+            14,
+            145
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 499,
+          "bitangent_1": [
+            124,
+            269
+          ],
+          "bitangent_2": [
+            233,
+            223
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      ],
+      "GF2_rank": 7,
+      "GF2_rref": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "GF2_kernel_basis": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "frobenius_bitangent_cycle_types": {
+        "p7": 41,
+        "p7_cycle_type": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "p9": 47,
+        "p9_cycle_type": [
+          1,
+          9,
+          9,
+          9
+        ],
+        "p_transvection": 13,
+        "p_transvection_cycle_type": [
+          1,
+          2,
+          5,
+          5,
+          5,
+          10
+        ],
+        "p_transvection_odd_power": 5,
+        "p_transvection_power_cycle_type": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "H_not_in_2JQ_proof": "Frob_{p7} has cycle type (7,7,7,7) on the 28 odd thetas (0 fixed odd thetas); Frob_{p9} has order 9 and cycle type (1,9,9,9) on the 28 odd thetas (hence 0 fixed even thetas, as 36 = 4*9 and an order-9 element in Sp_6(F_2) has no fixed points on the 36 even thetas). Hence Q_{A,B} has NO Q-rational theta characteristic, so H = [K_C - 4*P_0] is not in 2*J(Q).",
+      "status": "CERTIFIED_100PCT_FROM_SCRATCH"
+    },
+    "Q_{7,5}": {
+      "A": 7,
+      "B": 5,
+      "r_known": 8,
+      "generators_projective": [
+        [
+          -5,
+          -3,
+          1
+        ],
+        [
+          -5,
+          1,
+          1
+        ],
+        [
+          -5,
+          7,
+          1
+        ],
+        [
+          -3,
+          -5,
+          1
+        ],
+        [
+          -3,
+          -3,
+          1
+        ],
+        [
+          -3,
+          1,
+          1
+        ],
+        [
+          1,
+          -5,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "torsion_witness_primes_ge3": [
+        11,
+        13
+      ],
+      "torsion_orders_gcd": 1,
+      "katz_injectivity_note": "All witness primes satisfy p >= 3 = 1 + 2 > e + 1 = 2, so J(Q)_tors injects into J(F_p) including p-primary torsion (Katz 1981, Appendix).",
+      "simplicity_witness_prime": 11,
+      "full_euler_polynomials_verified": {
+        "11": {
+          "p": 11,
+          "N_Fp": 21,
+          "N_Fp2": 143,
+          "N_Fp3": 1296,
+          "L_p_T_coeffs": [
+            1,
+            9,
+            51,
+            204,
+            561,
+            1089,
+            1331
+          ],
+          "Lp1_order_J_Fp": 3246,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        },
+        "13": {
+          "p": 13,
+          "N_Fp": 22,
+          "N_Fp2": 196,
+          "N_Fp3": 2221,
+          "L_p_T_coeffs": [
+            1,
+            8,
+            45,
+            197,
+            585,
+            1352,
+            2197
+          ],
+          "Lp1_order_J_Fp": 4385,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        }
+      },
+      "bitangent_character_matrix_rows": [
+        {
+          "p": 59,
+          "bitangent_1": [
+            17,
+            30
+          ],
+          "bitangent_2": [
+            46,
+            57
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 79,
+          "bitangent_1": [
+            19,
+            40
+          ],
+          "bitangent_2": [
+            58,
+            61
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 83,
+          "bitangent_1": [
+            39,
+            11
+          ],
+          "bitangent_2": [
+            82,
+            67
+          ],
+          "bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "p": 137,
+          "bitangent_1": [
+            13,
+            112
+          ],
+          "bitangent_2": [
+            35,
+            62
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 151,
+          "bitangent_1": [
+            50,
+            83
+          ],
+          "bitangent_2": [
+            101,
+            134
+          ],
+          "bits": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 173,
+          "bitangent_1": [
+            77,
+            170
+          ],
+          "bitangent_2": [
+            160,
+            49
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 379,
+          "bitangent_1": [
+            76,
+            100
+          ],
+          "bitangent_2": [
+            368,
+            224
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "GF2_rank": 7,
+      "GF2_rref": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "GF2_kernel_basis": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "frobenius_bitangent_cycle_types": {
+        "p7": 23,
+        "p7_cycle_type": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "p9": 29,
+        "p9_cycle_type": [
+          1,
+          9,
+          9,
+          9
+        ],
+        "p_transvection": 43,
+        "p_transvection_cycle_type": [
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          6,
+          6
+        ],
+        "p_transvection_odd_power": 3,
+        "p_transvection_power_cycle_type": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "H_not_in_2JQ_proof": "Frob_{p7} has cycle type (7,7,7,7) on the 28 odd thetas (0 fixed odd thetas); Frob_{p9} has order 9 and cycle type (1,9,9,9) on the 28 odd thetas (hence 0 fixed even thetas, as 36 = 4*9 and an order-9 element in Sp_6(F_2) has no fixed points on the 36 even thetas). Hence Q_{A,B} has NO Q-rational theta characteristic, so H = [K_C - 4*P_0] is not in 2*J(Q).",
+      "status": "CERTIFIED_100PCT_FROM_SCRATCH"
+    },
+    "Q_{15,1}": {
+      "A": 15,
+      "B": 1,
+      "r_known": 9,
+      "generators_projective": [
+        [
+          -5,
+          -3,
+          1
+        ],
+        [
+          -5,
+          1,
+          1
+        ],
+        [
+          -5,
+          7,
+          1
+        ],
+        [
+          -3,
+          -5,
+          1
+        ],
+        [
+          -3,
+          -3,
+          1
+        ],
+        [
+          -3,
+          1,
+          1
+        ],
+        [
+          1,
+          -5,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          9,
+          15,
+          1
+        ]
+      ],
+      "torsion_witness_primes_ge3": [
+        11,
+        13
+      ],
+      "torsion_orders_gcd": 1,
+      "katz_injectivity_note": "All witness primes satisfy p >= 3 = 1 + 2 > e + 1 = 2, so J(Q)_tors injects into J(F_p) including p-primary torsion (Katz 1981, Appendix).",
+      "simplicity_witness_prime": 11,
+      "full_euler_polynomials_verified": {
+        "11": {
+          "p": 11,
+          "N_Fp": 23,
+          "N_Fp2": 127,
+          "N_Fp3": 1319,
+          "L_p_T_coeffs": [
+            1,
+            11,
+            63,
+            245,
+            693,
+            1331,
+            1331
+          ],
+          "Lp1_order_J_Fp": 3675,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        },
+        "13": {
+          "p": 13,
+          "N_Fp": 24,
+          "N_Fp2": 166,
+          "N_Fp3": 2289,
+          "L_p_T_coeffs": [
+            1,
+            10,
+            48,
+            177,
+            624,
+            1690,
+            2197
+          ],
+          "Lp1_order_J_Fp": 4747,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        }
+      },
+      "bitangent_character_matrix_rows": [
+        {
+          "p": 313,
+          "bitangent_1": [
+            101,
+            129
+          ],
+          "bitangent_2": [
+            301,
+            30
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 317,
+          "bitangent_1": [
+            166,
+            54
+          ],
+          "bitangent_2": [
+            168,
+            51
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "p": 317,
+          "bitangent_1": [
+            166,
+            54
+          ],
+          "bitangent_2": [
+            227,
+            53
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 379,
+          "bitangent_1": [
+            304,
+            233
+          ],
+          "bitangent_2": [
+            345,
+            367
+          ],
+          "bits": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "p": 461,
+          "bitangent_1": [
+            153,
+            129
+          ],
+          "bitangent_2": [
+            456,
+            397
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "p": 463,
+          "bitangent_1": [
+            88,
+            333
+          ],
+          "bitangent_2": [
+            278,
+            36
+          ],
+          "bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 499,
+          "bitangent_1": [
+            220,
+            361
+          ],
+          "bitangent_2": [
+            273,
+            187
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 569,
+          "bitangent_1": [
+            124,
+            462
+          ],
+          "bitangent_2": [
+            206,
+            167
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "GF2_rank": 8,
+      "GF2_rref": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "GF2_kernel_basis": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "frobenius_bitangent_cycle_types": {
+        "p7": 11,
+        "p7_cycle_type": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "p9": 13,
+        "p9_cycle_type": [
+          1,
+          9,
+          9,
+          9
+        ],
+        "p_transvection": 29,
+        "p_transvection_cycle_type": [
+          1,
+          2,
+          5,
+          5,
+          5,
+          10
+        ],
+        "p_transvection_odd_power": 5,
+        "p_transvection_power_cycle_type": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "H_not_in_2JQ_proof": "Frob_{p7} has cycle type (7,7,7,7) on the 28 odd thetas (0 fixed odd thetas); Frob_{p9} has order 9 and cycle type (1,9,9,9) on the 28 odd thetas (hence 0 fixed even thetas, as 36 = 4*9 and an order-9 element in Sp_6(F_2) has no fixed points on the 36 even thetas). Hence Q_{A,B} has NO Q-rational theta characteristic, so H = [K_C - 4*P_0] is not in 2*J(Q).",
+      "status": "CERTIFIED_100PCT_FROM_SCRATCH"
+    },
+    "Q_{15,7}": {
+      "A": 15,
+      "B": 7,
+      "r_known": 8,
+      "generators_projective": [
+        [
+          -5,
+          -3,
+          1
+        ],
+        [
+          -5,
+          1,
+          1
+        ],
+        [
+          -5,
+          7,
+          1
+        ],
+        [
+          -3,
+          -5,
+          1
+        ],
+        [
+          -3,
+          -3,
+          1
+        ],
+        [
+          -3,
+          1,
+          1
+        ],
+        [
+          1,
+          -5,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "torsion_witness_primes_ge3": [
+        11,
+        13
+      ],
+      "torsion_orders_gcd": 1,
+      "katz_injectivity_note": "All witness primes satisfy p >= 3 = 1 + 2 > e + 1 = 2, so J(Q)_tors injects into J(F_p) including p-primary torsion (Katz 1981, Appendix).",
+      "simplicity_witness_prime": 13,
+      "full_euler_polynomials_verified": {
+        "11": {
+          "p": 11,
+          "N_Fp": 20,
+          "N_Fp2": 130,
+          "N_Fp3": 1328,
+          "L_p_T_coeffs": [
+            1,
+            8,
+            36,
+            116,
+            396,
+            968,
+            1331
+          ],
+          "Lp1_order_J_Fp": 2856,
+          "L_p_irreducible_over_Q": false,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": false
+        },
+        "13": {
+          "p": 13,
+          "N_Fp": 22,
+          "N_Fp2": 196,
+          "N_Fp3": 2221,
+          "L_p_T_coeffs": [
+            1,
+            8,
+            45,
+            197,
+            585,
+            1352,
+            2197
+          ],
+          "Lp1_order_J_Fp": 4385,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        }
+      },
+      "bitangent_character_matrix_rows": [
+        {
+          "p": 61,
+          "bitangent_1": [
+            14,
+            8
+          ],
+          "bitangent_2": [
+            22,
+            10
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 61,
+          "bitangent_1": [
+            14,
+            8
+          ],
+          "bitangent_2": [
+            24,
+            53
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 73,
+          "bitangent_1": [
+            49,
+            14
+          ],
+          "bitangent_2": [
+            61,
+            11
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "p": 241,
+          "bitangent_1": [
+            187,
+            167
+          ],
+          "bitangent_2": [
+            208,
+            150
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 349,
+          "bitangent_1": [
+            67,
+            216
+          ],
+          "bitangent_2": [
+            282,
+            7
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 359,
+          "bitangent_1": [
+            163,
+            68
+          ],
+          "bitangent_2": [
+            294,
+            30
+          ],
+          "bits": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 401,
+          "bitangent_1": [
+            83,
+            10
+          ],
+          "bitangent_2": [
+            88,
+            352
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "GF2_rank": 7,
+      "GF2_rref": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "GF2_kernel_basis": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "frobenius_bitangent_cycle_types": {
+        "p7": 53,
+        "p7_cycle_type": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "p9": 29,
+        "p9_cycle_type": [
+          1,
+          9,
+          9,
+          9
+        ],
+        "p_transvection": 37,
+        "p_transvection_cycle_type": [
+          1,
+          2,
+          5,
+          5,
+          5,
+          10
+        ],
+        "p_transvection_odd_power": 5,
+        "p_transvection_power_cycle_type": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "H_not_in_2JQ_proof": "Frob_{p7} has cycle type (7,7,7,7) on the 28 odd thetas (0 fixed odd thetas); Frob_{p9} has order 9 and cycle type (1,9,9,9) on the 28 odd thetas (hence 0 fixed even thetas, as 36 = 4*9 and an order-9 element in Sp_6(F_2) has no fixed points on the 36 even thetas). Hence Q_{A,B} has NO Q-rational theta characteristic, so H = [K_C - 4*P_0] is not in 2*J(Q).",
+      "status": "CERTIFIED_100PCT_FROM_SCRATCH"
+    },
+    "Q_{21,1}": {
+      "A": 21,
+      "B": 1,
+      "r_known": 9,
+      "generators_projective": [
+        [
+          -5,
+          -3,
+          1
+        ],
+        [
+          -5,
+          1,
+          1
+        ],
+        [
+          -5,
+          7,
+          1
+        ],
+        [
+          -3,
+          -5,
+          1
+        ],
+        [
+          -3,
+          -3,
+          1
+        ],
+        [
+          -3,
+          1,
+          1
+        ],
+        [
+          1,
+          -5,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          9,
+          1
+        ]
+      ],
+      "torsion_witness_primes_ge3": [
+        13,
+        17
+      ],
+      "torsion_orders_gcd": 1,
+      "katz_injectivity_note": "All witness primes satisfy p >= 3 = 1 + 2 > e + 1 = 2, so J(Q)_tors injects into J(F_p) including p-primary torsion (Katz 1981, Appendix).",
+      "simplicity_witness_prime": 13,
+      "full_euler_polynomials_verified": {
+        "13": {
+          "p": 13,
+          "N_Fp": 21,
+          "N_Fp2": 161,
+          "N_Fp3": 2286,
+          "L_p_T_coeffs": [
+            1,
+            7,
+            20,
+            55,
+            260,
+            1183,
+            2197
+          ],
+          "Lp1_order_J_Fp": 3723,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        },
+        "17": {
+          "p": 17,
+          "N_Fp": 29,
+          "N_Fp2": 313,
+          "N_Fp3": 4907,
+          "L_p_T_coeffs": [
+            1,
+            11,
+            72,
+            346,
+            1224,
+            3179,
+            4913
+          ],
+          "Lp1_order_J_Fp": 9746,
+          "L_p_irreducible_over_Q": false,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": false
+        }
+      },
+      "bitangent_character_matrix_rows": [
+        {
+          "p": 19,
+          "bitangent_1": [
+            6,
+            2
+          ],
+          "bitangent_2": [
+            18,
+            3
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 31,
+          "bitangent_1": [
+            6,
+            12
+          ],
+          "bitangent_2": [
+            13,
+            16
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 41,
+          "bitangent_1": [
+            5,
+            27
+          ],
+          "bitangent_2": [
+            14,
+            3
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 73,
+          "bitangent_1": [
+            2,
+            43
+          ],
+          "bitangent_2": [
+            33,
+            54
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 73,
+          "bitangent_1": [
+            2,
+            43
+          ],
+          "bitangent_2": [
+            57,
+            53
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 107,
+          "bitangent_1": [
+            7,
+            20
+          ],
+          "bitangent_2": [
+            68,
+            71
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 173,
+          "bitangent_1": [
+            28,
+            163
+          ],
+          "bitangent_2": [
+            39,
+            122
+          ],
+          "bits": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 233,
+          "bitangent_1": [
+            125,
+            163
+          ],
+          "bitangent_2": [
+            196,
+            146
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "GF2_rank": 8,
+      "GF2_rref": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "GF2_kernel_basis": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "frobenius_bitangent_cycle_types": {
+        "p7": 29,
+        "p7_cycle_type": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "p9": 137,
+        "p9_cycle_type": [
+          1,
+          9,
+          9,
+          9
+        ],
+        "p_transvection": 17,
+        "p_transvection_cycle_type": [
+          1,
+          2,
+          5,
+          5,
+          5,
+          10
+        ],
+        "p_transvection_odd_power": 5,
+        "p_transvection_power_cycle_type": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "H_not_in_2JQ_proof": "Frob_{p7} has cycle type (7,7,7,7) on the 28 odd thetas (0 fixed odd thetas); Frob_{p9} has order 9 and cycle type (1,9,9,9) on the 28 odd thetas (hence 0 fixed even thetas, as 36 = 4*9 and an order-9 element in Sp_6(F_2) has no fixed points on the 36 even thetas). Hence Q_{A,B} has NO Q-rational theta characteristic, so H = [K_C - 4*P_0] is not in 2*J(Q).",
+      "status": "CERTIFIED_100PCT_FROM_SCRATCH"
+    },
+    "Q_{21,5}": {
+      "A": 21,
+      "B": 5,
+      "r_known": 9,
+      "generators_projective": [
+        [
+          -5,
+          -3,
+          1
+        ],
+        [
+          -5,
+          1,
+          1
+        ],
+        [
+          -5,
+          7,
+          1
+        ],
+        [
+          -3,
+          -5,
+          1
+        ],
+        [
+          -3,
+          -3,
+          1
+        ],
+        [
+          -3,
+          1,
+          1
+        ],
+        [
+          1,
+          -5,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -11,
+          1,
+          4
+        ]
+      ],
+      "torsion_witness_primes_ge3": [
+        17,
+        23
+      ],
+      "torsion_orders_gcd": 1,
+      "katz_injectivity_note": "All witness primes satisfy p >= 3 = 1 + 2 > e + 1 = 2, so J(Q)_tors injects into J(F_p) including p-primary torsion (Katz 1981, Appendix).",
+      "simplicity_witness_prime": 11,
+      "full_euler_polynomials_verified": {
+        "11": {
+          "p": 11,
+          "N_Fp": 19,
+          "N_Fp2": 141,
+          "N_Fp3": 1315,
+          "L_p_T_coeffs": [
+            1,
+            7,
+            34,
+            118,
+            374,
+            847,
+            1331
+          ],
+          "Lp1_order_J_Fp": 2712,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        },
+        "17": {
+          "p": 17,
+          "N_Fp": 31,
+          "N_Fp2": 287,
+          "N_Fp3": 5011,
+          "L_p_T_coeffs": [
+            1,
+            13,
+            83,
+            379,
+            1411,
+            3757,
+            4913
+          ],
+          "Lp1_order_J_Fp": 10557,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        },
+        "23": {
+          "p": 23,
+          "N_Fp": 30,
+          "N_Fp2": 554,
+          "N_Fp3": 12108,
+          "L_p_T_coeffs": [
+            1,
+            6,
+            30,
+            88,
+            690,
+            3174,
+            12167
+          ],
+          "Lp1_order_J_Fp": 16156,
+          "L_p_irreducible_over_Q": false,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": false
+        }
+      },
+      "bitangent_character_matrix_rows": [
+        {
+          "p": 71,
+          "bitangent_1": [
+            44,
+            67
+          ],
+          "bitangent_2": [
+            47,
+            20
+          ],
+          "bits": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 163,
+          "bitangent_1": [
+            28,
+            61
+          ],
+          "bitangent_2": [
+            109,
+            145
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "p": 173,
+          "bitangent_1": [
+            117,
+            129
+          ],
+          "bitangent_2": [
+            127,
+            21
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 283,
+          "bitangent_1": [
+            58,
+            122
+          ],
+          "bitangent_2": [
+            175,
+            11
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 431,
+          "bitangent_1": [
+            126,
+            125
+          ],
+          "bitangent_2": [
+            361,
+            97
+          ],
+          "bits": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 449,
+          "bitangent_1": [
+            84,
+            404
+          ],
+          "bitangent_2": [
+            214,
+            189
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "p": 461,
+          "bitangent_1": [
+            208,
+            332
+          ],
+          "bitangent_2": [
+            266,
+            169
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 479,
+          "bitangent_1": [
+            15,
+            264
+          ],
+          "bitangent_2": [
+            120,
+            249
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "GF2_rank": 8,
+      "GF2_rref": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "GF2_kernel_basis": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "frobenius_bitangent_cycle_types": {
+        "p7": 17,
+        "p7_cycle_type": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "p9": 19,
+        "p9_cycle_type": [
+          1,
+          9,
+          9,
+          9
+        ],
+        "p_transvection": 53,
+        "p_transvection_cycle_type": [
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          6,
+          6
+        ],
+        "p_transvection_odd_power": 3,
+        "p_transvection_power_cycle_type": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "H_not_in_2JQ_proof": "Frob_{p7} has cycle type (7,7,7,7) on the 28 odd thetas (0 fixed odd thetas); Frob_{p9} has order 9 and cycle type (1,9,9,9) on the 28 odd thetas (hence 0 fixed even thetas, as 36 = 4*9 and an order-9 element in Sp_6(F_2) has no fixed points on the 36 even thetas). Hence Q_{A,B} has NO Q-rational theta characteristic, so H = [K_C - 4*P_0] is not in 2*J(Q).",
+      "status": "CERTIFIED_100PCT_FROM_SCRATCH"
+    },
+    "Q_{35,1}": {
+      "A": 35,
+      "B": 1,
+      "r_known": 10,
+      "generators_projective": [
+        [
+          -5,
+          -3,
+          1
+        ],
+        [
+          -5,
+          1,
+          1
+        ],
+        [
+          -5,
+          7,
+          1
+        ],
+        [
+          -3,
+          -5,
+          1
+        ],
+        [
+          -3,
+          -3,
+          1
+        ],
+        [
+          -3,
+          1,
+          1
+        ],
+        [
+          1,
+          -5,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -11,
+          25,
+          1
+        ],
+        [
+          -77,
+          -137,
+          13
+        ]
+      ],
+      "torsion_witness_primes_ge3": [
+        19,
+        37
+      ],
+      "torsion_orders_gcd": 1,
+      "katz_injectivity_note": "All witness primes satisfy p >= 3 = 1 + 2 > e + 1 = 2, so J(Q)_tors injects into J(F_p) including p-primary torsion (Katz 1981, Appendix).",
+      "simplicity_witness_prime": 11,
+      "full_euler_polynomials_verified": {
+        "11": {
+          "p": 11,
+          "N_Fp": 19,
+          "N_Fp2": 141,
+          "N_Fp3": 1315,
+          "L_p_T_coeffs": [
+            1,
+            7,
+            34,
+            118,
+            374,
+            847,
+            1331
+          ],
+          "Lp1_order_J_Fp": 2712,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        },
+        "19": {
+          "p": 19,
+          "N_Fp": 29,
+          "N_Fp2": 355,
+          "N_Fp3": 6929,
+          "L_p_T_coeffs": [
+            1,
+            9,
+            37,
+            113,
+            703,
+            3249,
+            6859
+          ],
+          "Lp1_order_J_Fp": 10971,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        },
+        "37": {
+          "p": 37,
+          "N_Fp": 39,
+          "N_Fp2": 1397,
+          "N_Fp3": 50181,
+          "L_p_T_coeffs": [
+            1,
+            1,
+            14,
+            -144,
+            518,
+            1369,
+            50653
+          ],
+          "Lp1_order_J_Fp": 52412,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        }
+      },
+      "bitangent_character_matrix_rows": [
+        {
+          "p": 71,
+          "bitangent_1": [
+            61,
+            61
+          ],
+          "bitangent_2": [
+            70,
+            70
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 101,
+          "bitangent_1": [
+            64,
+            67
+          ],
+          "bitangent_2": [
+            89,
+            34
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 113,
+          "bitangent_1": [
+            45,
+            27
+          ],
+          "bitangent_2": [
+            74,
+            80
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 163,
+          "bitangent_1": [
+            83,
+            3
+          ],
+          "bitangent_2": [
+            134,
+            8
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 181,
+          "bitangent_1": [
+            48,
+            154
+          ],
+          "bitangent_2": [
+            92,
+            24
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 181,
+          "bitangent_1": [
+            48,
+            154
+          ],
+          "bitangent_2": [
+            101,
+            9
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 199,
+          "bitangent_1": [
+            146,
+            85
+          ],
+          "bitangent_2": [
+            183,
+            66
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 223,
+          "bitangent_1": [
+            89,
+            72
+          ],
+          "bitangent_2": [
+            152,
+            74
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 271,
+          "bitangent_1": [
+            27,
+            211
+          ],
+          "bitangent_2": [
+            88,
+            235
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        }
+      ],
+      "GF2_rank": 9,
+      "GF2_rref": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "GF2_kernel_basis": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "frobenius_bitangent_cycle_types": {
+        "p7": 19,
+        "p7_cycle_type": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "p9": 43,
+        "p9_cycle_type": [
+          1,
+          9,
+          9,
+          9
+        ],
+        "p_transvection": 31,
+        "p_transvection_cycle_type": [
+          1,
+          2,
+          5,
+          5,
+          5,
+          10
+        ],
+        "p_transvection_odd_power": 5,
+        "p_transvection_power_cycle_type": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "H_not_in_2JQ_proof": "Frob_{p7} has cycle type (7,7,7,7) on the 28 odd thetas (0 fixed odd thetas); Frob_{p9} has order 9 and cycle type (1,9,9,9) on the 28 odd thetas (hence 0 fixed even thetas, as 36 = 4*9 and an order-9 element in Sp_6(F_2) has no fixed points on the 36 even thetas). Hence Q_{A,B} has NO Q-rational theta characteristic, so H = [K_C - 4*P_0] is not in 2*J(Q).",
+      "status": "CERTIFIED_100PCT_FROM_SCRATCH"
+    },
+    "Q_{35,3}": {
+      "A": 35,
+      "B": 3,
+      "r_known": 8,
+      "generators_projective": [
+        [
+          -5,
+          -3,
+          1
+        ],
+        [
+          -5,
+          1,
+          1
+        ],
+        [
+          -5,
+          7,
+          1
+        ],
+        [
+          -3,
+          -5,
+          1
+        ],
+        [
+          -3,
+          -3,
+          1
+        ],
+        [
+          -3,
+          1,
+          1
+        ],
+        [
+          1,
+          -5,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "torsion_witness_primes_ge3": [
+        11,
+        23
+      ],
+      "torsion_orders_gcd": 1,
+      "katz_injectivity_note": "All witness primes satisfy p >= 3 = 1 + 2 > e + 1 = 2, so J(Q)_tors injects into J(F_p) including p-primary torsion (Katz 1981, Appendix).",
+      "simplicity_witness_prime": 11,
+      "full_euler_polynomials_verified": {
+        "11": {
+          "p": 11,
+          "N_Fp": 21,
+          "N_Fp2": 143,
+          "N_Fp3": 1296,
+          "L_p_T_coeffs": [
+            1,
+            9,
+            51,
+            204,
+            561,
+            1089,
+            1331
+          ],
+          "Lp1_order_J_Fp": 3246,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        },
+        "23": {
+          "p": 23,
+          "N_Fp": 27,
+          "N_Fp2": 543,
+          "N_Fp3": 11805,
+          "L_p_T_coeffs": [
+            1,
+            3,
+            11,
+            -97,
+            253,
+            1587,
+            12167
+          ],
+          "Lp1_order_J_Fp": 13925,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        }
+      },
+      "bitangent_character_matrix_rows": [
+        {
+          "p": 113,
+          "bitangent_1": [
+            44,
+            100
+          ],
+          "bitangent_2": [
+            60,
+            66
+          ],
+          "bits": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 113,
+          "bitangent_1": [
+            44,
+            100
+          ],
+          "bitangent_2": [
+            63,
+            97
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 113,
+          "bitangent_1": [
+            44,
+            100
+          ],
+          "bitangent_2": [
+            71,
+            99
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "p": 163,
+          "bitangent_1": [
+            9,
+            127
+          ],
+          "bitangent_2": [
+            15,
+            119
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "p": 163,
+          "bitangent_1": [
+            9,
+            127
+          ],
+          "bitangent_2": [
+            71,
+            23
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 163,
+          "bitangent_1": [
+            9,
+            127
+          ],
+          "bitangent_2": [
+            97,
+            18
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 163,
+          "bitangent_1": [
+            9,
+            127
+          ],
+          "bitangent_2": [
+            119,
+            150
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "GF2_rank": 7,
+      "GF2_rref": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "GF2_kernel_basis": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "frobenius_bitangent_cycle_types": {
+        "p7": 23,
+        "p7_cycle_type": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "p9": 17,
+        "p9_cycle_type": [
+          1,
+          9,
+          9,
+          9
+        ],
+        "p_transvection": 29,
+        "p_transvection_cycle_type": [
+          1,
+          2,
+          5,
+          5,
+          5,
+          10
+        ],
+        "p_transvection_odd_power": 5,
+        "p_transvection_power_cycle_type": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "H_not_in_2JQ_proof": "Frob_{p7} has cycle type (7,7,7,7) on the 28 odd thetas (0 fixed odd thetas); Frob_{p9} has order 9 and cycle type (1,9,9,9) on the 28 odd thetas (hence 0 fixed even thetas, as 36 = 4*9 and an order-9 element in Sp_6(F_2) has no fixed points on the 36 even thetas). Hence Q_{A,B} has NO Q-rational theta characteristic, so H = [K_C - 4*P_0] is not in 2*J(Q).",
+      "status": "CERTIFIED_100PCT_FROM_SCRATCH"
+    },
+    "Q_{105,1}": {
+      "A": 105,
+      "B": 1,
+      "r_known": 10,
+      "generators_projective": [
+        [
+          -5,
+          -3,
+          1
+        ],
+        [
+          -5,
+          1,
+          1
+        ],
+        [
+          -5,
+          7,
+          1
+        ],
+        [
+          -3,
+          -5,
+          1
+        ],
+        [
+          -3,
+          -3,
+          1
+        ],
+        [
+          -3,
+          1,
+          1
+        ],
+        [
+          1,
+          -5,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -8,
+          22,
+          1
+        ],
+        [
+          -569,
+          861,
+          113
+        ]
+      ],
+      "torsion_witness_primes_ge3": [
+        11,
+        31
+      ],
+      "torsion_orders_gcd": 1,
+      "katz_injectivity_note": "All witness primes satisfy p >= 3 = 1 + 2 > e + 1 = 2, so J(Q)_tors injects into J(F_p) including p-primary torsion (Katz 1981, Appendix).",
+      "simplicity_witness_prime": 11,
+      "full_euler_polynomials_verified": {
+        "11": {
+          "p": 11,
+          "N_Fp": 19,
+          "N_Fp2": 141,
+          "N_Fp3": 1315,
+          "L_p_T_coeffs": [
+            1,
+            7,
+            34,
+            118,
+            374,
+            847,
+            1331
+          ],
+          "Lp1_order_J_Fp": 2712,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        },
+        "31": {
+          "p": 31,
+          "N_Fp": 40,
+          "N_Fp2": 982,
+          "N_Fp3": 29851,
+          "L_p_T_coeffs": [
+            1,
+            8,
+            42,
+            185,
+            1302,
+            7688,
+            29791
+          ],
+          "Lp1_order_J_Fp": 39017,
+          "L_p_irreducible_over_Q": true,
+          "all_L_pm_irreducible_m_in_2_3_4_6_8_12": true
+        }
+      },
+      "bitangent_character_matrix_rows": [
+        {
+          "p": 19,
+          "bitangent_1": [
+            16,
+            6
+          ],
+          "bitangent_2": [
+            18,
+            3
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 83,
+          "bitangent_1": [
+            12,
+            22
+          ],
+          "bitangent_2": [
+            62,
+            55
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 101,
+          "bitangent_1": [
+            20,
+            51
+          ],
+          "bitangent_2": [
+            82,
+            10
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "p": 107,
+          "bitangent_1": [
+            10,
+            79
+          ],
+          "bitangent_2": [
+            24,
+            56
+          ],
+          "bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 149,
+          "bitangent_1": [
+            41,
+            67
+          ],
+          "bitangent_2": [
+            51,
+            122
+          ],
+          "bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 149,
+          "bitangent_1": [
+            41,
+            67
+          ],
+          "bitangent_2": [
+            118,
+            13
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "p": 163,
+          "bitangent_1": [
+            45,
+            134
+          ],
+          "bitangent_2": [
+            74,
+            134
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 163,
+          "bitangent_1": [
+            45,
+            134
+          ],
+          "bitangent_2": [
+            80,
+            123
+          ],
+          "bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 229,
+          "bitangent_1": [
+            64,
+            169
+          ],
+          "bitangent_2": [
+            71,
+            192
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "GF2_rank": 9,
+      "GF2_rref": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "GF2_kernel_basis": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "frobenius_bitangent_cycle_types": {
+        "p7": 29,
+        "p7_cycle_type": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "p9": 17,
+        "p9_cycle_type": [
+          1,
+          9,
+          9,
+          9
+        ],
+        "p_transvection": 67,
+        "p_transvection_cycle_type": [
+          1,
+          2,
+          5,
+          5,
+          5,
+          10
+        ],
+        "p_transvection_odd_power": 5,
+        "p_transvection_power_cycle_type": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "H_not_in_2JQ_proof": "Frob_{p7} has cycle type (7,7,7,7) on the 28 odd thetas (0 fixed odd thetas); Frob_{p9} has order 9 and cycle type (1,9,9,9) on the 28 odd thetas (hence 0 fixed even thetas, as 36 = 4*9 and an order-9 element in Sp_6(F_2) has no fixed points on the 36 even thetas). Hence Q_{A,B} has NO Q-rational theta characteristic, so H = [K_C - 4*P_0] is not in 2*J(Q).",
+      "status": "CERTIFIED_100PCT_FROM_SCRATCH"
+    }
+  }
+}

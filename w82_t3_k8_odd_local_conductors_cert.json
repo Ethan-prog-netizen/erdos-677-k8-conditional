@@ -1,0 +1,2848 @@
+{
+  "wave": "Wave 82 Track 3 (Round 3 Hardened)",
+  "date": "2026-12-18",
+  "title": "Complete Odd-Prime Local Conductor Certification (p=3, 5, 7, and all extra primes >= 5) & Reducible-Fiber Thickness Fix for All 13 k=8 Genus-3 Quartics",
+  "extra_odd_prime_counts_reconciled": {
+    "valuation_1_primes_gt_7": 26,
+    "single_node_p5_v2_pairs": 3,
+    "reducible_3node_fibers": 5,
+    "total_extra_odd_prime_pairs_ge5": 34
+  },
+  "nodal_p5_normalization_counts_F5_F25": [
+    {
+      "curve": "Q_{3,1}",
+      "node_type": "non-split (eps=-1)",
+      "proj_pts_F5_singular": 10,
+      "norm_genus2_pts_F5": 9,
+      "proj_pts_F25_singular": 28,
+      "norm_genus2_pts_F25": 29,
+      "P4_genus2_norm": [
+        1,
+        3,
+        6,
+        15,
+        25
+      ],
+      "exact_L5_T": [
+        1,
+        4,
+        9,
+        21,
+        40,
+        25
+      ]
+    },
+    {
+      "curve": "Q_{7,1}",
+      "node_type": "non-split (eps=-1)",
+      "proj_pts_F5_singular": 10,
+      "norm_genus2_pts_F5": 9,
+      "proj_pts_F25_singular": 28,
+      "norm_genus2_pts_F25": 29,
+      "P4_genus2_norm": [
+        1,
+        3,
+        6,
+        15,
+        25
+      ],
+      "exact_L5_T": [
+        1,
+        4,
+        9,
+        21,
+        40,
+        25
+      ]
+    },
+    {
+      "curve": "Q_{7,3}",
+      "node_type": "split (eps=+1)",
+      "proj_pts_F5_singular": 9,
+      "norm_genus2_pts_F5": 10,
+      "proj_pts_F25_singular": 35,
+      "norm_genus2_pts_F25": 36,
+      "P4_genus2_norm": [
+        1,
+        4,
+        13,
+        20,
+        25
+      ],
+      "exact_L5_T": [
+        1,
+        3,
+        9,
+        7,
+        5,
+        -25
+      ]
+    }
+  ],
+  "priority_5_reducible_fiber_thicknesses": {
+    "status": "PROVED_EXACT",
+    "astra_6_3_counterexample_confirmed": "Q_{21,1} at p=5 has exact node thicknesses (3, 1, 1), NOT (1, 1, 1) (since v_5(21-1)=1 and v_5(f(r_1))=2 for the Q_5-rational root r_1 == 2 mod 5 of g(t)=t^3-21t-16).",
+    "invariance_theorem": "In the minimal regular model over Z_p, resolving an ordinary double point of thickness e >= 1 replaces the corresponding edge in the dual graph Gamma by a chain of e edges (inserting e-1 genus-0 (-2)-curves). This edge subdivision is a Frob_p-equivariant homeomorphism of Gamma (since Galois-conjugate nodes have equal thickness), leaving b_1(Gamma) = 2, the Frobenius module H_1(Gamma, Q_l), the toric rank t_p = 2, the abelian rank a_p = g(C_3) = 1, the conductor f_p = t_p = 2, and the Euler factor L_p(T) strictly invariant. Only the Neron component group order |Phi_p(Fpbar)| = e_1*e_2 + e_2*e_3 + e_3*e_1 changes (7 vs 3 for Q_{21,1}).",
+    "all_5_reducible_fibers": [
+      {
+        "curve": "Q_{15,1}",
+        "A": 15,
+        "B": 1,
+        "p": 7,
+        "g_mod_p_factor_degs": [
+          3
+        ],
+        "exact_thickness_triple": [
+          1,
+          1,
+          1
+        ],
+        "sum_of_thicknesses": 3,
+        "v_p_resultant_R": 3,
+        "C3_Fp_points": 13,
+        "a_p_C3": -5,
+        "b1_dual_graph": 2,
+        "frob_eigenvalues_H1": [
+          "zeta_3",
+          "zeta_3^2"
+        ],
+        "toric_Euler_factor": "1 + T + T^2",
+        "exact_L_p_T": "(1 + 5*T + 7*T^2)*(1 + T + T^2)",
+        "exact_f_p": 2,
+        "geometric_component_group_order": 3
+      },
+      {
+        "curve": "Q_{21,1}",
+        "A": 21,
+        "B": 1,
+        "p": 5,
+        "g_mod_p_factor_degs": [
+          1,
+          2
+        ],
+        "exact_thickness_triple": [
+          3,
+          1,
+          1
+        ],
+        "sum_of_thicknesses": 5,
+        "v_p_resultant_R": 5,
+        "C3_Fp_points": 10,
+        "a_p_C3": -4,
+        "b1_dual_graph": 2,
+        "frob_eigenvalues_H1": [
+          "+1",
+          "-1"
+        ],
+        "toric_Euler_factor": "1 - T^2",
+        "exact_L_p_T": "(1 + 4*T + 5*T^2)*(1 - T^2)",
+        "exact_f_p": 2,
+        "geometric_component_group_order": 7
+      },
+      {
+        "curve": "Q_{105,1}",
+        "A": 105,
+        "B": 1,
+        "p": 13,
+        "g_mod_p_factor_degs": [
+          1,
+          2
+        ],
+        "exact_thickness_triple": [
+          1,
+          1,
+          1
+        ],
+        "sum_of_thicknesses": 3,
+        "v_p_resultant_R": 3,
+        "C3_Fp_points": 18,
+        "a_p_C3": -4,
+        "b1_dual_graph": 2,
+        "frob_eigenvalues_H1": [
+          "+1",
+          "-1"
+        ],
+        "toric_Euler_factor": "1 - T^2",
+        "exact_L_p_T": "(1 + 4*T + 13*T^2)*(1 - T^2)",
+        "exact_f_p": 2,
+        "geometric_component_group_order": 3
+      },
+      {
+        "curve": "Q_{35,1}",
+        "A": 35,
+        "B": 1,
+        "p": 17,
+        "g_mod_p_factor_degs": [
+          3
+        ],
+        "exact_thickness_triple": [
+          1,
+          1,
+          1
+        ],
+        "sum_of_thicknesses": 3,
+        "v_p_resultant_R": 3,
+        "C3_Fp_points": 21,
+        "a_p_C3": -3,
+        "b1_dual_graph": 2,
+        "frob_eigenvalues_H1": [
+          "zeta_3",
+          "zeta_3^2"
+        ],
+        "toric_Euler_factor": "1 + T + T^2",
+        "exact_L_p_T": "(1 + 3*T + 17*T^2)*(1 + T + T^2)",
+        "exact_f_p": 2,
+        "geometric_component_group_order": 3
+      },
+      {
+        "curve": "Q_{5,3}",
+        "A": 5,
+        "B": 3,
+        "p": 7,
+        "g_mod_p_factor_degs": [
+          3
+        ],
+        "exact_thickness_triple": [
+          1,
+          1,
+          1
+        ],
+        "sum_of_thicknesses": 3,
+        "v_p_resultant_R": 3,
+        "C3_Fp_points": 13,
+        "a_p_C3": -5,
+        "b1_dual_graph": 2,
+        "frob_eigenvalues_H1": [
+          "zeta_3",
+          "zeta_3^2"
+        ],
+        "toric_Euler_factor": "1 + T + T^2",
+        "exact_L_p_T": "(1 + 5*T + 7*T^2)*(1 + T + T^2)",
+        "exact_f_p": 2,
+        "geometric_component_group_order": 3
+      }
+    ]
+  },
+  "section_6_6_p7_and_p5_semistable_resolution": {
+    "p7_dividing_AB": {
+      "status": "PROVED_EXACT",
+      "curve_count": 9,
+      "semistable_extension": "K = Q_7(pi), pi^4 = 7 (tame, e=4, f=1)",
+      "special_fiber": "a_0 * X^4 = B * f(Y) == B * (Y^4 - Y) mod 7 (with x=X/pi, y=Y when 7|A; swapped when 7|B)",
+      "roots_of_f_mod_7": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "smooth_genus_3": true,
+      "semistable_ranks": {
+        "a_7_ss": 3,
+        "t_7_ss": 0,
+        "u_7_ss": 0
+      },
+      "inertia_action": "sigma(pi)=zeta_4*pi => sigma(X)=zeta_4*X, sigma(Y)=Y; quotient by sigma^2 is elliptic curve a_0*W^2 = B*f(Y) on which sigma(W)=-W; eigenvalues on H^1 are {-1, -1, +i, +i, -i, -i}",
+      "H1_I7_invariants_dim": 0,
+      "neron_ranks_Q7": {
+        "a_7": 0,
+        "t_7": 0,
+        "u_7": 3
+      },
+      "delta_7": 0,
+      "exact_f_7": 6,
+      "exact_L_7_T": "1",
+      "curves": [
+        {
+          "curve": "Q_{7,1}",
+          "Q7_bitangent_degs": [
+            1,
+            1,
+            1,
+            1,
+            8,
+            8,
+            8
+          ],
+          "Q7_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_7": 6,
+          "L_7_T": "1"
+        },
+        {
+          "curve": "Q_{7,3}",
+          "Q7_bitangent_degs": [
+            1,
+            1,
+            1,
+            1,
+            8,
+            8,
+            8
+          ],
+          "Q7_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_7": 6,
+          "L_7_T": "1"
+        },
+        {
+          "curve": "Q_{7,5}",
+          "Q7_bitangent_degs": [
+            1,
+            1,
+            1,
+            1,
+            8,
+            8,
+            8
+          ],
+          "Q7_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_7": 6,
+          "L_7_T": "1"
+        },
+        {
+          "curve": "Q_{21,1}",
+          "Q7_bitangent_degs": [
+            1,
+            1,
+            1,
+            1,
+            8,
+            8,
+            8
+          ],
+          "Q7_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_7": 6,
+          "L_7_T": "1"
+        },
+        {
+          "curve": "Q_{15,7}",
+          "Q7_bitangent_degs": [
+            1,
+            1,
+            1,
+            1,
+            8,
+            8,
+            8
+          ],
+          "Q7_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_7": 6,
+          "L_7_T": "1"
+        },
+        {
+          "curve": "Q_{35,1}",
+          "Q7_bitangent_degs": [
+            1,
+            1,
+            1,
+            1,
+            8,
+            8,
+            8
+          ],
+          "Q7_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_7": 6,
+          "L_7_T": "1"
+        },
+        {
+          "curve": "Q_{21,5}",
+          "Q7_bitangent_degs": [
+            1,
+            1,
+            1,
+            1,
+            8,
+            8,
+            8
+          ],
+          "Q7_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_7": 6,
+          "L_7_T": "1"
+        },
+        {
+          "curve": "Q_{35,3}",
+          "Q7_bitangent_degs": [
+            1,
+            1,
+            1,
+            1,
+            8,
+            8,
+            8
+          ],
+          "Q7_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_7": 6,
+          "L_7_T": "1"
+        },
+        {
+          "curve": "Q_{105,1}",
+          "Q7_bitangent_degs": [
+            1,
+            1,
+            1,
+            1,
+            8,
+            8,
+            8
+          ],
+          "Q7_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_7": 6,
+          "L_7_T": "1"
+        }
+      ]
+    },
+    "p5_dividing_AB": {
+      "status": "PROVED_EXACT_WITH_HONEST_SEMISTABLE_CORRECTION",
+      "curve_count": 9,
+      "honest_correction_to_naive_claim": "Astra 6.3 Section 6.6 was RIGHT that f(Y) == Y*(Y-1)*(Y-2)^2 mod 5 is inseparable at Y=2, so the curve does NOT have potentially good reduction at p=5! Its semistable special fiber over K = Q_5(5^{1/4}) has 2 components (genera 1 and 0) and 3 nodes (b_1 = 2), giving semistable ranks a_5^ss = 1, t_5^ss = 2, u_5^ss = 0. HOWEVER, the tame C_4 inertia generator sigma acts with NO +1 eigenvalue on W_1 = H_1(Gamma)^v + H^1(C_1~), so V^{I_5} = 0, delta_5 = 0, and f_5 = 6, L_5(T) = 1 STILL HOLD UNCONDITIONALLY!",
+      "semistable_extension": "K = Q_5(pi), pi^4 = 5 (tame, e=4, f=1)",
+      "components": {
+        "C_1": {
+          "chart": "x = X/pi, y = Y (when 5|A; swapped when 5|B)",
+          "equation_mod_5": "a_0 * X^4 = B * Y * (Y - 1) * (Y - 2)^2",
+          "singularity": "tacnode at (X, Y) = (0, 2) (delta = 2)",
+          "normalization_genus": 1,
+          "normalization_model": "a_0 * Z^2 = B * Y * (Y - 1), X^2 = Z * (Y - 2) where Z = X^2/(Y-2)"
+        },
+        "C_2": {
+          "chart": "x = x, y = 2 + pi^2 * Ttilde",
+          "equation_mod_5": "2 * B * Ttilde^2 = a_0 * x * (x - 1) * (x - 2)^2 (since -18 == 2 mod 5)",
+          "singularity": "ordinary double point (self-node P_0) at (x, Ttilde) = (2, 0)",
+          "normalization_genus": 0
+        }
+      },
+      "gluing_chart": {
+        "coordinates": "X = s, Y = 2 + s^2 * W, pi = s * r (s*r = pi)",
+        "equation": "-B*W**4*s**4 - 8*B*W**3*s**2 + 18*B*W**2 + 8*B*W*r**8*s**6 + 7*B*r**8*s**4 + 21*a0*r**8*s**4 - 64*a0*r**3 - 42*a0*r**2 + a0",
+        "at_s0_r0": "a_0 + 18*B*W^2 = 0 (2 distinct roots W_0 = +-sqrt(-a_0/(18*B)), d/dW = 36*B*W_0 != 0 mod 5)",
+        "gluing_nodes_pi_thickness": [
+          1,
+          1
+        ]
+      },
+      "self_node_P0": {
+        "location": "(x, Ttilde) = (2, 0) on C_2",
+        "constant_term_exact": "7*B*pi^4 - 7*a_0*pi^8",
+        "pi_thickness": 4
+      },
+      "dual_graph": {
+        "vertices": [
+          {
+            "name": "v_1 (C_1~)",
+            "genus": 1
+          },
+          {
+            "name": "v_2 (C_2~)",
+            "genus": 0
+          }
+        ],
+        "edges": [
+          {
+            "name": "e_+",
+            "endpoints": [
+              "v_1",
+              "v_2"
+            ],
+            "pi_thickness": 1
+          },
+          {
+            "name": "e_-",
+            "endpoints": [
+              "v_1",
+              "v_2"
+            ],
+            "pi_thickness": 1
+          },
+          {
+            "name": "e_0",
+            "endpoints": [
+              "v_2",
+              "v_2"
+            ],
+            "pi_thickness": 4
+          }
+        ],
+        "b1": 2,
+        "arithmetic_genus_check": "1 + 0 + 2 = 3",
+        "semistable_ranks": {
+          "a_5_ss": 1,
+          "t_5_ss": 2,
+          "u_5_ss": 0
+        }
+      },
+      "inertia_action_sigma": {
+        "definition": "sigma(pi) = zeta_4 * pi (zeta_4 in Z_5^x, zeta_4^2 = -1)",
+        "on_H1_C1": "sigma(X)=zeta_4*X, sigma(Z)=-Z => sigma^2 is hyperelliptic involution [-1] on C_1~ => eigenvalues {+i, -i}",
+        "on_cycle_e_plus_minus_e_minus": "sigma(Z)=-Z and sigma(Ttilde)=-Ttilde swaps gluing nodes P_+ <-> P_- => sigma(e_+ - e_-) = -(e_+ - e_-) (eigenvalue -1)",
+        "on_self_loop_e0": "sigma(x)=x, sigma(Ttilde)=-Ttilde swaps the two tangent branches Ttilde = +-sqrt(a_0/B)*(x-2) of P_0 => reverses orientation => sigma(e_0) = -e_0 (eigenvalue -1)",
+        "W1_eigenvalues": [
+          "-1",
+          "-1",
+          "+i",
+          "-i"
+        ],
+        "V_I5_dim": 0
+      },
+      "picard_lefschetz_J2_consistency": {
+        "monodromy_pairing_matrix_on_H1_Gamma": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "mod_2_reduction": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "consequence": "Unipotent monodromy I_K acts trivially on J[2], so all 5-adic bitangent ramification indices satisfy e | 4 (verified across all 9 curves!)."
+      },
+      "neron_ranks_Q5": {
+        "a_5": 0,
+        "t_5": 0,
+        "u_5": 3
+      },
+      "delta_5": 0,
+      "exact_f_5": 6,
+      "exact_L_5_T": "1",
+      "curves": [
+        {
+          "curve": "Q_{5,1}",
+          "Q5_bitangent_degs": [
+            1,
+            1,
+            2,
+            4,
+            4,
+            4,
+            4,
+            8
+          ],
+          "Q5_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_5": 6,
+          "L_5_T": "1"
+        },
+        {
+          "curve": "Q_{5,3}",
+          "Q5_bitangent_degs": [
+            1,
+            1,
+            2,
+            4,
+            4,
+            4,
+            4,
+            8
+          ],
+          "Q5_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_5": 6,
+          "L_5_T": "1"
+        },
+        {
+          "curve": "Q_{7,5}",
+          "Q5_bitangent_degs": [
+            1,
+            1,
+            2,
+            4,
+            4,
+            4,
+            4,
+            8
+          ],
+          "Q5_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_5": 6,
+          "L_5_T": "1"
+        },
+        {
+          "curve": "Q_{15,1}",
+          "Q5_bitangent_degs": [
+            1,
+            1,
+            2,
+            4,
+            4,
+            4,
+            4,
+            8
+          ],
+          "Q5_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_5": 6,
+          "L_5_T": "1"
+        },
+        {
+          "curve": "Q_{15,7}",
+          "Q5_bitangent_degs": [
+            1,
+            1,
+            2,
+            4,
+            4,
+            4,
+            4,
+            8
+          ],
+          "Q5_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_5": 6,
+          "L_5_T": "1"
+        },
+        {
+          "curve": "Q_{35,1}",
+          "Q5_bitangent_degs": [
+            1,
+            1,
+            2,
+            4,
+            4,
+            4,
+            4,
+            8
+          ],
+          "Q5_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_5": 6,
+          "L_5_T": "1"
+        },
+        {
+          "curve": "Q_{21,5}",
+          "Q5_bitangent_degs": [
+            1,
+            1,
+            2,
+            4,
+            4,
+            4,
+            4,
+            8
+          ],
+          "Q5_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_5": 6,
+          "L_5_T": "1"
+        },
+        {
+          "curve": "Q_{35,3}",
+          "Q5_bitangent_degs": [
+            1,
+            1,
+            2,
+            4,
+            4,
+            4,
+            4,
+            8
+          ],
+          "Q5_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_5": 6,
+          "L_5_T": "1"
+        },
+        {
+          "curve": "Q_{105,1}",
+          "Q5_bitangent_degs": [
+            1,
+            1,
+            2,
+            4,
+            4,
+            4,
+            4,
+            8
+          ],
+          "Q5_bitangent_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "f_5": 6,
+          "L_5_T": "1"
+        }
+      ]
+    }
+  },
+  "sections_5_3_to_5_5_p3_and_non_galois_herbrand": {
+    "status": "PROVED_EXACT_UNCONDITIONAL_13_OF_13",
+    "indexing_convention": "SINGLE UNIFIED CONVENTION: For Eisenstein uniformizer polynomial mp(x) = sum_{k=0}^{27} a_k x^k, the ramification polygon is the lower convex hull of {(j, v_pi(c_j))}_{j=1}^{27} where mp(pi + Y) = sum_{j=1}^{27} c_j Y^j. Positive slopes lambda_i = (y_{i-1} - y_i)/(x_i - x_{i-1}) give 0-indexed lower breaks s_i = lambda_i - 1, and generalized Herbrand upper breaks u_i = u_{i-1} + (s_i - s_{i-1})*(x_r / 27).",
+    "tame_class_proof": {
+      "curves": [
+        "Q_{5,1}",
+        "Q_{7,5}",
+        "Q_{35,1}"
+      ],
+      "change_of_variables": "x = 1 + pi^3*X, y = 1 + 3*Y - pi^3*X over Q_3(pi), pi^4 = 3",
+      "special_fiber_mod_3": "X^4 = Y^3 - Y (smooth genus-3 plane quartic)",
+      "inertia_eigenvalues": [
+        "-1",
+        "-1",
+        "+i",
+        "+i",
+        "-i",
+        "-i"
+      ],
+      "exact_delta_3": 0,
+      "exact_f_3": 6,
+      "exact_L_3_T": "1"
+    },
+    "sylow3_and_non_galois_herbrand": {
+      "sylow3_order": 81,
+      "total_subgroups": 50,
+      "normal_subgroups_of_S_count": 8,
+      "normal_subgroups_of_S_table": [
+        {
+          "order": 1,
+          "contains_Z_S": false,
+          "contains_commutator_S": false,
+          "S_mod_N_is_abelian": false,
+          "intersection_with_H_cap_S_order": 1,
+          "orbit_size_NH_mod_H": 1,
+          "fixed_dim_on_F2_6": 6
+        },
+        {
+          "order": 3,
+          "contains_Z_S": true,
+          "contains_commutator_S": false,
+          "S_mod_N_is_abelian": false,
+          "intersection_with_H_cap_S_order": 1,
+          "orbit_size_NH_mod_H": 3,
+          "fixed_dim_on_F2_6": 0
+        },
+        {
+          "order": 9,
+          "contains_Z_S": true,
+          "contains_commutator_S": true,
+          "S_mod_N_is_abelian": true,
+          "intersection_with_H_cap_S_order": 1,
+          "orbit_size_NH_mod_H": 9,
+          "fixed_dim_on_F2_6": 0
+        },
+        {
+          "order": 27,
+          "contains_Z_S": true,
+          "contains_commutator_S": true,
+          "S_mod_N_is_abelian": true,
+          "intersection_with_H_cap_S_order": 1,
+          "orbit_size_NH_mod_H": 27,
+          "fixed_dim_on_F2_6": 0
+        },
+        {
+          "order": 27,
+          "contains_Z_S": true,
+          "contains_commutator_S": true,
+          "S_mod_N_is_abelian": true,
+          "intersection_with_H_cap_S_order": 3,
+          "orbit_size_NH_mod_H": 9,
+          "fixed_dim_on_F2_6": 0
+        },
+        {
+          "order": 27,
+          "contains_Z_S": true,
+          "contains_commutator_S": true,
+          "S_mod_N_is_abelian": true,
+          "intersection_with_H_cap_S_order": 1,
+          "orbit_size_NH_mod_H": 27,
+          "fixed_dim_on_F2_6": 0
+        },
+        {
+          "order": 27,
+          "contains_Z_S": true,
+          "contains_commutator_S": true,
+          "S_mod_N_is_abelian": true,
+          "intersection_with_H_cap_S_order": 1,
+          "orbit_size_NH_mod_H": 27,
+          "fixed_dim_on_F2_6": 0
+        },
+        {
+          "order": 81,
+          "contains_Z_S": true,
+          "contains_commutator_S": true,
+          "S_mod_N_is_abelian": true,
+          "intersection_with_H_cap_S_order": 3,
+          "orbit_size_NH_mod_H": 27,
+          "fixed_dim_on_F2_6": 0
+        }
+      ],
+      "orbit_size_3_normal_subgroups_of_S": [
+        {
+          "order": 3,
+          "contains_Z_S": true,
+          "contains_commutator_S": false,
+          "S_mod_N_is_abelian": false,
+          "intersection_with_H_cap_S_order": 1,
+          "orbit_size_NH_mod_H": 3,
+          "fixed_dim_on_F2_6": 0
+        }
+      ],
+      "commutator_S_contains_H_cap_S": false,
+      "commutator_S_orbit_size": 9,
+      "center_Z_S_order": 3,
+      "center_Z_S_fixed_dim_on_F2_6": 0,
+      "commutator_S_order": 9,
+      "S_mod_Z_is_nonabelian": true,
+      "P27_orbits_1_27_count": 3,
+      "P27_details": [
+        {
+          "order": 27,
+          "isomorphism_type": "3_-^{1+2} (exp 9)",
+          "commutator_order": 3,
+          "H_cap_P_order": 1,
+          "normal_subgroup_orders": [
+            1,
+            3,
+            9,
+            9,
+            9,
+            9,
+            27
+          ],
+          "unique_order_3_normal_subgroup_is_Z_S": true,
+          "all_nontrivial_normal_subgroups_fixed_dim": 0
+        },
+        {
+          "order": 27,
+          "isomorphism_type": "3_-^{1+2} (exp 9)",
+          "commutator_order": 3,
+          "H_cap_P_order": 1,
+          "normal_subgroup_orders": [
+            1,
+            3,
+            9,
+            9,
+            9,
+            9,
+            27
+          ],
+          "unique_order_3_normal_subgroup_is_Z_S": true,
+          "all_nontrivial_normal_subgroups_fixed_dim": 0
+        },
+        {
+          "order": 27,
+          "isomorphism_type": "3_+^{1+2} (Heisenberg, exp 3)",
+          "commutator_order": 3,
+          "H_cap_P_order": 1,
+          "normal_subgroup_orders": [
+            1,
+            3,
+            9,
+            9,
+            9,
+            9,
+            27
+          ],
+          "unique_order_3_normal_subgroup_is_Z_S": true,
+          "all_nontrivial_normal_subgroups_fixed_dim": 0
+        }
+      ],
+      "rigorous_non_galois_herbrand_proof": {
+        "step_1_V2_to_J2_isomorphism": "P_3 is a pro-3-group while ker(Sp_6(Z_2) -> Sp_6(F_2)) is a pro-2-group; hence the wild inertia representation on V_2(J) factors faithfully through J[2] = F_2^6, giving delta_3(V_2(J)) = Sw(J[2]).",
+        "step_2_core_freeness": "Let M be the Galois closure of K_27^{unr}/Q_3^{unr}, I = Gal(M/Q_3^{unr}) = P rtimes T, and H = Stab_I(theta) of index 27. Since Sp_6(F_2) acts faithfully on the 28 odd theta characteristics and I fixes the 28th bitangent, Core_I(H) = {1}. Because every ramification subgroup I^u is normal in I, I^u <= H iff I^u = {1}; thus no hidden ramification break can occur above u_max.",
+        "step_3_herbrand_transitivity_and_no_invisible_drop": "For any subgroup H <= I and any t > 0, [I : I_t*H] * [H : H cap I_t] = [I : I_t] implies phi_{M/Q_3}(t) = phi_{K_27/Q_3}(phi_{M/K_27}(t)) identically. Moreover, the ramification polygon of K_27/Q_3 has vertices at x = 1, 3, 27, so [I^u*H : H] drops from 27 to 3 at u_1 and from 3 to 1 at u_2 = u_max. Because EVERY nontrivial normal subgroup of S (order 81) or P_27 (order 27) contains Z(S) and has fixed_dim(J[2]^N) = 0, the dimension dim(J[2]/J[2]^{I^u}) equals 6 for ALL 0 < u <= u_max and 0 for ALL u > u_max REGARDLESS of any intermediate normal subgroup between I^{u_1} and I^{u_max}! Thus delta_3 = int_0^infty dim(J[2]/J[2]^{I^u}) du = 6 * u_max holds EVEN WITHOUT ruling out |P|=81 or invisible intermediate drops! (Furthermore, for |P|=27, P cap H = {1}, so [N*H : H] = |N| distinguishes every normal subgroup with zero invisible drops, and exhaustive enumeration of all 50 subgroups of S proves all 3 subgroups of order 27 with orbits (1,27) are extraspecial 3^{1+2}.)",
+        "step_4_tame_order_invariance": "The upper breaks u_1, u_2 and Swan conductor delta_3 = 6*u_max are upper-numbering Herbrand invariants, strictly independent of the exact multiple of denom(s_1) in |T| (denom(s_1) divides |T|)."
+      }
+    },
+    "curves_13": [
+      {
+        "curve": "Q_{3,1}",
+        "A": 3,
+        "B": 1,
+        "p3_class": "WILD_CLASS_II_3divAB_v3disc42",
+        "Q3_bitangent_degs": [
+          1,
+          27
+        ],
+        "K27_e": 27,
+        "K27_f": 1,
+        "v3_disc_K27": 42,
+        "eisenstein_mp_v3_coeffs": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          3,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          3,
+          3,
+          4,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          0
+        ],
+        "eisenstein_mp_poly": "x^27 + 18*x^26 - 29068460201633952757670190300605671323573567186948*x^25 + 6693390117895675730577799432360794137030970373331357919939568309924592722152*x^24 - 59509163847257158305130981256703734504159095329031989288590332543377941232119448051680496255465456252*x^23 - 1014143513944265038715383314809748752216980998105274481652481401080593201433714842055586888381954380627833085152764500210948253*x^22 + 37408997947957817365450037803411882117698805377143109464267787255723269243613089499935601419306002568259005769874951096504473426831519407682148373450478*x^21 - 175171130002055659827879333992468007449492139663489253764076853230310022160367405686525099218044184835799900722803262957399988227452173679978871278091537759135744155529529870871*x^20 + 4744065195890802241318445339647125856871681265506967503955662006914080834777933954979359211889623538962924929013109115794142235445304405600656644813221800317552287834221899572194459369688557538226451646*x^19 + 151811467849364871696842199834414882685210114646607665468731314301883461205452936606213916423412374538655925651619143172531352098441439382530779316240588774444384169388087870798003315909189968327764418672780328318654437736276930*x^18 + 750835192022565106654563834295339872778790623126800948392538359821635102501100574311675989426432095648472470265823094454194930983885918574887511867644834122635287524251789174569937969060583186516115510699237554483442129004695615227805997465236240123770*x^17 + 20151077499515466590560078495467451257286353747935583695444721948175894874335278944389016604828193802099040029900131848884264430019297562970036301634207476016719126916801604371826922761184177101677732249881758399352938675141289034063718454777682984578009453003896632988478654134*x^16 + 219572604029729284535414247096889894496606168374890296725757805209388653865264653024093707521819619688759430317863734838585895654596640787985193272970948314855940139449044344545449008391051560913177706301267159973275689628468636158457520883198830575816127215734417890938306225449455988244899749864670748*x^15 + 1151796954104279704062817942363706267076789554880567282686548306523063694492270614749094255734811368708930985874390605421326951810657301496103148193127238633000896269020820572407355303012511065055821089676521245036933958919752136638891109644874361575863454064912199478095356903619169141518532107363940689818033434013329291947280*x^14 + 13426953726041140115506817823456965767576956732367958307139803424645592619194083128001635811524011863869007923279017467702800439723259303849979826046908623191746993189878748321525172066065699052305984595214250028639992294487690126732860373654661103121902807988868932002025311678738426926181884590743625675060868956034537557938771796581311193846608366183*x^13 + 63415517622277461861137820509343483764115000035602846490069238249564063479956239348227411293453276880602794449595714318120435011989405235643930281410088082388222603626898531866240550963432071354177611940415277685413247747768064940287412455979832157335411211310998669820646314701644028070100513561512773186872915719121695590296080360505746658722650205420398249302342295597210806*x^12 - 4656532167776210723697083021742137720645412426422680226793296039818487470914494084148388137278431231740164047794727271332737113722732309595757638959887468063814496848641058154980219264230851178526326825693041553547722873422774897873790985289387223398539636514433232531930451966327449517058585962722361063420922628801009104636877323672933388075929519270061955447726473908977171242253548952279214822561*x^11 + 183424146955313261927948783728996141121244520632848529887931640153781169725734358687126018297002258342074449315672171941234674227403268735947376811000299273773540604366987678048301248043360390167563317185550981765096475405870556874361600543952166292692702000396972972682880743528812515609945271919206447974383392630192196716678630009131617802622349009097938260471628633851099349070880716063931778270827921118478831973775148470*x^10 + 9615239588049551197697490092744814717866452322174784778980580944594730502280972418102715014725124305922162263800864898740991722911146317716961441200628337180006473773495361501640411164280219979733274081467787099376892751215355352115221409629587567668455966228548940126967342686045571252093546918279878629634681388983452486984164111451061795212376483560340128210103649640647785186061405747986113313088337371045819109704159585630374422497239183868517846*x^9 + 77378174213632574442910994166390555705782195086199304206457854454320583691513223455657346376965734983345521982054072904585926747644921931335013845293597093115344770776617011925554301595281421941129728369387863657714457816967726657792221634737436778540063051088001391434055053002577364776100052823858352944812017349729023503826510122680281493112150875856622705235361256135323797243606234748980428709706288724434420502389559458817813103989628689408004676516988476737416983875552*x^8 + 394948473139039013531404726219237675165550185884878518312272163596653461093331793773389746158337773194710957309117238064265221700922614604804471129531196240115636146121654494073351509939900248314919632918738824284792559537460702185950200541378856200705071248289780435762696636225488199454523322714713396116635352119672070912147027291411159534105188158243755907096988163187682579058174678970100107132420704489527074843461243649690239641894262597153570014373672953405803525621120642992376458695454852716*x^7 + 447466564160920683048570958504396170696815337708584048470680900770808592288678075608463435987053401169460654748453645414981094538107908096182462058940084032959118286266220704984714526037680118505651342201902727427620332038847728249061131658202551252310461905075662868626016969481748468143681244886827454273373156067450470426384966210297164433488429035050589962035940531792486253456603357896473632671026436894692358887376976748326739679307667245866988460113505498970065929327429291939795322964210717453033756065192922175589174*x^6 + 44016113838059557536646955373221145185252103481017587665508737158373240720015900970352387711395486455957562331835529152177926716586319499367447772869373664592487215060016753732630204021263370686920064955719513678964290587744306918848708023456284400568596412010512232079025388767056905788536933434465540229826433361766061752094494606971997294932309935427910578010509552216676562790862349760623752817852202143216805518587507837595971575665460590781464642143918375598343966624888176067350249777157968048597920323419543601171805220167207531486934115813*x^5 - 18195324213660451607246565333057767563036894236438878777779484239874079678421570337021148985491241453009795483012232275402237439207600167692726804074688641367322628229940720680920938610341619248768487003258913973282704723560953866749285197864156164082150615373287837701882747072235814601256574181265848493851256986723045532855774726556942453398761821597769097899481123030026812691863067607524644199453425830412485834593511868038524400663049900045149198733865395569166685117181184504143465011256569816148398932335065642051636249400157840820356428140805752066632310021305092227*x^4 + 13818488079885949477947838940136571955046031525748283161239910130819839690619004526632797463360321530315373099315364340650039999778214359104792540624562041839555427169534384923949614412330760913239794961101032307644139539364862753044430336600601088732991460622084213901655331020485611468560898346565689249405146260602099419367796021521948937496509099928760508414698040970993415694631744541436117837439859994342864358777211517192922659891752907257284773379928458911098798060704813889331931097789154200716119091511450619945332825830510694649357388934341745432694067933786296424177529762495981330628868*x^3 - 78498310488031452679696890899523961538479446816358696829647393049236828745785571867868081862912996381808866359888890605332571502199438595364043404001463566171957355329454022499607454986893989955528379548147662973259957317899531662192950326792362180933814945627214328059209866937027153441862853228944899233488130227894141362171293336181153082339629674622631080380177908230671175131890071515321721050119611029442288292395245540642425134084466457901993967808837583355195922432236128212095396558525085371998477342218598157982738345935863666344562173341454305039886324867377518094416728446713344981774051186689209586521865173823*x^2 + 269716403630903465728869476948422993372302686606618425028861199937904227727468702354077759154358316158786685880883678956622215082275830821332838210335361566737217495392229630240571188024236128444381793594307744009740028870597043603876164489364531350200649575341084606014751820903918362211438594094277716114542124234261156982067410291610736210423798704245318556911530784462420573046959256664190184369478484569408627924182232209654264794493259533486077576735610153048180068759435341431440568779000123928247502875038421399406381620928357620341046107426957877861104953040219500142989127780566663540960830787360014569745517686458735062256994341207595556*x + 16272845615409242929472440443847927331487402868407459313879732969881186934809790282059767901241373364036766743261944426878347048855254552379127379613086062655071846024728143523786886752946117992418518640339873534068351665907217299188429261395986725081198511824998205384060587438014926282811433249509453637866219453462962451968627264820897010657242424622008968963288015802577056230226839605162606836287663790341455313722828461410432379190750108834907948819437891057911808179320584230740021896240115074465954546590520771558143467149430965984741139383164057514668283787169406201779966872710635976918360834210314834491658823052545189162631083392195359399394627083282863647272",
+        "ramification_polygon_hull": [
+          [
+            1,
+            42
+          ],
+          [
+            3,
+            36
+          ],
+          [
+            27,
+            0
+          ]
+        ],
+        "slopes_lambda": [
+          "3/2",
+          "3"
+        ],
+        "lower_breaks_0_indexed_s": [
+          "1/2",
+          "2"
+        ],
+        "herbrand_upper_breaks_u": [
+          "1/2",
+          "2/3"
+        ],
+        "wild_inertia_order_P": 27,
+        "tame_inertia_order_e0": 2,
+        "full_inertia_order_I": 54,
+        "galois_closure_lower_breaks_t": [
+          1,
+          4
+        ],
+        "Sw_Ind_check": 16,
+        "delta_3": 4,
+        "exact_f_3": 10,
+        "exact_L_3_T": "1"
+      },
+      {
+        "curve": "Q_{5,1}",
+        "A": 5,
+        "B": 1,
+        "p3_class": "TAME_A_plus_B_div_3",
+        "Q3_bitangent_degs": [
+          1,
+          1,
+          1,
+          1,
+          8,
+          8,
+          8
+        ],
+        "Q3_bitangent_ef": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "semistable_model": "X^4 = Y^3 - Y mod 3 over Q_3(3^{1/4}) via x=1+pi^3*X, y=1+3*Y-pi^3*X",
+        "delta_3": 0,
+        "exact_f_3": 6,
+        "exact_L_3_T": "1"
+      },
+      {
+        "curve": "Q_{7,1}",
+        "A": 7,
+        "B": 1,
+        "p3_class": "WILD_CLASS_I_v3disc34",
+        "Q3_bitangent_degs": [
+          1,
+          27
+        ],
+        "K27_e": 27,
+        "K27_f": 1,
+        "v3_disc_K27": 34,
+        "eisenstein_mp_v3_coeffs": [
+          1,
+          2,
+          2,
+          2,
+          5,
+          4,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          4,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eisenstein_mp_poly": "x^27 + 3*x^26 - 53588954385310798658925049373374652933161025346647613*x^25 - 6235526394624103512329023801092516151061471742156580510772342467596273082916004*x^24 + 566159802798412264900521764993905763477364440989628550012610255600916135248447895034956889238529087555934*x^23 + 266585830824499651773907513089549849669188727349881028930181771366400678786006831078996680808247864957083420702052855881545282894478*x^22 + 31966014211584475172471305975102489859011334452260057102762434338888747483516330076970177061890191038491304291713917407640197177475736444177831085338226879887*x^21 - 1284430474168732891927531569013702272286509478540662773353212911594813063630124535288195067036993063311288409251937019017065761278670704131441853851712447751288918316417559533162369122*x^20 - 753321196790765817339757422153972663725863240838791750873922053100477818541957381886849320269585521705369837339401343832804826986210172118194663996142661613101486037751016112643443287872357386766328551390857475*x^19 - 80405390005455616871353859009981766278358886413523331320001416811796261045387756189475918138996756535538639102775643209853481576026578698864435506407828897547250849894231700578862364779283917516022155001594639834732515328548406601307173*x^18 - 2388813093442165653012500492942977749688507832336592986695999052950902006631540826995978249474703950016431937788631993400367748118154706741426770174686944121916380183763335488166003712315795218489614614308953538301103795222955218211588839428200425959905133447524*x^17 + 478692528307991690904475033661003048532895916612670424371834698325965213391108502328354940997383763003205772140745546052276851150786952399076167478039890414092371730340626118439615007804771945553280905073255686422733048433920495103882000776246427102859264292522316138303538247228032590217*x^16 + 100844575574204596821497821529553191926397030204495237438956451433403331208348636138820755754372682934362588956919181178896936217234425340198617685162207586957385985991737638855961862614905292927419363605379501613393466561571226397914482427896668792600304325878863453086261183372084826856785316244947316171837704318*x^15 + 11596502215787445369248656253212237206634712824440384100076415759928098178255380148094488415962066311850648486606762510984571557312063304799613302530404472077161241098365038736934586503502005748922649793920462044276952937116510609269378295993427063578835629865968989887597610362975437403092268028977194452951236329182968243324205384532132774*x^14 + 966680834486099200667041664683393527389365999602353732845007137215465966020709405423855135243253914411468199789961041823992784033329022720279941669859267555904746904362124048009094230046259562058904453474593324392134300934447718729897700415375182050103940535017077708355216126382314136748228363245207314503665746970815841096167976978865136288611599568624113158708117*x^13 + 64467795958421207008563616250074158884347447798169452684100060211918486645159690750312386364466268335196451226749405588285122103771813993995582765432947902613009850367565507702252419960558985280655847544564412047211419977632509131840288901258790853827086235699534217689425364141780045324193662035257451769290896295994536224853430964303569754982718192060846017190677661825214237110021733907238*x^12 + 3580516228868022607808822830776558088007419175460388977585756383484728779647780662787183494451614209968736676136661450891478437295501401601463989814389568997079938058601386970276950027356249678608546551889588793046531910580270817912934313993142363040241703618842194623865160492185422852272613801596298254300197713793586451176530823667691667462173768212544899646520265984289083978006303624491292113799362319773931362479*x^11 + 164414511919888011828963083344263237414296674202741786736236970533321367853496978186245781570345792846409390247728428489256598831755454520744526700686616957229051802015046426731544042481806152516476838140925000735018117940990364929531572331834868029392117257308483436780178439337576405475164573571131115311886137041852027909599675732253707562784421125247310586714288336251924665856479415453606357616693558703103648741912220452922722116211852554*x^10 + 6198361498531040033386379064459876860705129412308251658996308807357253145302798257202459144660487974515448081393608569640813006192622543124172275581995129606361386567282212464122097962844151317668960183829712801687890988075347818144445054637943447837514150633794897858054796957999007733300699512469832406031652973912782523732305309024198401886550759464363080069703510513071403547796416504051332653991181065572427263354635616554784335533547109680046414208216897498954130*x^9 + 193896575379357744579199392115299880791223192897377093873148146699629340576812041812159043677481485796702343875254530385894565199128892073148221015944132778716533492051548785287900960999911362135486232058342723660865911968377691436470137137533904116474974105901436000668628720071107892527789092422404259019413717817671070088525227125614485823757600449717346993681411644405488360595869925144970418298311707886295705220502827125479341380307460032874613235369369575380909494133412446934368537176465*x^8 + 4859148656296843970144295457359165549360253851041149050997940430569871364131865417787999790045130314561088067420877042561218367454291232511472294417672373544713016230255515080331275926411419676451693663364433932262337378118747587437602856413166032086082064645844157420250208351760608700359206537825406571274572900391872374905607557505150441131436287685565114360836544485281978180327417465326651715908154335181921663116510357314949258611345065054951802106634541822008708165174131912269070626387159921682589460169182726465*x^7 + 82120335019481281965567876186052835452491892994451234992619664313014504116828086130555651847925617653639143392082272333996138877227293750074540345848065296382751579431814327897079390267993199623522066458764008007864477228751971705108637562440276486098585436211882763737392178148138661728799561551842218137551650932611706025802921397097036730283298621658736719188016790620640609877372153759120395305249791212319511407856267238942639312357842576286055911798072644801152656298989203307417808992581895333065089109710123928169236574948373289361089448*x^6 + 480587708329088759179845781957039127086740139832505715658989343237103818993519440620074789355555481116280801819731422472533517547399455666269348180538646312459781701074782697692779367625370704372777737435744850632842497151977755278482953970621693666892255995142487952990025862234765369964522460357502835672877665169496647833952496234719833042730153260793727007875642317513853412942811068490638679114277757377072199737466919628487220826432672025154109759231739373325987163290608811671881655049717511965042078303179129677594327941456303989802220928290689440525625101160439*x^5 - 11763723964609201005752157833943513762763014545338150370207420814641039950190688094406855581430520683369966130108045323896202922675564626670994656190202796697610712349072778407138315192021065399045064254866738038240047203413810018683169860074627339954944298993596245593186728679295466241231321006594406259846859406783301886220435792000215322424174353194862056763404359260922948057934178428210552511261030659976066987037131987542524139217053454441847604628677068344986103993311121582534061779121103160649967959501016169471473915874803099456027310791262928674109015242421665913063828791852410765952*x^4 - 274778554311196321237808343444587177479903163033469730098710333196198924358767781453650956124106294440503711291477456296221347596919412301152864342828502191707644558057664570972998739352772960924224029684004036453704989887331656147669618968192428544285221815312842140841114376027084413163781604602728464617232971571109834161606629990160076775587782382929905560572323202200188143247620347313919996988750854815685935699691190821649543707637307819823610290353044098326649021931455058890917796282249872970664258948216250415613815744792409970416899147937635428406028223517796997110990948771403605406707078384178001064112756175*x^3 - 2440079917583618521921342210147616686165224237277659847610954678636609570804152769122818332787810814224137515875871042370167328205222581722757526888152939223560154889806849131121468656033249399947850998253505866813334269964588167610364528230203519881914838599142089002765919294192664165825315595352513543005082143716935047266620167623721806568756384908729292921084119161028640651366914881153876645395834250711140292992437738594145744474046138155483719948128983737491880832298403016779454707188968080674874834305503225277671603151008202784914550355374436104384788318720251034776412387904136169161327881494455679728278412014828283085098147559933006*x^2 - 11846903575335485182640666752021507026191988951861743018172817766860237492470943102552073307001064005780102647970616197938482861496659867523969239936796518939197341168263061820454803537789777174066357709547470952347460307164327501540804213478038664475782045244477227555697167833784598158939762353243713892691321512805112301079317551903352854546397118868334409495973123384190481988762913650576310048775387551637712484199070942952101660205989869096589208470298226458230366731238387789147152656304569323908110635819610316442464276943793146688894865618686784773053555830801982925333685205589178630912067299284619407844370886043065651776743148076383008836617849731610980049721*x - 6265755467601686943265705425348432572563753429082545054976840687932936638930392012063638322410362960074552592409527764077184108591406157624423106930688227926441825912891319737116308555928923739702892545960583990288388514444350320141136006056005027401662195460288535157755018291778567545001186117520145752330155617949132499135520467600768645747100832866580377007660326222698395503924114661749733210601105752133210283384804598031618755361868717241370721641455174987883070403581764060835381417618781235083049480337853599986643294953899691688897739447209987573461540274908171952846010174952959761626339558848703753930158999793090890707758701723583889949665986292998725562558900842069401522561868563",
+        "ramification_polygon_hull": [
+          [
+            1,
+            34
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            27,
+            0
+          ]
+        ],
+        "slopes_lambda": [
+          "5/4",
+          "2"
+        ],
+        "lower_breaks_0_indexed_s": [
+          "1/4",
+          "1"
+        ],
+        "herbrand_upper_breaks_u": [
+          "1/4",
+          "1/3"
+        ],
+        "wild_inertia_order_P": 27,
+        "tame_inertia_order_e0": 4,
+        "full_inertia_order_I": 108,
+        "galois_closure_lower_breaks_t": [
+          1,
+          4
+        ],
+        "Sw_Ind_check": 8,
+        "delta_3": 2,
+        "exact_f_3": 8,
+        "exact_L_3_T": "1"
+      },
+      {
+        "curve": "Q_{5,3}",
+        "A": 5,
+        "B": 3,
+        "p3_class": "WILD_CLASS_II_3divAB_v3disc42",
+        "Q3_bitangent_degs": [
+          1,
+          27
+        ],
+        "K27_e": 27,
+        "K27_f": 1,
+        "v3_disc_K27": 42,
+        "eisenstein_mp_v3_coeffs": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          2,
+          2,
+          1,
+          3,
+          2,
+          2,
+          1,
+          3,
+          3,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          3,
+          0
+        ],
+        "eisenstein_mp_poly": "degree-27 Eisenstein poly (v3_disc=42)",
+        "ramification_polygon_hull": [
+          [
+            1,
+            42
+          ],
+          [
+            3,
+            36
+          ],
+          [
+            27,
+            0
+          ]
+        ],
+        "slopes_lambda": [
+          "3/2",
+          "3"
+        ],
+        "lower_breaks_0_indexed_s": [
+          "1/2",
+          "2"
+        ],
+        "herbrand_upper_breaks_u": [
+          "1/2",
+          "2/3"
+        ],
+        "wild_inertia_order_P": 27,
+        "tame_inertia_order_e0": 2,
+        "full_inertia_order_I": 54,
+        "galois_closure_lower_breaks_t": [
+          1,
+          4
+        ],
+        "Sw_Ind_check": 16,
+        "delta_3": 4,
+        "exact_f_3": 10,
+        "exact_L_3_T": "1"
+      },
+      {
+        "curve": "Q_{7,3}",
+        "A": 7,
+        "B": 3,
+        "p3_class": "WILD_CLASS_II_3divAB_v3disc42",
+        "Q3_bitangent_degs": [
+          1,
+          27
+        ],
+        "K27_e": 27,
+        "K27_f": 1,
+        "v3_disc_K27": 42,
+        "eisenstein_mp_v3_coeffs": [
+          1,
+          5,
+          2,
+          4,
+          2,
+          2,
+          2,
+          4,
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          0
+        ],
+        "eisenstein_mp_poly": "degree-27 Eisenstein poly (v3_disc=42)",
+        "ramification_polygon_hull": [
+          [
+            1,
+            42
+          ],
+          [
+            3,
+            36
+          ],
+          [
+            27,
+            0
+          ]
+        ],
+        "slopes_lambda": [
+          "3/2",
+          "3"
+        ],
+        "lower_breaks_0_indexed_s": [
+          "1/2",
+          "2"
+        ],
+        "herbrand_upper_breaks_u": [
+          "1/2",
+          "2/3"
+        ],
+        "wild_inertia_order_P": 27,
+        "tame_inertia_order_e0": 2,
+        "full_inertia_order_I": 54,
+        "galois_closure_lower_breaks_t": [
+          1,
+          4
+        ],
+        "Sw_Ind_check": 16,
+        "delta_3": 4,
+        "exact_f_3": 10,
+        "exact_L_3_T": "1"
+      },
+      {
+        "curve": "Q_{7,5}",
+        "A": 7,
+        "B": 5,
+        "p3_class": "TAME_A_plus_B_div_3",
+        "Q3_bitangent_degs": [
+          1,
+          1,
+          1,
+          1,
+          8,
+          8,
+          8
+        ],
+        "Q3_bitangent_ef": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "semistable_model": "X^4 = Y^3 - Y mod 3 over Q_3(3^{1/4}) via x=1+pi^3*X, y=1+3*Y-pi^3*X",
+        "delta_3": 0,
+        "exact_f_3": 6,
+        "exact_L_3_T": "1"
+      },
+      {
+        "curve": "Q_{15,1}",
+        "A": 15,
+        "B": 1,
+        "p3_class": "WILD_CLASS_II_3divAB_v3disc42",
+        "Q3_bitangent_degs": [
+          1,
+          27
+        ],
+        "K27_e": 27,
+        "K27_f": 1,
+        "v3_disc_K27": 42,
+        "eisenstein_mp_v3_coeffs": [
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          1,
+          4,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          3,
+          2,
+          2,
+          2,
+          0
+        ],
+        "eisenstein_mp_poly": "degree-27 Eisenstein poly (v3_disc=42)",
+        "ramification_polygon_hull": [
+          [
+            1,
+            42
+          ],
+          [
+            3,
+            36
+          ],
+          [
+            27,
+            0
+          ]
+        ],
+        "slopes_lambda": [
+          "3/2",
+          "3"
+        ],
+        "lower_breaks_0_indexed_s": [
+          "1/2",
+          "2"
+        ],
+        "herbrand_upper_breaks_u": [
+          "1/2",
+          "2/3"
+        ],
+        "wild_inertia_order_P": 27,
+        "tame_inertia_order_e0": 2,
+        "full_inertia_order_I": 54,
+        "galois_closure_lower_breaks_t": [
+          1,
+          4
+        ],
+        "Sw_Ind_check": 16,
+        "delta_3": 4,
+        "exact_f_3": 10,
+        "exact_L_3_T": "1"
+      },
+      {
+        "curve": "Q_{21,1}",
+        "A": 21,
+        "B": 1,
+        "p3_class": "WILD_CLASS_II_3divAB_v3disc42",
+        "Q3_bitangent_degs": [
+          1,
+          27
+        ],
+        "K27_e": 27,
+        "K27_f": 1,
+        "v3_disc_K27": 42,
+        "eisenstein_mp_v3_coeffs": [
+          1,
+          2,
+          2,
+          4,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          1,
+          3,
+          2,
+          3,
+          1,
+          4,
+          3,
+          4,
+          1,
+          1,
+          2,
+          3,
+          1,
+          1,
+          2,
+          0
+        ],
+        "eisenstein_mp_poly": "degree-27 Eisenstein poly (v3_disc=42)",
+        "ramification_polygon_hull": [
+          [
+            1,
+            42
+          ],
+          [
+            3,
+            36
+          ],
+          [
+            27,
+            0
+          ]
+        ],
+        "slopes_lambda": [
+          "3/2",
+          "3"
+        ],
+        "lower_breaks_0_indexed_s": [
+          "1/2",
+          "2"
+        ],
+        "herbrand_upper_breaks_u": [
+          "1/2",
+          "2/3"
+        ],
+        "wild_inertia_order_P": 27,
+        "tame_inertia_order_e0": 2,
+        "full_inertia_order_I": 54,
+        "galois_closure_lower_breaks_t": [
+          1,
+          4
+        ],
+        "Sw_Ind_check": 16,
+        "delta_3": 4,
+        "exact_f_3": 10,
+        "exact_L_3_T": "1"
+      },
+      {
+        "curve": "Q_{15,7}",
+        "A": 15,
+        "B": 7,
+        "p3_class": "WILD_CLASS_II_3divAB_v3disc42",
+        "Q3_bitangent_degs": [
+          1,
+          27
+        ],
+        "K27_e": 27,
+        "K27_f": 1,
+        "v3_disc_K27": 42,
+        "eisenstein_mp_v3_coeffs": [
+          1,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          4,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          5,
+          4,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          null,
+          0
+        ],
+        "eisenstein_mp_poly": "degree-27 Eisenstein poly (v3_disc=42)",
+        "ramification_polygon_hull": [
+          [
+            1,
+            42
+          ],
+          [
+            3,
+            36
+          ],
+          [
+            27,
+            0
+          ]
+        ],
+        "slopes_lambda": [
+          "3/2",
+          "3"
+        ],
+        "lower_breaks_0_indexed_s": [
+          "1/2",
+          "2"
+        ],
+        "herbrand_upper_breaks_u": [
+          "1/2",
+          "2/3"
+        ],
+        "wild_inertia_order_P": 27,
+        "tame_inertia_order_e0": 2,
+        "full_inertia_order_I": 54,
+        "galois_closure_lower_breaks_t": [
+          1,
+          4
+        ],
+        "Sw_Ind_check": 16,
+        "delta_3": 4,
+        "exact_f_3": 10,
+        "exact_L_3_T": "1"
+      },
+      {
+        "curve": "Q_{35,1}",
+        "A": 35,
+        "B": 1,
+        "p3_class": "TAME_A_plus_B_div_3",
+        "Q3_bitangent_degs": [
+          1,
+          1,
+          1,
+          1,
+          8,
+          8,
+          8
+        ],
+        "Q3_bitangent_ef": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "semistable_model": "X^4 = Y^3 - Y mod 3 over Q_3(3^{1/4}) via x=1+pi^3*X, y=1+3*Y-pi^3*X",
+        "delta_3": 0,
+        "exact_f_3": 6,
+        "exact_L_3_T": "1"
+      },
+      {
+        "curve": "Q_{21,5}",
+        "A": 21,
+        "B": 5,
+        "p3_class": "WILD_CLASS_II_3divAB_v3disc42",
+        "Q3_bitangent_degs": [
+          1,
+          27
+        ],
+        "K27_e": 27,
+        "K27_f": 1,
+        "v3_disc_K27": 42,
+        "eisenstein_mp_v3_coeffs": [
+          1,
+          4,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          3,
+          3,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          4,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          0
+        ],
+        "eisenstein_mp_poly": "degree-27 Eisenstein poly (v3_disc=42)",
+        "ramification_polygon_hull": [
+          [
+            1,
+            42
+          ],
+          [
+            3,
+            36
+          ],
+          [
+            27,
+            0
+          ]
+        ],
+        "slopes_lambda": [
+          "3/2",
+          "3"
+        ],
+        "lower_breaks_0_indexed_s": [
+          "1/2",
+          "2"
+        ],
+        "herbrand_upper_breaks_u": [
+          "1/2",
+          "2/3"
+        ],
+        "wild_inertia_order_P": 27,
+        "tame_inertia_order_e0": 2,
+        "full_inertia_order_I": 54,
+        "galois_closure_lower_breaks_t": [
+          1,
+          4
+        ],
+        "Sw_Ind_check": 16,
+        "delta_3": 4,
+        "exact_f_3": 10,
+        "exact_L_3_T": "1"
+      },
+      {
+        "curve": "Q_{35,3}",
+        "A": 35,
+        "B": 3,
+        "p3_class": "WILD_CLASS_II_3divAB_v3disc42",
+        "Q3_bitangent_degs": [
+          1,
+          27
+        ],
+        "K27_e": 27,
+        "K27_f": 1,
+        "v3_disc_K27": 42,
+        "eisenstein_mp_v3_coeffs": [
+          1,
+          2,
+          5,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          5,
+          2,
+          2,
+          1,
+          5,
+          2,
+          2,
+          1,
+          3,
+          4,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          3,
+          0
+        ],
+        "eisenstein_mp_poly": "degree-27 Eisenstein poly (v3_disc=42)",
+        "ramification_polygon_hull": [
+          [
+            1,
+            42
+          ],
+          [
+            3,
+            36
+          ],
+          [
+            27,
+            0
+          ]
+        ],
+        "slopes_lambda": [
+          "3/2",
+          "3"
+        ],
+        "lower_breaks_0_indexed_s": [
+          "1/2",
+          "2"
+        ],
+        "herbrand_upper_breaks_u": [
+          "1/2",
+          "2/3"
+        ],
+        "wild_inertia_order_P": 27,
+        "tame_inertia_order_e0": 2,
+        "full_inertia_order_I": 54,
+        "galois_closure_lower_breaks_t": [
+          1,
+          4
+        ],
+        "Sw_Ind_check": 16,
+        "delta_3": 4,
+        "exact_f_3": 10,
+        "exact_L_3_T": "1"
+      },
+      {
+        "curve": "Q_{105,1}",
+        "A": 105,
+        "B": 1,
+        "p3_class": "WILD_CLASS_II_3divAB_v3disc42",
+        "Q3_bitangent_degs": [
+          1,
+          27
+        ],
+        "K27_e": 27,
+        "K27_f": 1,
+        "v3_disc_K27": 42,
+        "eisenstein_mp_v3_coeffs": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          6,
+          3,
+          2,
+          2,
+          1,
+          5,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          5,
+          3,
+          3,
+          0
+        ],
+        "eisenstein_mp_poly": "degree-27 Eisenstein poly (v3_disc=42)",
+        "ramification_polygon_hull": [
+          [
+            1,
+            42
+          ],
+          [
+            3,
+            36
+          ],
+          [
+            27,
+            0
+          ]
+        ],
+        "slopes_lambda": [
+          "3/2",
+          "3"
+        ],
+        "lower_breaks_0_indexed_s": [
+          "1/2",
+          "2"
+        ],
+        "herbrand_upper_breaks_u": [
+          "1/2",
+          "2/3"
+        ],
+        "wild_inertia_order_P": 27,
+        "tame_inertia_order_e0": 2,
+        "full_inertia_order_I": 54,
+        "galois_closure_lower_breaks_t": [
+          1,
+          4
+        ],
+        "Sw_Ind_check": 16,
+        "delta_3": 4,
+        "exact_f_3": 10,
+        "exact_L_3_T": "1"
+      }
+    ]
+  },
+  "extra_odd_primes_ge5_audit": {
+    "status": "PROVED_EXACT_ZERO_MISSED_ODD_PRIMES",
+    "critical_value_cubic": "h(u) = u^3 + 567*u^2 - 54432*u - 4665600",
+    "disc_g_factorization": "2^2 * 3^5 * 31 (note 31 divides no R(A,B))",
+    "curves_13": [
+      {
+        "curve": "Q_{3,1}",
+        "A": 3,
+        "B": 1,
+        "extra_odd_primes_ge5": [
+          {
+            "p": 5,
+            "v_p_R": 2,
+            "type": "single_ordinary_node_at_(2,2)_thickness_2",
+            "exact_f_p": 1
+          },
+          {
+            "p": 454122671,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          }
+        ]
+      },
+      {
+        "curve": "Q_{5,1}",
+        "A": 5,
+        "B": 1,
+        "extra_odd_primes_ge5": [
+          {
+            "p": 97,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          },
+          {
+            "p": 167,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          },
+          {
+            "p": 1597,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          }
+        ]
+      },
+      {
+        "curve": "Q_{7,1}",
+        "A": 7,
+        "B": 1,
+        "extra_odd_primes_ge5": [
+          {
+            "p": 5,
+            "v_p_R": 2,
+            "type": "single_ordinary_node_at_(2,2)_thickness_2",
+            "exact_f_p": 1
+          },
+          {
+            "p": 1303,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          },
+          {
+            "p": 206299,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          }
+        ]
+      },
+      {
+        "curve": "Q_{5,3}",
+        "A": 5,
+        "B": 3,
+        "extra_odd_primes_ge5": [
+          {
+            "p": 7,
+            "v_p_R": 3,
+            "type": "reducible_3_nodes",
+            "exact_f_p": 2
+          },
+          {
+            "p": 5394089,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          }
+        ]
+      },
+      {
+        "curve": "Q_{7,3}",
+        "A": 7,
+        "B": 3,
+        "extra_odd_primes_ge5": [
+          {
+            "p": 5,
+            "v_p_R": 2,
+            "type": "single_ordinary_node_at_(2,2)_thickness_2",
+            "exact_f_p": 1
+          },
+          {
+            "p": 53,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          },
+          {
+            "p": 14629,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          },
+          {
+            "p": 45403,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          }
+        ]
+      },
+      {
+        "curve": "Q_{7,5}",
+        "A": 7,
+        "B": 5,
+        "extra_odd_primes_ge5": [
+          {
+            "p": 22688783687,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          }
+        ]
+      },
+      {
+        "curve": "Q_{15,1}",
+        "A": 15,
+        "B": 1,
+        "extra_odd_primes_ge5": [
+          {
+            "p": 7,
+            "v_p_R": 3,
+            "type": "reducible_3_nodes",
+            "exact_f_p": 2
+          },
+          {
+            "p": 97,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          },
+          {
+            "p": 137,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          },
+          {
+            "p": 521753,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          }
+        ]
+      },
+      {
+        "curve": "Q_{21,1}",
+        "A": 21,
+        "B": 1,
+        "extra_odd_primes_ge5": [
+          {
+            "p": 5,
+            "v_p_R": 5,
+            "type": "reducible_3_nodes",
+            "exact_f_p": 2
+          },
+          {
+            "p": 53,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          },
+          {
+            "p": 17881,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          },
+          {
+            "p": 581369,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          }
+        ]
+      },
+      {
+        "curve": "Q_{15,7}",
+        "A": 15,
+        "B": 7,
+        "extra_odd_primes_ge5": [
+          {
+            "p": 74609,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          },
+          {
+            "p": 143053,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          }
+        ]
+      },
+      {
+        "curve": "Q_{35,1}",
+        "A": 35,
+        "B": 1,
+        "extra_odd_primes_ge5": [
+          {
+            "p": 17,
+            "v_p_R": 3,
+            "type": "reducible_3_nodes",
+            "exact_f_p": 2
+          },
+          {
+            "p": 3259,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          },
+          {
+            "p": 751479163,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          }
+        ]
+      },
+      {
+        "curve": "Q_{21,5}",
+        "A": 21,
+        "B": 5,
+        "extra_odd_primes_ge5": [
+          {
+            "p": 159403,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          },
+          {
+            "p": 352739,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          }
+        ]
+      },
+      {
+        "curve": "Q_{35,3}",
+        "A": 35,
+        "B": 3,
+        "extra_odd_primes_ge5": [
+          {
+            "p": 7184152747,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          }
+        ]
+      },
+      {
+        "curve": "Q_{105,1}",
+        "A": 105,
+        "B": 1,
+        "extra_odd_primes_ge5": [
+          {
+            "p": 13,
+            "v_p_R": 3,
+            "type": "reducible_3_nodes",
+            "exact_f_p": 2
+          },
+          {
+            "p": 35317,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          },
+          {
+            "p": 909491641,
+            "v_p_R": 1,
+            "type": "single_ordinary_node_thickness_1",
+            "exact_f_p": 1
+          }
+        ]
+      }
+    ]
+  },
+  "master_13_curve_odd_conductor_table": [
+    {
+      "curve": "Q_{3,1}",
+      "A": 3,
+      "B": 1,
+      "f_3": 10,
+      "delta_3": 4,
+      "f_5": 1,
+      "f_7": 0,
+      "extra_primes_gt7": {
+        "454122671": 1
+      },
+      "all_odd_primes_certified": true
+    },
+    {
+      "curve": "Q_{5,1}",
+      "A": 5,
+      "B": 1,
+      "f_3": 6,
+      "delta_3": 0,
+      "f_5": 6,
+      "f_7": 0,
+      "extra_primes_gt7": {
+        "97": 1,
+        "167": 1,
+        "1597": 1
+      },
+      "all_odd_primes_certified": true
+    },
+    {
+      "curve": "Q_{7,1}",
+      "A": 7,
+      "B": 1,
+      "f_3": 8,
+      "delta_3": 2,
+      "f_5": 1,
+      "f_7": 6,
+      "extra_primes_gt7": {
+        "1303": 1,
+        "206299": 1
+      },
+      "all_odd_primes_certified": true
+    },
+    {
+      "curve": "Q_{5,3}",
+      "A": 5,
+      "B": 3,
+      "f_3": 10,
+      "delta_3": 4,
+      "f_5": 6,
+      "f_7": 2,
+      "extra_primes_gt7": {
+        "5394089": 1
+      },
+      "all_odd_primes_certified": true
+    },
+    {
+      "curve": "Q_{7,3}",
+      "A": 7,
+      "B": 3,
+      "f_3": 10,
+      "delta_3": 4,
+      "f_5": 1,
+      "f_7": 6,
+      "extra_primes_gt7": {
+        "53": 1,
+        "14629": 1,
+        "45403": 1
+      },
+      "all_odd_primes_certified": true
+    },
+    {
+      "curve": "Q_{7,5}",
+      "A": 7,
+      "B": 5,
+      "f_3": 6,
+      "delta_3": 0,
+      "f_5": 6,
+      "f_7": 6,
+      "extra_primes_gt7": {
+        "22688783687": 1
+      },
+      "all_odd_primes_certified": true
+    },
+    {
+      "curve": "Q_{15,1}",
+      "A": 15,
+      "B": 1,
+      "f_3": 10,
+      "delta_3": 4,
+      "f_5": 6,
+      "f_7": 2,
+      "extra_primes_gt7": {
+        "97": 1,
+        "137": 1,
+        "521753": 1
+      },
+      "all_odd_primes_certified": true
+    },
+    {
+      "curve": "Q_{21,1}",
+      "A": 21,
+      "B": 1,
+      "f_3": 10,
+      "delta_3": 4,
+      "f_5": 2,
+      "f_7": 6,
+      "extra_primes_gt7": {
+        "53": 1,
+        "17881": 1,
+        "581369": 1
+      },
+      "all_odd_primes_certified": true
+    },
+    {
+      "curve": "Q_{15,7}",
+      "A": 15,
+      "B": 7,
+      "f_3": 10,
+      "delta_3": 4,
+      "f_5": 6,
+      "f_7": 6,
+      "extra_primes_gt7": {
+        "74609": 1,
+        "143053": 1
+      },
+      "all_odd_primes_certified": true
+    },
+    {
+      "curve": "Q_{35,1}",
+      "A": 35,
+      "B": 1,
+      "f_3": 6,
+      "delta_3": 0,
+      "f_5": 6,
+      "f_7": 6,
+      "extra_primes_gt7": {
+        "17": 2,
+        "3259": 1,
+        "751479163": 1
+      },
+      "all_odd_primes_certified": true
+    },
+    {
+      "curve": "Q_{21,5}",
+      "A": 21,
+      "B": 5,
+      "f_3": 10,
+      "delta_3": 4,
+      "f_5": 6,
+      "f_7": 6,
+      "extra_primes_gt7": {
+        "159403": 1,
+        "352739": 1
+      },
+      "all_odd_primes_certified": true
+    },
+    {
+      "curve": "Q_{35,3}",
+      "A": 35,
+      "B": 3,
+      "f_3": 10,
+      "delta_3": 4,
+      "f_5": 6,
+      "f_7": 6,
+      "extra_primes_gt7": {
+        "7184152747": 1
+      },
+      "all_odd_primes_certified": true
+    },
+    {
+      "curve": "Q_{105,1}",
+      "A": 105,
+      "B": 1,
+      "f_3": 10,
+      "delta_3": 4,
+      "f_5": 6,
+      "f_7": 6,
+      "extra_primes_gt7": {
+        "13": 2,
+        "35317": 1,
+        "909491641": 1
+      },
+      "all_odd_primes_certified": true
+    }
+  ]
+}

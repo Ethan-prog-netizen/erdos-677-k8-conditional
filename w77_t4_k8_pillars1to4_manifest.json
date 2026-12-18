@@ -1,0 +1,1080 @@
+{
+  "wave": "Wave 77 Track 4",
+  "mission": "Unified k=8 Pillars 1-4 Zero-Trust Replay Suite (All 13 Curves)",
+  "date_anchor": "2026-12-17",
+  "overall_status": "PASS_13_OF_13",
+  "curves_passed": 13,
+  "curves_total": 13,
+  "total_checks_passed": 306,
+  "total_checks_failed": 0,
+  "total_verified_artifacts": 32,
+  "replay_runtime_seconds": 0.0402,
+  "global_checks_passed": [
+    "ARTIFACT_EXISTS: astra_k8/k8/SHA256SUMS",
+    "ARTIFACT_EXISTS: astra_k8/k8/logs/abel.log",
+    "ARTIFACT_EXISTS: astra_k8/k8/logs/bounds_gp.log",
+    "ARTIFACT_EXISTS: astra_k8/k8/logs/bounds_py.log",
+    "ARTIFACT_EXISTS: astra_k8/k8/logs/forward.log",
+    "ARTIFACT_EXISTS: astra_k8/k8/logs/lattice_gp.log",
+    "ARTIFACT_EXISTS: astra_k8/k8/logs/lattice_py.log",
+    "ARTIFACT_EXISTS: astra_k8/k8/logs/outer.log",
+    "ARTIFACT_EXISTS: astra_k8/k8/logs/outer_alt.log",
+    "ARTIFACT_EXISTS: w67_t1_astra_k8_audit.json",
+    "ARTIFACT_EXISTS: w67_t9_k8_reduction_and_sweep.json",
+    "ARTIFACT_EXISTS: w68_t1_q5_1_grh_selmer.json",
+    "ARTIFACT_EXISTS: w68_t2_q5_1_44k_closure.json",
+    "ARTIFACT_EXISTS: w69_t2_q3_1_local_selmer.json",
+    "ARTIFACT_EXISTS: w71_t1_q7_1_local_and_bnf.json",
+    "ARTIFACT_EXISTS: w71_t2_q5_3_local_and_bnf.json",
+    "ARTIFACT_EXISTS: w71_t3_q7_1_abelian_lll.json",
+    "ARTIFACT_EXISTS: w72_t1_q7_3_abelian_lll.json",
+    "ARTIFACT_EXISTS: w72_t2_q7_5_abelian_lll.json",
+    "ARTIFACT_EXISTS: w72_t3_q7_3_q7_5_local.json",
+    "ARTIFACT_EXISTS: w73_t1_q15_7_abelian_lll.json",
+    "ARTIFACT_EXISTS: w73_t2_q35_3_abelian_lll.json",
+    "ARTIFACT_EXISTS: w73_t3_q15_7_q35_3_local.json",
+    "ARTIFACT_EXISTS: w74_t1_q5_3_abelian_lll.json",
+    "ARTIFACT_EXISTS: w74_t2_q15_1_abelian_lll.json",
+    "ARTIFACT_EXISTS: w74_t3_q15_1_q21_1_local.json",
+    "ARTIFACT_EXISTS: w75_t1_q21_1_abelian_lll.json",
+    "ARTIFACT_EXISTS: w75_t2_q21_5_abelian_lll.json",
+    "ARTIFACT_EXISTS: w75_t3_q21_5_q35_1_q105_1_local.json",
+    "ARTIFACT_EXISTS: w76_t1_q35_1_abelian_lll.json",
+    "ARTIFACT_EXISTS: w76_t2_q105_1_abelian_lll.json",
+    "ARTIFACT_EXISTS: w76_t3_pillar3_master_audit.json",
+    "P1_f_t_polynomial_identity: (t+5)(t+3)(t-1)(t-7) == t^4-42t^2-64t+105",
+    "P1_verdict: COMPLETE_AND_EXACT",
+    "P1_period_M: 105",
+    "P1_ratio_count: 13",
+    "P1_exact_ratio_set: 0 missing, 0 extra",
+    "P2_c_sweep_zero_collisions: N=100000000",
+    "P2_outer_log_13_of_13_PASS: count=13",
+    "P2_cutoff_V_eq_Y2: 2*65537=131074",
+    "P3_master_verdict: PILLAR_3_100_PERCENT_UNCONDITIONALLY_CLOSED",
+    "P3_zero_gaps: 0 residual gaps"
+  ],
+  "global_checks_failed": [],
+  "artifact_checksums_sha256": {
+    "astra_k8/k8/SHA256SUMS": {
+      "sha256": "986974945bbafc1225f8cfa0dbef407ded2cacc813dbff72343a1d4b032300f4",
+      "bytes": 6423
+    },
+    "astra_k8/k8/logs/abel.log": {
+      "sha256": "4d0e2eb34a08112356b4b7f1db10c59808263c22d5f6f89295c56cd61b7ccf0b",
+      "bytes": 624828
+    },
+    "astra_k8/k8/logs/bounds_gp.log": {
+      "sha256": "63fcc46049f3fd93299908d14de5fcf15592cfa23bdd95d18930db08bffa1398",
+      "bytes": 636
+    },
+    "astra_k8/k8/logs/bounds_py.log": {
+      "sha256": "1c99f75ac416592263ead507ec1adb9ebeec2024cabfd87be8b4348715add264",
+      "bytes": 592
+    },
+    "astra_k8/k8/logs/forward.log": {
+      "sha256": "cbcf4d608ec666bfc8de2e919ca5ae2a056e95328b086c717df768ad4ede5858",
+      "bytes": 623371
+    },
+    "astra_k8/k8/logs/lattice_gp.log": {
+      "sha256": "06dd2f1b49b5d24b65d66b7e384a451243f3b833249546c49f00c25fc2247cc6",
+      "bytes": 111
+    },
+    "astra_k8/k8/logs/lattice_py.log": {
+      "sha256": "6ba05c24f59d0f6fad7c0a950fa406a1584206ebc96d8232e69bc04be9188da1",
+      "bytes": 209
+    },
+    "astra_k8/k8/logs/outer.log": {
+      "sha256": "65d953f0cf1a9e12dafa79ca010a7d4a5ae290f8d72cc84047e12efa64c19b6e",
+      "bytes": 469
+    },
+    "astra_k8/k8/logs/outer_alt.log": {
+      "sha256": "d9ffa562872788982dcb580134fccbeed8605664c83a46c548130908c26dc8ef",
+      "bytes": 409
+    },
+    "w67_t1_astra_k8_audit.json": {
+      "sha256": "803ca318b72da6977641bfc38dc4b6f77d33b5f976651078ff400bad73bf70ea",
+      "bytes": 15612
+    },
+    "w67_t9_k8_reduction_and_sweep.json": {
+      "sha256": "fd1e772e9374436a684620350e9df984824386fffff516a8d96fccebe8db218e",
+      "bytes": 17738
+    },
+    "w68_t1_q5_1_grh_selmer.json": {
+      "sha256": "648161f915a34291141a505e18daf5cf1f6b96ebe5a6fb983259a581979ea79e",
+      "bytes": 5495
+    },
+    "w68_t2_q5_1_44k_closure.json": {
+      "sha256": "f934b90eaa1338b3ed319a506a80fdde660956ab451133be5af77391ae64a802",
+      "bytes": 924978
+    },
+    "w69_t2_q3_1_local_selmer.json": {
+      "sha256": "ac93b2fe9b1618bb701073a86ee7df533af56e312f7445b4c43a309aed829cef",
+      "bytes": 7102
+    },
+    "w71_t1_q7_1_local_and_bnf.json": {
+      "sha256": "c7a7f448e7a9608ca9df4899e1fd2fd2cc602cfe83efe372ad728b6bc3b46ef3",
+      "bytes": 8478
+    },
+    "w71_t2_q5_3_local_and_bnf.json": {
+      "sha256": "cafb953b241d7ea2db2748fa5c9fa362f2a602296d5b0e2fdaec6a23b4af0e7e",
+      "bytes": 11837
+    },
+    "w71_t3_q7_1_abelian_lll.json": {
+      "sha256": "5c902f6bbe49d78646bdd45e68a677408b483d05dafa5aedb85e26e722eaa0fb",
+      "bytes": 1680298
+    },
+    "w72_t1_q7_3_abelian_lll.json": {
+      "sha256": "1a61859546f4eca9bc369b19ef797f10c7d80f27226b82db3ef3dedc3460d177",
+      "bytes": 1270414
+    },
+    "w72_t2_q7_5_abelian_lll.json": {
+      "sha256": "0b49dde5ec8cfb284c2c18d4554fa51a5f47b245412371fc7476f75f9c224662",
+      "bytes": 1250200
+    },
+    "w72_t3_q7_3_q7_5_local.json": {
+      "sha256": "7cccd36cfd842005fae287ad7b2a134ba270f145a6e49a26be1cc77529dd8dfa",
+      "bytes": 14731
+    },
+    "w73_t1_q15_7_abelian_lll.json": {
+      "sha256": "6445dcbb566224e577c05bf1bab09fcd0d54d9e52f3780fe76134bfb8616a602",
+      "bytes": 1270395
+    },
+    "w73_t2_q35_3_abelian_lll.json": {
+      "sha256": "2c811286e322fd1d6bf2096a65b088de9d1b77eb3fbe877c9234cebee2f9e3c4",
+      "bytes": 1271692
+    },
+    "w73_t3_q15_7_q35_3_local.json": {
+      "sha256": "1fffac9de7f5e7db09224ced34171a9c74fa491315917d9e5acb4c51f44dfeb8",
+      "bytes": 12826
+    },
+    "w74_t1_q5_3_abelian_lll.json": {
+      "sha256": "a5c4a397c36f63a14699dc6f1c87e2871ecfbd3449a2384a13130e5cfbf5d71a",
+      "bytes": 1680887
+    },
+    "w74_t2_q15_1_abelian_lll.json": {
+      "sha256": "cffba519995ab9f22e27a3bab13986bc84657ec08588dc036976ae9abcdfaecc",
+      "bytes": 1684565
+    },
+    "w74_t3_q15_1_q21_1_local.json": {
+      "sha256": "32ce624482949bef7a491ad5cce018c876f372bd796c35ac2d3b33d5b3b0e11e",
+      "bytes": 18864
+    },
+    "w75_t1_q21_1_abelian_lll.json": {
+      "sha256": "5dad574089cef42edb06ebf4c597416c263f5e92e468888ce85dd41e73fbddac",
+      "bytes": 1684978
+    },
+    "w75_t2_q21_5_abelian_lll.json": {
+      "sha256": "be2aa194284c381528a9beb3b31707233447fb72ba37bd4b8e7dcceed21810fa",
+      "bytes": 1681754
+    },
+    "w75_t3_q21_5_q35_1_q105_1_local.json": {
+      "sha256": "3f7aa5de667f1ae2191c493d8f2d3f3bb2fb192410d5f0acdad7a4ae293e6d9c",
+      "bytes": 39322
+    },
+    "w76_t1_q35_1_abelian_lll.json": {
+      "sha256": "5c2f4bc8887d391e13830995c571344dc3f52772c4666151923f5a5d47b90eb6",
+      "bytes": 16532
+    },
+    "w76_t2_q105_1_abelian_lll.json": {
+      "sha256": "9d92aec3113a49763592d3535b8c3cf737bdc6ceca7072e1b4e8d8543badcda4",
+      "bytes": 16930
+    },
+    "w76_t3_pillar3_master_audit.json": {
+      "sha256": "8da65ccd64e2d662884b87a2231268ffd63e2d4f9381f20924f2067df54e557c",
+      "bytes": 37802
+    }
+  },
+  "curves": [
+    {
+      "curve": "Q_{3,1}",
+      "A": 3,
+      "B": 1,
+      "r": 8,
+      "d": 12,
+      "ovals": 1,
+      "status": "PASS",
+      "checks_passed": 20,
+      "checks_failed": 0,
+      "failures": [],
+      "pillar1": {
+        "A": 3,
+        "B": 1,
+        "ratio": "3",
+        "f_t": "(t+5)(t+3)(t-1)(t-7)"
+      },
+      "pillar2": {
+        "X_cutoff_log2": 65537,
+        "V_cutoff_log2": 131074,
+        "outer_log": "PASS"
+      },
+      "pillar3": {
+        "height_shift_460r_plus_136": 3816,
+        "astra_e_N": 14043,
+        "astra_target_lambda1": 14047,
+        "w67_e_N": 13817,
+        "w67_target_lambda1": 13821
+      },
+      "pillar4": {
+        "source": "astra_k8/k8/logs/{lattice_py,lattice_gp,abel}.log",
+        "P_work": null,
+        "scale_bits": 57500,
+        "det_U": "unimodular (\u00b11)",
+        "adjugate_verified": true,
+        "inv_frob_floor_bits": 14372,
+        "min_gs_floor_bits": 14374,
+        "min_canon_prec_bits": null,
+        "canon_prec_check": "Rouche-certified (Astra archive, 0 fatal bugs)",
+        "implied_V0_astra_log2": 47273,
+        "implied_V0_w67_log2": 47499,
+        "margin_vs_131074_bits": 83801,
+        "margin_vs_65537_bits": 18264,
+        "stage2_used": false,
+        "headroom_astra_bits": 325,
+        "headroom_w67_bits": 551
+      },
+      "local_2_torsion": {
+        "source": "w69_t2_q3_1_local_selmer.json",
+        "S_0": [
+          "R",
+          2,
+          3,
+          5
+        ],
+        "odd_tamagawa_outside_S0": {
+          "454122671": 1
+        },
+        "P63_1_irreducible": true,
+        "P63_2_irreducible": true,
+        "saturation_verified": true,
+        "saturation_status": "FULL_SAT (grid; ker_Phi2=1 cert)"
+      }
+    },
+    {
+      "curve": "Q_{5,1}",
+      "A": 5,
+      "B": 1,
+      "r": 7,
+      "d": 11,
+      "ovals": 1,
+      "status": "PASS",
+      "checks_passed": 20,
+      "checks_failed": 0,
+      "failures": [],
+      "pillar1": {
+        "A": 5,
+        "B": 1,
+        "ratio": "5",
+        "f_t": "(t+5)(t+3)(t-1)(t-7)"
+      },
+      "pillar2": {
+        "X_cutoff_log2": 65537,
+        "V_cutoff_log2": 131074,
+        "outer_log": "PASS"
+      },
+      "pillar3": {
+        "height_shift_460r_plus_136": 3356,
+        "astra_e_N": 11926,
+        "astra_target_lambda1": 11930,
+        "w67_e_N": 11726,
+        "w67_target_lambda1": 11730
+      },
+      "pillar4": {
+        "source": "w68_t2_q5_1_44k_closure.json",
+        "P_work": 44544,
+        "scale_bits": 44000,
+        "det_U": 1,
+        "adjugate_verified": true,
+        "inv_frob_floor_bits": 11996,
+        "min_gs_floor_bits": 11999,
+        "min_gs_log2": 11999.0955,
+        "min_canon_prec_bits": 44492.17,
+        "P_work_minus_100": 44444,
+        "implied_V0_astra_log2": 35430,
+        "implied_V0_w67_log2": 35630,
+        "margin_vs_131074_bits": 95644,
+        "margin_vs_65537_bits": 30107,
+        "stage2_used": false,
+        "stage2": null,
+        "headroom_astra_bits": 66,
+        "headroom_w67_bits": 266
+      },
+      "local_2_torsion": {
+        "source": "w68_t1_q5_1_grh_selmer.json",
+        "S_0": [
+          "R",
+          2,
+          3,
+          5
+        ],
+        "odd_tamagawa_outside_S0": {
+          "97": 1,
+          "167": 1,
+          "1597": 1
+        },
+        "P63_1_irreducible": true,
+        "P63_2_irreducible": true,
+        "saturation_verified": true,
+        "saturation_status": "FULL_SAT (Sel2=7 GRH; local uncond)"
+      }
+    },
+    {
+      "curve": "Q_{5,3}",
+      "A": 5,
+      "B": 3,
+      "r": 9,
+      "d": 13,
+      "ovals": 1,
+      "status": "PASS",
+      "checks_passed": 20,
+      "checks_failed": 0,
+      "failures": [],
+      "pillar1": {
+        "A": 5,
+        "B": 3,
+        "ratio": "5/3",
+        "f_t": "(t+5)(t+3)(t-1)(t-7)"
+      },
+      "pillar2": {
+        "X_cutoff_log2": 65537,
+        "V_cutoff_log2": 131074,
+        "outer_log": "PASS"
+      },
+      "pillar3": {
+        "height_shift_460r_plus_136": 4276,
+        "astra_e_N": 16319,
+        "astra_target_lambda1": 16323,
+        "w67_e_N": 16091,
+        "w67_target_lambda1": 16095
+      },
+      "pillar4": {
+        "source": "w74_t1_q5_3_abelian_lll.json",
+        "P_work": 71680,
+        "scale_bits": 71000,
+        "det_U": 1,
+        "adjugate_verified": true,
+        "inv_frob_floor_bits": 16382,
+        "min_gs_floor_bits": 16384,
+        "min_gs_log2": 16384.0582,
+        "min_canon_prec_bits": 71633.64,
+        "P_work_minus_100": 71580,
+        "implied_V0_astra_log2": 58957,
+        "implied_V0_w67_log2": 59185,
+        "margin_vs_131074_bits": 72117,
+        "margin_vs_65537_bits": 6580,
+        "stage2_used": false,
+        "stage2": null,
+        "headroom_astra_bits": 59,
+        "headroom_w67_bits": 287
+      },
+      "local_2_torsion": {
+        "source": "w71_t2_q5_3_local_and_bnf.json",
+        "S_0": [
+          "R",
+          2,
+          3,
+          5
+        ],
+        "odd_tamagawa_outside_S0": {
+          "5394089": 1,
+          "7": 3
+        },
+        "P63_1_irreducible": true,
+        "P63_2_irreducible": true,
+        "saturation_verified": true,
+        "saturation_status": "FULL_SAT (9 gens)"
+      }
+    },
+    {
+      "curve": "Q_{7,1}",
+      "A": 7,
+      "B": 1,
+      "r": 9,
+      "d": 13,
+      "ovals": 1,
+      "status": "PASS",
+      "checks_passed": 20,
+      "checks_failed": 0,
+      "failures": [],
+      "pillar1": {
+        "A": 7,
+        "B": 1,
+        "ratio": "7",
+        "f_t": "(t+5)(t+3)(t-1)(t-7)"
+      },
+      "pillar2": {
+        "X_cutoff_log2": 65537,
+        "V_cutoff_log2": 131074,
+        "outer_log": "PASS"
+      },
+      "pillar3": {
+        "height_shift_460r_plus_136": 4276,
+        "astra_e_N": 16319,
+        "astra_target_lambda1": 16323,
+        "w67_e_N": 16082,
+        "w67_target_lambda1": 16086
+      },
+      "pillar4": {
+        "source": "w71_t3_q7_1_abelian_lll.json",
+        "P_work": 71680,
+        "scale_bits": 71000,
+        "det_U": 1,
+        "adjugate_verified": true,
+        "inv_frob_floor_bits": 16381,
+        "min_gs_floor_bits": 16383,
+        "min_gs_log2": 16383.7858,
+        "min_canon_prec_bits": 71632.73,
+        "P_work_minus_100": 71580,
+        "implied_V0_astra_log2": 58957,
+        "implied_V0_w67_log2": 59194,
+        "margin_vs_131074_bits": 72117,
+        "margin_vs_65537_bits": 6580,
+        "stage2_used": false,
+        "stage2": null,
+        "headroom_astra_bits": 58,
+        "headroom_w67_bits": 295
+      },
+      "local_2_torsion": {
+        "source": "w71_t1_q7_1_local_and_bnf.json",
+        "S_0": [
+          "R",
+          2,
+          3,
+          5,
+          7
+        ],
+        "odd_tamagawa_outside_S0": {
+          "1303": 1,
+          "206299": 1
+        },
+        "P63_1_irreducible": true,
+        "P63_2_irreducible": true,
+        "saturation_verified": true,
+        "saturation_status": "FULL_SAT (9 gens)"
+      }
+    },
+    {
+      "curve": "Q_{7,3}",
+      "A": 7,
+      "B": 3,
+      "r": 8,
+      "d": 12,
+      "ovals": 1,
+      "status": "PASS",
+      "checks_passed": 20,
+      "checks_failed": 0,
+      "failures": [],
+      "pillar1": {
+        "A": 7,
+        "B": 3,
+        "ratio": "7/3",
+        "f_t": "(t+5)(t+3)(t-1)(t-7)"
+      },
+      "pillar2": {
+        "X_cutoff_log2": 65537,
+        "V_cutoff_log2": 131074,
+        "outer_log": "PASS"
+      },
+      "pillar3": {
+        "height_shift_460r_plus_136": 3816,
+        "astra_e_N": 14043,
+        "astra_target_lambda1": 14047,
+        "w67_e_N": 13837,
+        "w67_target_lambda1": 13841
+      },
+      "pillar4": {
+        "source": "w72_t1_q7_3_abelian_lll.json",
+        "P_work": 58624,
+        "scale_bits": 58000,
+        "det_U": 1,
+        "adjugate_verified": true,
+        "inv_frob_floor_bits": 14497,
+        "min_gs_floor_bits": 14499,
+        "min_gs_log2": 14499.4393,
+        "min_canon_prec_bits": 58877.54,
+        "P_work_minus_100": 58524,
+        "implied_V0_astra_log2": 47773,
+        "implied_V0_w67_log2": 47979,
+        "margin_vs_131074_bits": 83301,
+        "margin_vs_65537_bits": 17764,
+        "stage2_used": false,
+        "stage2": null,
+        "headroom_astra_bits": 450,
+        "headroom_w67_bits": 656
+      },
+      "local_2_torsion": {
+        "source": "w72_t3_q7_3_q7_5_local.json",
+        "S_0": [
+          "R",
+          2,
+          3,
+          5,
+          7
+        ],
+        "odd_tamagawa_outside_S0": {
+          "53": 1,
+          "14629": 1,
+          "45403": 1
+        },
+        "P63_1_irreducible": true,
+        "P63_2_irreducible": true,
+        "saturation_verified": true,
+        "saturation_status": "FULL_SAT (grid)"
+      }
+    },
+    {
+      "curve": "Q_{7,5}",
+      "A": 7,
+      "B": 5,
+      "r": 8,
+      "d": 12,
+      "ovals": 1,
+      "status": "PASS",
+      "checks_passed": 20,
+      "checks_failed": 0,
+      "failures": [],
+      "pillar1": {
+        "A": 7,
+        "B": 5,
+        "ratio": "7/5",
+        "f_t": "(t+5)(t+3)(t-1)(t-7)"
+      },
+      "pillar2": {
+        "X_cutoff_log2": 65537,
+        "V_cutoff_log2": 131074,
+        "outer_log": "PASS"
+      },
+      "pillar3": {
+        "height_shift_460r_plus_136": 3816,
+        "astra_e_N": 14043,
+        "astra_target_lambda1": 14047,
+        "w67_e_N": 13842,
+        "w67_target_lambda1": 13846
+      },
+      "pillar4": {
+        "source": "w72_t2_q7_5_abelian_lll.json",
+        "P_work": 57600,
+        "scale_bits": 57000,
+        "det_U": 1,
+        "adjugate_verified": true,
+        "inv_frob_floor_bits": 14247,
+        "min_gs_floor_bits": 14249,
+        "min_gs_log2": 14249.5285,
+        "min_canon_prec_bits": 57549.07,
+        "P_work_minus_100": 57500,
+        "implied_V0_astra_log2": 46773,
+        "implied_V0_w67_log2": 46974,
+        "margin_vs_131074_bits": 84301,
+        "margin_vs_65537_bits": 18764,
+        "stage2_used": false,
+        "stage2": null,
+        "headroom_astra_bits": 200,
+        "headroom_w67_bits": 401
+      },
+      "local_2_torsion": {
+        "source": "w72_t3_q7_3_q7_5_local.json",
+        "S_0": [
+          "R",
+          2,
+          3,
+          5,
+          7
+        ],
+        "odd_tamagawa_outside_S0": {
+          "22688783687": 1
+        },
+        "P63_1_irreducible": true,
+        "P63_2_irreducible": true,
+        "saturation_verified": true,
+        "saturation_status": "FULL_SAT (grid)"
+      }
+    },
+    {
+      "curve": "Q_{15,1}",
+      "A": 15,
+      "B": 1,
+      "r": 9,
+      "d": 13,
+      "ovals": 2,
+      "status": "PASS",
+      "checks_passed": 20,
+      "checks_failed": 0,
+      "failures": [],
+      "pillar1": {
+        "A": 15,
+        "B": 1,
+        "ratio": "15",
+        "f_t": "(t+5)(t+3)(t-1)(t-7)"
+      },
+      "pillar2": {
+        "X_cutoff_log2": 65537,
+        "V_cutoff_log2": 131074,
+        "outer_log": "PASS"
+      },
+      "pillar3": {
+        "height_shift_460r_plus_136": 4276,
+        "astra_e_N": 16319,
+        "astra_target_lambda1": 16323,
+        "w67_e_N": 16091,
+        "w67_target_lambda1": 16095
+      },
+      "pillar4": {
+        "source": "w74_t2_q15_1_abelian_lll.json",
+        "P_work": 71680,
+        "scale_bits": 71000,
+        "det_U": 1,
+        "adjugate_verified": true,
+        "inv_frob_floor_bits": 16381,
+        "min_gs_floor_bits": 16383,
+        "min_gs_log2": 16383.5725,
+        "min_canon_prec_bits": 71629.22,
+        "P_work_minus_100": 71580,
+        "implied_V0_astra_log2": 58957,
+        "implied_V0_w67_log2": 59185,
+        "margin_vs_131074_bits": 72117,
+        "margin_vs_65537_bits": 6580,
+        "stage2_used": false,
+        "stage2": null,
+        "headroom_astra_bits": 58,
+        "headroom_w67_bits": 286
+      },
+      "local_2_torsion": {
+        "source": "w74_t3_q15_1_q21_1_local.json",
+        "S_0": [
+          "R",
+          2,
+          3,
+          5
+        ],
+        "odd_tamagawa_outside_S0": {
+          "7": 3,
+          "97": 1,
+          "137": 1,
+          "521753": 1
+        },
+        "P63_1_irreducible": true,
+        "P63_2_irreducible": true,
+        "saturation_verified": true,
+        "saturation_status": "FULL_SAT (known pts)"
+      }
+    },
+    {
+      "curve": "Q_{15,7}",
+      "A": 15,
+      "B": 7,
+      "r": 8,
+      "d": 12,
+      "ovals": 1,
+      "status": "PASS",
+      "checks_passed": 20,
+      "checks_failed": 0,
+      "failures": [],
+      "pillar1": {
+        "A": 15,
+        "B": 7,
+        "ratio": "15/7",
+        "f_t": "(t+5)(t+3)(t-1)(t-7)"
+      },
+      "pillar2": {
+        "X_cutoff_log2": 65537,
+        "V_cutoff_log2": 131074,
+        "outer_log": "PASS"
+      },
+      "pillar3": {
+        "height_shift_460r_plus_136": 3816,
+        "astra_e_N": 14043,
+        "astra_target_lambda1": 14047,
+        "w67_e_N": 13852,
+        "w67_target_lambda1": 13856
+      },
+      "pillar4": {
+        "source": "w73_t1_q15_7_abelian_lll.json",
+        "P_work": 58624,
+        "scale_bits": 58000,
+        "det_U": 1,
+        "adjugate_verified": true,
+        "inv_frob_floor_bits": 14497,
+        "min_gs_floor_bits": 14499,
+        "min_gs_log2": 14499.3968,
+        "min_canon_prec_bits": 58877.83,
+        "P_work_minus_100": 58524,
+        "implied_V0_astra_log2": 47773,
+        "implied_V0_w67_log2": 47964,
+        "margin_vs_131074_bits": 83301,
+        "margin_vs_65537_bits": 17764,
+        "stage2_used": false,
+        "stage2": null,
+        "headroom_astra_bits": 450,
+        "headroom_w67_bits": 641
+      },
+      "local_2_torsion": {
+        "source": "w73_t3_q15_7_q35_3_local.json",
+        "S_0": [
+          "R",
+          2,
+          3,
+          5,
+          7
+        ],
+        "odd_tamagawa_outside_S0": {
+          "74609": 1,
+          "143053": 1
+        },
+        "P63_1_irreducible": true,
+        "P63_2_irreducible": true,
+        "saturation_verified": true,
+        "saturation_status": "FULL_SAT (grid)"
+      }
+    },
+    {
+      "curve": "Q_{21,1}",
+      "A": 21,
+      "B": 1,
+      "r": 9,
+      "d": 13,
+      "ovals": 2,
+      "status": "PASS",
+      "checks_passed": 20,
+      "checks_failed": 0,
+      "failures": [],
+      "pillar1": {
+        "A": 21,
+        "B": 1,
+        "ratio": "21",
+        "f_t": "(t+5)(t+3)(t-1)(t-7)"
+      },
+      "pillar2": {
+        "X_cutoff_log2": 65537,
+        "V_cutoff_log2": 131074,
+        "outer_log": "PASS"
+      },
+      "pillar3": {
+        "height_shift_460r_plus_136": 4276,
+        "astra_e_N": 16319,
+        "astra_target_lambda1": 16323,
+        "w67_e_N": 16095,
+        "w67_target_lambda1": 16099
+      },
+      "pillar4": {
+        "source": "w75_t1_q21_1_abelian_lll.json",
+        "P_work": 71680,
+        "scale_bits": 71000,
+        "det_U": 1,
+        "adjugate_verified": true,
+        "inv_frob_floor_bits": 16381,
+        "min_gs_floor_bits": 16383,
+        "min_gs_log2": 16383.4946,
+        "min_canon_prec_bits": 71630.7,
+        "P_work_minus_100": 71580,
+        "implied_V0_astra_log2": 58957,
+        "implied_V0_w67_log2": 59181,
+        "margin_vs_131074_bits": 72117,
+        "margin_vs_65537_bits": 6580,
+        "stage2_used": false,
+        "stage2": null,
+        "headroom_astra_bits": 58,
+        "headroom_w67_bits": 282
+      },
+      "local_2_torsion": {
+        "source": "w74_t3_q15_1_q21_1_local.json",
+        "S_0": [
+          "R",
+          2,
+          3,
+          7
+        ],
+        "odd_tamagawa_outside_S0": {
+          "5": 7,
+          "53": 1,
+          "17881": 1,
+          "581369": 1
+        },
+        "P63_1_irreducible": true,
+        "P63_2_irreducible": true,
+        "saturation_verified": true,
+        "saturation_status": "OBS_IM_SAT (p=2 ker_iota cert)"
+      }
+    },
+    {
+      "curve": "Q_{21,5}",
+      "A": 21,
+      "B": 5,
+      "r": 9,
+      "d": 13,
+      "ovals": 1,
+      "status": "PASS",
+      "checks_passed": 20,
+      "checks_failed": 0,
+      "failures": [],
+      "pillar1": {
+        "A": 21,
+        "B": 5,
+        "ratio": "21/5",
+        "f_t": "(t+5)(t+3)(t-1)(t-7)"
+      },
+      "pillar2": {
+        "X_cutoff_log2": 65537,
+        "V_cutoff_log2": 131074,
+        "outer_log": "PASS"
+      },
+      "pillar3": {
+        "height_shift_460r_plus_136": 4276,
+        "astra_e_N": 16319,
+        "astra_target_lambda1": 16323,
+        "w67_e_N": 16111,
+        "w67_target_lambda1": 16115
+      },
+      "pillar4": {
+        "source": "w75_t2_q21_5_abelian_lll.json",
+        "P_work": 71680,
+        "scale_bits": 71000,
+        "det_U": 1,
+        "adjugate_verified": true,
+        "inv_frob_floor_bits": 16381,
+        "min_gs_floor_bits": 16383,
+        "min_gs_log2": 16383.9037,
+        "min_canon_prec_bits": 71632.22,
+        "P_work_minus_100": 71580,
+        "implied_V0_astra_log2": 58957,
+        "implied_V0_w67_log2": 59165,
+        "margin_vs_131074_bits": 72117,
+        "margin_vs_65537_bits": 6580,
+        "stage2_used": false,
+        "stage2": null,
+        "headroom_astra_bits": 58,
+        "headroom_w67_bits": 266
+      },
+      "local_2_torsion": {
+        "source": "w75_t3_q21_5_q35_1_q105_1_local.json",
+        "S_0": [
+          "R",
+          2,
+          3,
+          5,
+          7
+        ],
+        "odd_tamagawa_outside_S0": {
+          "159403": 1,
+          "352739": 1
+        },
+        "P63_1_irreducible": true,
+        "P63_2_irreducible": true,
+        "saturation_verified": true,
+        "saturation_status": "FULL_SAT (grid, Phi inj)"
+      }
+    },
+    {
+      "curve": "Q_{35,1}",
+      "A": 35,
+      "B": 1,
+      "r": 10,
+      "d": 14,
+      "ovals": 2,
+      "status": "PASS",
+      "checks_passed": 19,
+      "checks_failed": 0,
+      "failures": [],
+      "pillar1": {
+        "A": 35,
+        "B": 1,
+        "ratio": "35",
+        "f_t": "(t+5)(t+3)(t-1)(t-7)"
+      },
+      "pillar2": {
+        "X_cutoff_log2": 65537,
+        "V_cutoff_log2": 131074,
+        "outer_log": "PASS"
+      },
+      "pillar3": {
+        "height_shift_460r_plus_136": 4736,
+        "astra_e_N": 18756,
+        "astra_target_lambda1": 18760,
+        "w67_e_N": 18519,
+        "w67_target_lambda1": 18523
+      },
+      "pillar4": {
+        "source": "w76_t1_q35_1_abelian_lll.json",
+        "P_work": 88448,
+        "scale_bits": 87800,
+        "det_U": 1,
+        "adjugate_verified": true,
+        "inv_frob_floor_bits": 18810,
+        "min_gs_floor_bits": 18813,
+        "min_gs_log2": 18813.1472,
+        "min_canon_prec_bits": 88397.19,
+        "P_work_minus_100": 88348,
+        "implied_V0_astra_log2": 73780,
+        "implied_V0_w67_log2": 74017,
+        "margin_vs_131074_bits": 57294,
+        "margin_vs_65537_bits": -8243,
+        "stage2_used": false,
+        "stage2": null,
+        "headroom_astra_bits": 50,
+        "headroom_w67_bits": 287
+      },
+      "local_2_torsion": {
+        "source": "w75_t3_q21_5_q35_1_q105_1_local.json",
+        "S_0": [
+          "R",
+          2,
+          3,
+          5,
+          7
+        ],
+        "odd_tamagawa_outside_S0": {
+          "3259": 1,
+          "751479163": 1,
+          "17": 3
+        },
+        "P63_1_irreducible": true,
+        "P63_2_irreducible": true,
+        "saturation_verified": true,
+        "saturation_status": "OBS_IM_SAT (p=2 ker_iota cert)"
+      }
+    },
+    {
+      "curve": "Q_{35,3}",
+      "A": 35,
+      "B": 3,
+      "r": 8,
+      "d": 12,
+      "ovals": 2,
+      "status": "PASS",
+      "checks_passed": 20,
+      "checks_failed": 0,
+      "failures": [],
+      "pillar1": {
+        "A": 35,
+        "B": 3,
+        "ratio": "35/3",
+        "f_t": "(t+5)(t+3)(t-1)(t-7)"
+      },
+      "pillar2": {
+        "X_cutoff_log2": 65537,
+        "V_cutoff_log2": 131074,
+        "outer_log": "PASS"
+      },
+      "pillar3": {
+        "height_shift_460r_plus_136": 3816,
+        "astra_e_N": 14043,
+        "astra_target_lambda1": 14047,
+        "w67_e_N": 13852,
+        "w67_target_lambda1": 13856
+      },
+      "pillar4": {
+        "source": "w73_t2_q35_3_abelian_lll.json",
+        "P_work": 58624,
+        "scale_bits": 58000,
+        "det_U": 1,
+        "adjugate_verified": true,
+        "inv_frob_floor_bits": 14497,
+        "min_gs_floor_bits": 14499,
+        "min_gs_log2": 14499.0877,
+        "min_canon_prec_bits": 58576.02,
+        "P_work_minus_100": 58524,
+        "implied_V0_astra_log2": 47773,
+        "implied_V0_w67_log2": 47964,
+        "margin_vs_131074_bits": 83301,
+        "margin_vs_65537_bits": 17764,
+        "stage2_used": false,
+        "stage2": null,
+        "headroom_astra_bits": 450,
+        "headroom_w67_bits": 641
+      },
+      "local_2_torsion": {
+        "source": "w73_t3_q15_7_q35_3_local.json",
+        "S_0": [
+          "R",
+          2,
+          3,
+          5,
+          7
+        ],
+        "odd_tamagawa_outside_S0": {
+          "7184152747": 1
+        },
+        "P63_1_irreducible": true,
+        "P63_2_irreducible": true,
+        "saturation_verified": true,
+        "saturation_status": "FULL_SAT (grid)"
+      }
+    },
+    {
+      "curve": "Q_{105,1}",
+      "A": 105,
+      "B": 1,
+      "r": 10,
+      "d": 14,
+      "ovals": 2,
+      "status": "PASS",
+      "checks_passed": 25,
+      "checks_failed": 0,
+      "failures": [],
+      "pillar1": {
+        "A": 105,
+        "B": 1,
+        "ratio": "105",
+        "f_t": "(t+5)(t+3)(t-1)(t-7)"
+      },
+      "pillar2": {
+        "X_cutoff_log2": 65537,
+        "V_cutoff_log2": 131074,
+        "outer_log": "PASS"
+      },
+      "pillar3": {
+        "height_shift_460r_plus_136": 4736,
+        "astra_e_N": 18756,
+        "astra_target_lambda1": 18760,
+        "w67_e_N": 18532,
+        "w67_target_lambda1": 18536
+      },
+      "pillar4": {
+        "source": "w76_t2_q105_1_abelian_lll.json",
+        "P_work": 88576,
+        "scale_bits": 88000,
+        "det_U": 1,
+        "adjugate_verified": true,
+        "inv_frob_floor_bits": 18853,
+        "min_gs_floor_bits": 18855,
+        "min_gs_log2": 18855.8032,
+        "min_canon_prec_bits": 88524.95,
+        "P_work_minus_100": 88476,
+        "implied_V0_astra_log2": 73980,
+        "implied_V0_w67_log2": 74204,
+        "margin_vs_131074_bits": 57094,
+        "margin_vs_65537_bits": 41539,
+        "stage2_used": true,
+        "stage2": {
+          "scale_bits": 24000,
+          "e_N_stage2": 4738,
+          "target_bits_stage2": 4742,
+          "inv_frob_floor_bits": 5139,
+          "min_gs_floor_bits": 5141,
+          "implied_V0_stage2_log2": 23998,
+          "margin_vs_65537_bits": 41539,
+          "margin_vs_131074_bits": 107076
+        },
+        "headroom_astra_bits": 93,
+        "headroom_w67_bits": 317
+      },
+      "local_2_torsion": {
+        "source": "w75_t3_q21_5_q35_1_q105_1_local.json",
+        "S_0": [
+          "R",
+          2,
+          3,
+          5,
+          7
+        ],
+        "odd_tamagawa_outside_S0": {
+          "35317": 1,
+          "909491641": 1,
+          "13": 3
+        },
+        "P63_1_irreducible": true,
+        "P63_2_irreducible": true,
+        "saturation_verified": true,
+        "saturation_status": "FULL_SAT (grid, Phi inj)"
+      }
+    }
+  ]
+}
