@@ -1,10 +1,16 @@
-# Erdős Problem #677 at $k = 8$: Full Conditional Proof & Machine-Verified Standalone Release (v4.0)
+# Erdős Problem #677 at $k = 8$: Full Conditional Proof & Machine-Verified Standalone Release (v4.1)
 
 **Author:** Ethan Cheung Wang (`Ethan-prog-netizen`)  
-**Version:** 4.0 (Full Self-Contained Conditional Proof — All 5 Pillars Certified From Scratch Inside One Archive)  
+**Version:** 4.1 (Full Self-Contained Conditional Proof — All 5 Pillars Certified From Scratch Inside One Archive)  
 **Date:** December 18, 2026  
 
 ---
+
+## v4.1 changes (text only: no certificate, JSON or number changed; only the manuscript, the READMEs and one explanatory comment in `k8_pillar3_complete_cert.py`)
+
+1. Theorem 4.7(2): the one-line "Cramer's rule" bound on the Mordell–Weil coefficients $|b_i|$ is replaced by the full dual-basis argument ($\|G_i^\ast\| \le \prod_{j\ne i}\|G_j\|/(I_{\mathrm{sat}}\operatorname{covol}(G_{\mathrm{sat}}))$ plus the Minkowski covolume bound from item 1). It gives exactly the bound $|b_i| \le I_{\mathrm{sat}}^{\mathrm{ub}}\sqrt{3\log V + C_h}$ already used by `k8_pillar3_complete_cert.py`, and needs no eigenvalue bound for the height-pairing matrix.
+2. Theorem 4.7(1): Bosser–Gaudron (2019) Prop. 4.4 is now quoted verbatim for $g \ge 2$, $\widehat{h}_L(p)^{-1} \le (736g)^{8g^2} D^{4g+3} h^0(A,L)^2 \max\{1,\log D,h_F(A)\}^{4g+2}$, with the specialisation $g=3$, $D=1$, $L=\mathcal{O}(2\Theta)$ and the Faltings-normalisation check spelled out.
+3. Wording: removed promotional phrasing ("100%", exclamation marks, "ALL 13/13") from the manuscript; no mathematical content changed.
 
 ## Theorem & Epistemic Scope
 

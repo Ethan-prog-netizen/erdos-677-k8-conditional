@@ -524,6 +524,9 @@ def compute_canonical_and_gaudron_100d(raw_heights: dict, periods_55d: dict, end
         C_h_ub = mp.iv.mpf(str(res["C_h_arch_Pinf_plus"])) + mp.iv.mpf("1.0")
         # Because EVERY 2*u_i^red and 2*u_inf^red lies in [-1/2, 1/2]^3 * W,
         # |n_j| <= sum_{i=1}^r 0.5*|b_i| + 0.5*I + ||W^{-1}*2*I*delta||_inf < 0.5001*(r+1)*max(|b_i|, I) + 1!
+        # |b_i| <= I_ub * sqrt(3 log V + C_h) by the dual-basis argument (manuscript Thm 4.7(2)):
+        # ||G_i^*|| <= prod_{j!=i} ||G_j|| / (I_sat * covol(G_sat)) and covol(G_sat) >= V_r (sqrt(mu)/2)^r,
+        # so |b_i| <= ||P'|| * prod_{j!=i} sqrt(h_ub_j) / (V_r (sqrt(mu)/2)^r) <= I_ub * ||P'|| (all h_ub > 1).
         C_per_red = mp.iv.mpf("0.5001") * (r + 1)
         I_ub_int = int(math.ceil(float(log2_Isat_ub)))
         I_ub_iv = mp.iv.mpf(2) ** I_ub_int
